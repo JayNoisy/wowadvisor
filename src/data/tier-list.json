@@ -1,5 +1,5 @@
 {
- "reviewedAt": "2026-11-18",
+ "reviewedAt": "2026-12-02",
  "lists": [
   {
    "edition": "retail",
@@ -9,7 +9,7 @@
     {
      "name": "Icy Veins",
      "url": "https://www.icy-veins.com/wow/mythic-dps-tier-list",
-     "updated": "2026-10-06",
+     "updated": "2026-10-25",
      "basis": "Guide writers' ranking for Mythic+"
     },
     {
@@ -61,6 +61,18 @@
      "specSlug": "arcane",
      "className": "Mage",
      "specName": "Arcane",
+     "by": {
+      "Icy Veins": "S+",
+      "Method": "A"
+     },
+     "score": 5,
+     "tier": "S"
+    },
+    {
+     "classSlug": "rogue",
+     "specSlug": "subtlety",
+     "className": "Rogue",
+     "specName": "Subtlety",
      "by": {
       "Icy Veins": "S+",
       "Method": "A"
@@ -141,10 +153,10 @@
      "tier": "A"
     },
     {
-     "classSlug": "rogue",
-     "specSlug": "subtlety",
-     "className": "Rogue",
-     "specName": "Subtlety",
+     "classSlug": "demon-hunter",
+     "specSlug": "havoc",
+     "className": "Demon Hunter",
+     "specName": "Havoc",
      "by": {
       "Icy Veins": "A+",
       "Method": "A"
@@ -160,18 +172,6 @@
      "by": {
       "Icy Veins": "S",
       "Method": "B"
-     },
-     "score": 4,
-     "tier": "A"
-    },
-    {
-     "classSlug": "demon-hunter",
-     "specSlug": "havoc",
-     "className": "Demon Hunter",
-     "specName": "Havoc",
-     "by": {
-      "Icy Veins": "A",
-      "Method": "A"
      },
      "score": 4,
      "tier": "A"
@@ -354,7 +354,7 @@
     {
      "name": "Icy Veins",
      "url": "https://www.icy-veins.com/wow/mythic-dps-tier-list",
-     "updated": "2026-10-06",
+     "updated": "2026-10-25",
      "basis": "Guide writers' ranking for Mythic+"
     },
     {
@@ -459,7 +459,7 @@
     {
      "name": "Icy Veins",
      "url": "https://www.icy-veins.com/wow/mythic-dps-tier-list",
-     "updated": "2026-10-06",
+     "updated": "2026-10-25",
      "basis": "Guide writers' ranking for Mythic+"
     },
     {
@@ -1037,8 +1037,8 @@
     {
      "name": "wow.gg",
      "url": "https://wow.gg/meta/pvp/dps",
-     "updated": "2026-11-13",
-     "basis": "How many top-rated 2v2 arena players play each spec (Season 2, week 13)"
+     "updated": "2026-12-01",
+     "basis": "How many top-rated 2v2 arena players play each spec (Season 2, week 15 for dps and tanks, week 16 for healers)"
     }
    ],
    "specs": [
@@ -1058,6 +1058,17 @@
      "specSlug": "arms",
      "className": "Warrior",
      "specName": "Arms",
+     "by": {
+      "wow.gg": "A"
+     },
+     "score": 4,
+     "tier": "A"
+    },
+    {
+     "classSlug": "rogue",
+     "specSlug": "subtlety",
+     "className": "Rogue",
+     "specName": "Subtlety",
      "by": {
       "wow.gg": "A"
      },
@@ -1098,15 +1109,70 @@
      "tier": "B"
     },
     {
-     "classSlug": "rogue",
-     "specSlug": "subtlety",
-     "className": "Rogue",
-     "specName": "Subtlety",
+     "classSlug": "demon-hunter",
+     "specSlug": "havoc",
+     "className": "Demon Hunter",
+     "specName": "Havoc",
      "by": {
       "wow.gg": "B"
      },
      "score": 3,
      "tier": "B"
+    },
+    {
+     "classSlug": "hunter",
+     "specSlug": "marksmanship",
+     "className": "Hunter",
+     "specName": "Marksmanship",
+     "by": {
+      "wow.gg": "B"
+     },
+     "score": 3,
+     "tier": "B"
+    },
+    {
+     "classSlug": "death-knight",
+     "specSlug": "unholy",
+     "className": "Death Knight",
+     "specName": "Unholy",
+     "by": {
+      "wow.gg": "B"
+     },
+     "score": 3,
+     "tier": "B"
+    },
+    {
+     "classSlug": "warlock",
+     "specSlug": "destruction",
+     "className": "Warlock",
+     "specName": "Destruction",
+     "by": {
+      "wow.gg": "C"
+     },
+     "score": 2,
+     "tier": "C"
+    },
+    {
+     "classSlug": "druid",
+     "specSlug": "feral",
+     "className": "Druid",
+     "specName": "Feral",
+     "by": {
+      "wow.gg": "C"
+     },
+     "score": 2,
+     "tier": "C"
+    },
+    {
+     "classSlug": "mage",
+     "specSlug": "fire",
+     "className": "Mage",
+     "specName": "Fire",
+     "by": {
+      "wow.gg": "C"
+     },
+     "score": 2,
+     "tier": "C"
     },
     {
      "classSlug": "warrior",
@@ -1120,10 +1186,21 @@
      "tier": "C"
     },
     {
-     "classSlug": "demon-hunter",
-     "specSlug": "havoc",
-     "className": "Demon Hunter",
-     "specName": "Havoc",
+     "classSlug": "paladin",
+     "specSlug": "retribution",
+     "className": "Paladin",
+     "specName": "Retribution",
+     "by": {
+      "wow.gg": "C"
+     },
+     "score": 2,
+     "tier": "C"
+    },
+    {
+     "classSlug": "priest",
+     "specSlug": "shadow",
+     "className": "Priest",
+     "specName": "Shadow",
      "by": {
       "wow.gg": "C"
      },
@@ -1132,20 +1209,9 @@
     },
     {
      "classSlug": "hunter",
-     "specSlug": "marksmanship",
+     "specSlug": "survival",
      "className": "Hunter",
-     "specName": "Marksmanship",
-     "by": {
-      "wow.gg": "C"
-     },
-     "score": 2,
-     "tier": "C"
-    },
-    {
-     "classSlug": "death-knight",
-     "specSlug": "unholy",
-     "className": "Death Knight",
-     "specName": "Unholy",
+     "specName": "Survival",
      "by": {
       "wow.gg": "C"
      },
@@ -1157,6 +1223,17 @@
      "specSlug": "arcane",
      "className": "Mage",
      "specName": "Arcane",
+     "by": {
+      "wow.gg": "D"
+     },
+     "score": 1,
+     "tier": "D"
+    },
+    {
+     "classSlug": "evoker",
+     "specSlug": "augmentation",
+     "className": "Evoker",
+     "specName": "Augmentation",
      "by": {
       "wow.gg": "D"
      },
@@ -1179,17 +1256,6 @@
      "specSlug": "demonology",
      "className": "Warlock",
      "specName": "Demonology",
-     "by": {
-      "wow.gg": "D"
-     },
-     "score": 1,
-     "tier": "D"
-    },
-    {
-     "classSlug": "warlock",
-     "specSlug": "destruction",
-     "className": "Warlock",
-     "specName": "Destruction",
      "by": {
       "wow.gg": "D"
      },
@@ -1241,28 +1307,6 @@
      "tier": "D"
     },
     {
-     "classSlug": "druid",
-     "specSlug": "feral",
-     "className": "Druid",
-     "specName": "Feral",
-     "by": {
-      "wow.gg": "D"
-     },
-     "score": 1,
-     "tier": "D"
-    },
-    {
-     "classSlug": "mage",
-     "specSlug": "fire",
-     "className": "Mage",
-     "specName": "Fire",
-     "by": {
-      "wow.gg": "D"
-     },
-     "score": 1,
-     "tier": "D"
-    },
-    {
      "classSlug": "mage",
      "specSlug": "frost",
      "className": "Mage",
@@ -1294,39 +1338,6 @@
      },
      "score": 1,
      "tier": "D"
-    },
-    {
-     "classSlug": "paladin",
-     "specSlug": "retribution",
-     "className": "Paladin",
-     "specName": "Retribution",
-     "by": {
-      "wow.gg": "D"
-     },
-     "score": 1,
-     "tier": "D"
-    },
-    {
-     "classSlug": "priest",
-     "specSlug": "shadow",
-     "className": "Priest",
-     "specName": "Shadow",
-     "by": {
-      "wow.gg": "D"
-     },
-     "score": 1,
-     "tier": "D"
-    },
-    {
-     "classSlug": "hunter",
-     "specSlug": "survival",
-     "className": "Hunter",
-     "specName": "Survival",
-     "by": {
-      "wow.gg": "D"
-     },
-     "score": 1,
-     "tier": "D"
     }
    ]
   },
@@ -1338,8 +1349,8 @@
     {
      "name": "wow.gg",
      "url": "https://wow.gg/meta/pvp/dps",
-     "updated": "2026-11-13",
-     "basis": "How many top-rated 2v2 arena players play each spec (Season 2, week 13)"
+     "updated": "2026-12-01",
+     "basis": "How many top-rated 2v2 arena players play each spec (Season 2, week 15 for dps and tanks, week 16 for healers)"
     }
    ],
    "specs": [
@@ -1349,10 +1360,10 @@
      "className": "Priest",
      "specName": "Discipline",
      "by": {
-      "wow.gg": "A"
+      "wow.gg": "S"
      },
-     "score": 4,
-     "tier": "A"
+     "score": 5,
+     "tier": "S"
     },
     {
      "classSlug": "monk",
@@ -1360,10 +1371,10 @@
      "className": "Monk",
      "specName": "Mistweaver",
      "by": {
-      "wow.gg": "B"
+      "wow.gg": "A"
      },
-     "score": 3,
-     "tier": "B"
+     "score": 4,
+     "tier": "A"
     },
     {
      "classSlug": "evoker",
@@ -1371,10 +1382,10 @@
      "className": "Evoker",
      "specName": "Preservation",
      "by": {
-      "wow.gg": "C"
+      "wow.gg": "B"
      },
-     "score": 2,
-     "tier": "C"
+     "score": 3,
+     "tier": "B"
     },
     {
      "classSlug": "shaman",
@@ -1388,15 +1399,15 @@
      "tier": "C"
     },
     {
-     "classSlug": "druid",
-     "specSlug": "restoration",
-     "className": "Druid",
-     "specName": "Restoration",
+     "classSlug": "paladin",
+     "specSlug": "holy",
+     "className": "Paladin",
+     "specName": "Holy",
      "by": {
-      "wow.gg": "C"
+      "wow.gg": "D"
      },
-     "score": 2,
-     "tier": "C"
+     "score": 1,
+     "tier": "D"
     },
     {
      "classSlug": "priest",
@@ -1410,10 +1421,10 @@
      "tier": "D"
     },
     {
-     "classSlug": "paladin",
-     "specSlug": "holy",
-     "className": "Paladin",
-     "specName": "Holy",
+     "classSlug": "druid",
+     "specSlug": "restoration",
+     "className": "Druid",
+     "specName": "Restoration",
      "by": {
       "wow.gg": "D"
      },
@@ -1430,8 +1441,8 @@
     {
      "name": "wow.gg",
      "url": "https://wow.gg/meta/pvp/dps",
-     "updated": "2026-11-13",
-     "basis": "How many top-rated 2v2 arena players play each spec (Season 2, week 13)"
+     "updated": "2026-12-01",
+     "basis": "How many top-rated 2v2 arena players play each spec (Season 2, week 15 for dps and tanks, week 16 for healers)"
     }
    ],
    "specs": [
@@ -1440,6 +1451,17 @@
      "specSlug": "guardian",
      "className": "Druid",
      "specName": "Guardian",
+     "by": {
+      "wow.gg": "S"
+     },
+     "score": 5,
+     "tier": "S"
+    },
+    {
+     "classSlug": "monk",
+     "specSlug": "brewmaster",
+     "className": "Monk",
+     "specName": "Brewmaster",
      "by": {
       "wow.gg": "A"
      },
@@ -1489,8 +1511,8 @@
     {
      "name": "SeeMeta",
      "url": "https://seemeta.com/en/wow-forever/tier-list",
-     "updated": "2026-11-16",
-     "basis": "An early editorial ranking from the talent trees; raids aren't open yet, so there are no logs behind it"
+     "updated": "2026-11-26",
+     "basis": "An early editorial ranking from the talent trees (game version 1.60.1); raid logs aren't published yet, so there are none behind it"
     }
    ],
    "specs": [
@@ -1724,8 +1746,8 @@
     {
      "name": "SeeMeta",
      "url": "https://seemeta.com/en/wow-forever/tier-list",
-     "updated": "2026-11-16",
-     "basis": "An early editorial ranking from the talent trees; raids aren't open yet, so there are no logs behind it"
+     "updated": "2026-11-26",
+     "basis": "An early editorial ranking from the talent trees (game version 1.60.1); raid logs aren't published yet, so there are none behind it"
     }
    ],
    "specs": [
@@ -1794,8 +1816,8 @@
     {
      "name": "SeeMeta",
      "url": "https://seemeta.com/en/wow-forever/tier-list",
-     "updated": "2026-11-16",
-     "basis": "An early editorial ranking from the talent trees; raids aren't open yet, so there are no logs behind it"
+     "updated": "2026-11-26",
+     "basis": "An early editorial ranking from the talent trees (game version 1.60.1); raid logs aren't published yet, so there are none behind it"
     }
    ],
    "specs": [
