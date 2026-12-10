@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:17:49.609Z",
+  "generatedAt": "2026-12-10T02:36:35.279Z",
   "sources": {
     "weightConfig": {
       "ok": true,
@@ -8,8 +8,8 @@
     "murlok": {
       "ok": false,
       "error": "Error: Murlok fetch failed 401: https://murlok.io/api/meta/dps/m%2B",
-      "pvpOk": false,
-      "pvpError": "Error: Murlok fetch failed 401: https://murlok.io/api/meta/healer/solo",
+      "pvpOk": true,
+      "pvpCount": 668,
       "pveOk": true,
       "pveCount": 0
     },
@@ -112,12 +112,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CcEAAAAAAAAAAAAAAAAAAAAAAgZmZmFzYmZGAAAghphxYmZzMzMzYmxMDAAAAgxyMDMhxy2AbgBMDTgZwGYmhhBzyMbDwMDAmhBA",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 49,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=7.0 (13.0%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=7.0 (13.0%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -229,12 +229,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgGDjxMzmZmZmZmZMzMzMzMzDsMjxMjZzMzMAAQMW2GYBMgZYCMDbAzMMAAAzMMmlhxgxA",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -275,6 +275,332 @@
               "sameAsConsensus": true,
               "differs": null
             }
+          }
+        },
+        "pvp": {
+          "title": "Fury — PvP (Solo Shuffle)",
+          "source": "Murlok.io top-player",
+          "updated": "2026-12-10T00:30:37.266675Z",
+          "exportString": "CgEASWsDSHNyPDXnbxuIhH3ZdDAAAAAAgGDjZMziZmZGjxMzMzYmZmlhxMzMLmZmBAAiZW2GbsYZxMNmZGmMbMzYBwMLGLAwMDADLDjZYM",
+          "notes": [
+            "Player: unclechollie",
+            "RankIndex: 3"
+          ],
+          "confidence": "low",
+          "confidenceScore": 38,
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=2.9 (3.2%), updated=2026-12-10T00:30:37.266675Z",
+          "sampleSize": 50,
+          "agreementCount": 2,
+          "agreementRatio": 0.04,
+          "distinctSourceCount": 1,
+          "distinctFamilyCount": 1,
+          "consensusBreakdown": {
+            "murlok": {
+              "contributors": 2,
+              "familyBest": 80.4,
+              "popularityBonus": 9.51,
+              "familySupport": 89.91
+            }
+          },
+          "selectedTalents": {
+            "class": [
+              {
+                "slug": "berserker-stance",
+                "rank": 1
+              },
+              {
+                "slug": "defensive-stance",
+                "rank": 1
+              },
+              {
+                "slug": "war-machine",
+                "rank": 1
+              },
+              {
+                "slug": "thunder-clap",
+                "rank": 1
+              },
+              {
+                "slug": "impending-victory",
+                "rank": 1
+              },
+              {
+                "slug": "heroic-leap",
+                "rank": 1
+              },
+              {
+                "slug": "crackling-thunder",
+                "rank": 1
+              },
+              {
+                "slug": "storm-bolt",
+                "rank": 1
+              },
+              {
+                "slug": "storm-of-blood",
+                "rank": 1
+              },
+              {
+                "slug": "frothing-berserker",
+                "rank": 1
+              },
+              {
+                "slug": "bounding-stride",
+                "rank": 1
+              },
+              {
+                "slug": "pain-and-gain",
+                "rank": 1
+              },
+              {
+                "slug": "intervene",
+                "rank": 1
+              },
+              {
+                "slug": "shockwave",
+                "rank": 1
+              },
+              {
+                "slug": "rallying-cry",
+                "rank": 1
+              },
+              {
+                "slug": "field-dressing",
+                "rank": 1
+              },
+              {
+                "slug": "spell-reflection",
+                "rank": 1
+              },
+              {
+                "slug": "berserker-shout",
+                "rank": 1
+              },
+              {
+                "slug": "intimidating-shout",
+                "rank": 1
+              },
+              {
+                "slug": "honed-reflexes",
+                "rank": 1
+              },
+              {
+                "slug": "armored-to-the-teeth",
+                "rank": 2
+              },
+              {
+                "slug": "double-time",
+                "rank": 1
+              },
+              {
+                "slug": "reinforced-plates",
+                "rank": 2
+              },
+              {
+                "slug": "barbaric-training",
+                "rank": 1
+              },
+              {
+                "slug": "resonant-voice",
+                "rank": 1
+              },
+              {
+                "slug": "cruel-strikes",
+                "rank": 2
+              },
+              {
+                "slug": "dual-wield-specialization",
+                "rank": 2
+              },
+              {
+                "slug": "wild-strikes",
+                "rank": 2
+              },
+              {
+                "slug": "anger-management",
+                "rank": 1
+              },
+              {
+                "slug": "champion's-spear",
+                "rank": 1
+              },
+              {
+                "slug": "battlefield-commander",
+                "rank": 1
+              }
+            ],
+            "spec": [
+              {
+                "slug": "bloodthirst",
+                "rank": 1
+              },
+              {
+                "slug": "raging-blow",
+                "rank": 1
+              },
+              {
+                "slug": "sudden-death",
+                "rank": 1
+              },
+              {
+                "slug": "frenzied-enrage",
+                "rank": 1
+              },
+              {
+                "slug": "improved-execute",
+                "rank": 1
+              },
+              {
+                "slug": "focus-in-chaos",
+                "rank": 1
+              },
+              {
+                "slug": "enraged-regeneration",
+                "rank": 1
+              },
+              {
+                "slug": "warpaint",
+                "rank": 1
+              },
+              {
+                "slug": "improved-whirlwind",
+                "rank": 1
+              },
+              {
+                "slug": "massacre",
+                "rank": 1
+              },
+              {
+                "slug": "fresh-meat",
+                "rank": 1
+              },
+              {
+                "slug": "invigorating-fury",
+                "rank": 1
+              },
+              {
+                "slug": "rampage",
+                "rank": 1
+              },
+              {
+                "slug": "improved-raging-blow",
+                "rank": 1
+              },
+              {
+                "slug": "spite",
+                "rank": 2
+              },
+              {
+                "slug": "hack-and-slash",
+                "rank": 1
+              },
+              {
+                "slug": "cruelty",
+                "rank": 2
+              },
+              {
+                "slug": "meat-cleaver",
+                "rank": 1
+              },
+              {
+                "slug": "recklessness",
+                "rank": 1
+              },
+              {
+                "slug": "wrath-and-fury",
+                "rank": 1
+              },
+              {
+                "slug": "frenzy",
+                "rank": 1
+              },
+              {
+                "slug": "critical-thinking",
+                "rank": 2
+              },
+              {
+                "slug": "odyn's-fury",
+                "rank": 1
+              },
+              {
+                "slug": "surge-of-adrenaline",
+                "rank": 1
+              },
+              {
+                "slug": "executioner's-wrath",
+                "rank": 1
+              },
+              {
+                "slug": "reckless-abandon",
+                "rank": 1
+              },
+              {
+                "slug": "avatar",
+                "rank": 1
+              },
+              {
+                "slug": "rampaging-berserker",
+                "rank": 4
+              }
+            ],
+            "hero": [
+              {
+                "slug": "lightning-strikes",
+                "rank": 1
+              },
+              {
+                "slug": "crashing-thunder",
+                "rank": 1
+              },
+              {
+                "slug": "ground-current",
+                "rank": 1
+              },
+              {
+                "slug": "strength-of-the-mountain",
+                "rank": 1
+              },
+              {
+                "slug": "storm-surge",
+                "rank": 1
+              },
+              {
+                "slug": "thunder-blast",
+                "rank": 1
+              },
+              {
+                "slug": "storm-shield",
+                "rank": 1
+              },
+              {
+                "slug": "keep-your-feet-on-the-ground",
+                "rank": 1
+              },
+              {
+                "slug": "conductivity",
+                "rank": 1
+              },
+              {
+                "slug": "flashing-skies",
+                "rank": 1
+              },
+              {
+                "slug": "thorim's-might",
+                "rank": 1
+              },
+              {
+                "slug": "burst-of-power",
+                "rank": 1
+              },
+              {
+                "slug": "capacitance",
+                "rank": 1
+              },
+              {
+                "slug": "avatar-of-the-storm",
+                "rank": 1
+              }
+            ]
           }
         }
       },
@@ -332,12 +658,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CkEAAAAAAAAAAAAAAAAAAAAAAkBAAGzYmZmZmxsZmZZGjxoxMGWMzMzYGmZAAAAwyMDwMGgB2glFjGzAYWwMbAzMDmNAYmBAgZgxA",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -447,12 +773,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CEEAAAAAAAAAAAAAAAAAAAAAAAAAALAwMAAD2GzMzMjZmZBmZYZsZmFjmYYMzMMmtMAMAsB2YZmZmlZbmZ2aAAAAWAGsZgZMDzAAYmhZMGGA",
           "notes": [],
           "confidence": "medium",
           "confidenceScore": 62,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/3 (33.3%), margin=26.0 (48.1%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/3 (33.3%), margin=26.0 (48.1%), updated=2026-12-10 02:00:24",
           "sampleSize": 3,
           "agreementCount": 1,
           "agreementRatio": 0.333,
@@ -614,12 +940,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CIEAAAAAAAAAAAAAAAAAAAAAAsZeAzyYGzYmZWWGjZZWmlZMAADAAAAAAaamhZMzwY2aDADMgZw2AAAAgZmttlWmZsYZBDAYGGDAmZAYmZQGL",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -755,12 +1081,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CYEAAAAAAAAAAAAAAAAAAAAAAAAAAAwoZbbmZWGzMzAAAAAAYmyYGmZsNmthZ2mxYMGmxCbAYWmtZmZrBAAAWAMAYMDDMjZmNgZmhxMGMA",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 55,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=19.0 (35.2%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=19.0 (35.2%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -809,6 +1135,344 @@
                 "consensusHero": "Herald of the Sun"
               }
             }
+          }
+        },
+        "pvp": {
+          "title": "Retribution — PvP (Solo Shuffle)",
+          "source": "Murlok.io top-player",
+          "updated": "2026-12-09T16:40:27.338652Z",
+          "exportString": "CYEAzbn3egSOtoSwvPw1U1vTLAAAAAANLbzMzyYmZMAAAAAAzUmlZYmx2w2wMLz4BMmZYGLsNAMLzyMzs1Mz0iZMDAYBwAYmxMGDmxwGMzMzwYYwA",
+          "notes": [
+            "Player: æómîñé",
+            "RankIndex: 1"
+          ],
+          "confidence": "low",
+          "confidenceScore": 38,
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=2.9 (3.2%), updated=2026-12-09T16:40:27.338652Z",
+          "sampleSize": 50,
+          "agreementCount": 2,
+          "agreementRatio": 0.04,
+          "distinctSourceCount": 1,
+          "distinctFamilyCount": 1,
+          "consensusBreakdown": {
+            "murlok": {
+              "contributors": 2,
+              "familyBest": 80.4,
+              "popularityBonus": 9.51,
+              "familySupport": 89.91
+            }
+          },
+          "selectedTalents": {
+            "class": [
+              {
+                "slug": "lay-on-hands",
+                "rank": 1
+              },
+              {
+                "slug": "auras-of-the-resolute",
+                "rank": 1
+              },
+              {
+                "slug": "hammer-of-wrath",
+                "rank": 1
+              },
+              {
+                "slug": "empyreal-ward",
+                "rank": 1
+              },
+              {
+                "slug": "fist-of-justice",
+                "rank": 1
+              },
+              {
+                "slug": "blinding-light",
+                "rank": 1
+              },
+              {
+                "slug": "healing-hands",
+                "rank": 1
+              },
+              {
+                "slug": "guided-prayer",
+                "rank": 1
+              },
+              {
+                "slug": "divine-steed",
+                "rank": 1
+              },
+              {
+                "slug": "greater-judgment",
+                "rank": 1
+              },
+              {
+                "slug": "holy-reprieve",
+                "rank": 1
+              },
+              {
+                "slug": "shield-of-vengeance",
+                "rank": 1
+              },
+              {
+                "slug": "cavalier",
+                "rank": 1
+              },
+              {
+                "slug": "blessing-of-freedom",
+                "rank": 1
+              },
+              {
+                "slug": "rebuke",
+                "rank": 1
+              },
+              {
+                "slug": "divine-toll",
+                "rank": 1
+              },
+              {
+                "slug": "unbound-freedom",
+                "rank": 1
+              },
+              {
+                "slug": "sanctified-plates",
+                "rank": 2
+              },
+              {
+                "slug": "blessing-of-sacrifice",
+                "rank": 1
+              },
+              {
+                "slug": "divine-resonance",
+                "rank": 1
+              },
+              {
+                "slug": "blessing-of-protection",
+                "rank": 1
+              },
+              {
+                "slug": "consecrated-ground",
+                "rank": 1
+              },
+              {
+                "slug": "holy-aegis",
+                "rank": 1
+              },
+              {
+                "slug": "sacrifice-of-the-just",
+                "rank": 1
+              },
+              {
+                "slug": "divine-purpose",
+                "rank": 1
+              },
+              {
+                "slug": "unbreakable-spirit",
+                "rank": 1
+              },
+              {
+                "slug": "holy-ritual",
+                "rank": 1
+              },
+              {
+                "slug": "blessed-calling",
+                "rank": 1
+              },
+              {
+                "slug": "inspired-guard",
+                "rank": 1
+              },
+              {
+                "slug": "light's-revocation",
+                "rank": 1
+              },
+              {
+                "slug": "seal-of-might",
+                "rank": 2
+              },
+              {
+                "slug": "vengeful-wrath",
+                "rank": 2
+              },
+              {
+                "slug": "lightbearer",
+                "rank": 1
+              },
+              {
+                "slug": "blessing-of-dusk",
+                "rank": 1
+              }
+            ],
+            "spec": [
+              {
+                "slug": "blade-of-justice",
+                "rank": 1
+              },
+              {
+                "slug": "divine-storm",
+                "rank": 1
+              },
+              {
+                "slug": "expurgation",
+                "rank": 1
+              },
+              {
+                "slug": "swift-justice",
+                "rank": 1
+              },
+              {
+                "slug": "judgment-of-justice",
+                "rank": 1
+              },
+              {
+                "slug": "avenging-wrath",
+                "rank": 1
+              },
+              {
+                "slug": "final-verdict",
+                "rank": 1
+              },
+              {
+                "slug": "improved-blade-of-justice",
+                "rank": 1
+              },
+              {
+                "slug": "art-of-war",
+                "rank": 1
+              },
+              {
+                "slug": "jurisdiction",
+                "rank": 1
+              },
+              {
+                "slug": "rush-of-light",
+                "rank": 1
+              },
+              {
+                "slug": "holy-flames",
+                "rank": 1
+              },
+              {
+                "slug": "improved-judgment",
+                "rank": 1
+              },
+              {
+                "slug": "zealot's-fervor",
+                "rank": 1
+              },
+              {
+                "slug": "heart-of-the-crusader",
+                "rank": 2
+              },
+              {
+                "slug": "highlord's-wrath",
+                "rank": 1
+              },
+              {
+                "slug": "crusading-strikes",
+                "rank": 1
+              },
+              {
+                "slug": "blessed-champion",
+                "rank": 1
+              },
+              {
+                "slug": "burning-crusade",
+                "rank": 1
+              },
+              {
+                "slug": "blades-of-light",
+                "rank": 2
+              },
+              {
+                "slug": "wake-of-ashes",
+                "rank": 1
+              },
+              {
+                "slug": "divine-wrath",
+                "rank": 2
+              },
+              {
+                "slug": "seething-flames",
+                "rank": 1
+              },
+              {
+                "slug": "empyrean-legacy",
+                "rank": 1
+              },
+              {
+                "slug": "radiant-glory",
+                "rank": 1
+              },
+              {
+                "slug": "burn-to-ash",
+                "rank": 1
+              },
+              {
+                "slug": "crusade",
+                "rank": 1
+              },
+              {
+                "slug": "light-within",
+                "rank": 4
+              }
+            ],
+            "hero": [
+              {
+                "slug": "dawnlight",
+                "rank": 1
+              },
+              {
+                "slug": "morning-star",
+                "rank": 1
+              },
+              {
+                "slug": "eternal-flame",
+                "rank": 1
+              },
+              {
+                "slug": "luminosity",
+                "rank": 1
+              },
+              {
+                "slug": "endless-gleam",
+                "rank": 1
+              },
+              {
+                "slug": "will-of-the-dawn",
+                "rank": 1
+              },
+              {
+                "slug": "blessing-of-an'she",
+                "rank": 1
+              },
+              {
+                "slug": "sun-sear",
+                "rank": 1
+              },
+              {
+                "slug": "solar-grace",
+                "rank": 1
+              },
+              {
+                "slug": "aurora",
+                "rank": 1
+              },
+              {
+                "slug": "walk-into-light",
+                "rank": 1
+              },
+              {
+                "slug": "second-sunrise",
+                "rank": 1
+              },
+              {
+                "slug": "born-in-sunlight",
+                "rank": 1
+              },
+              {
+                "slug": "sun's-avatar",
+                "rank": 1
+              }
+            ]
           }
         }
       }
@@ -882,12 +1546,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "C0PAAAAAAAAAAAAAAAAAAAAAAAMmxwCsAzwQDbAAYGzMzsYGzMzMjZGMzYmhZGzMzYbmZYMDLDNDAAAAAAAAmHYMzAmZDAzCYbAYA",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 55,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=19.0 (35.2%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=19.0 (35.2%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -1023,12 +1687,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "C4PAAAAAAAAAAAAAAAAAAAAAAwGMwMGNWGAzgNAAAAAAAAwMmZmx2MmZGzwyYaGDmltlZmZmZmZmZhZWGmBAAwDMGDAzYDMAbMz2MG",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -1141,12 +1805,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "C8PAAAAAAAAAAAAAAAAAAAAAAMWgBmxoxyAYGw2MzMzMjZbeAAAAAAAzYmZGbzYMjZYZMNDAAAwAAjllZGLYmZ8AjxAwM2AjxMzmBA",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -1252,12 +1916,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CMQAAAAAAAAAAAAAAAAAAAAAAYmlZmFDGAAAAAYWGsNDAAAAAotlxMzMzMGLzMzsNzyMz8AmxMjxwMjxAYgFYGjGzCgtBsZAwMzYMA",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -1299,6 +1963,332 @@
               "sameAsConsensus": true,
               "differs": null
             }
+          }
+        },
+        "pvp": {
+          "title": "Assassination — PvP (Solo Shuffle)",
+          "source": "Murlok.io top-player",
+          "updated": "2026-12-09T16:38:50.42856Z",
+          "exportString": "CMQA5HmDzx68KWyrW/8Y781L7bmlxsZGAAAAAAz2MmtZAAAAAAtsMMDzMGLzMzsNzyMjZmZMDmxMmxwgtZ2GLMmxs0YWWGmsNMsNDbzMYmZwA",
+          "notes": [
+            "Player: krupiu",
+            "RankIndex: 5"
+          ],
+          "confidence": "low",
+          "confidenceScore": 38,
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=3.5 (3.9%), updated=2026-12-09T16:38:50.42856Z",
+          "sampleSize": 50,
+          "agreementCount": 2,
+          "agreementRatio": 0.04,
+          "distinctSourceCount": 1,
+          "distinctFamilyCount": 1,
+          "consensusBreakdown": {
+            "murlok": {
+              "contributors": 2,
+              "familyBest": 80.4,
+              "popularityBonus": 9.51,
+              "familySupport": 89.91
+            }
+          },
+          "selectedTalents": {
+            "class": [
+              {
+                "slug": "shiv",
+                "rank": 1
+              },
+              {
+                "slug": "blind",
+                "rank": 1
+              },
+              {
+                "slug": "cloak-of-shadows",
+                "rank": 1
+              },
+              {
+                "slug": "fleet-footed",
+                "rank": 1
+              },
+              {
+                "slug": "gouge",
+                "rank": 1
+              },
+              {
+                "slug": "thrill-seeking",
+                "rank": 1
+              },
+              {
+                "slug": "master-poisoner",
+                "rank": 1
+              },
+              {
+                "slug": "elusiveness",
+                "rank": 1
+              },
+              {
+                "slug": "blackjack",
+                "rank": 1
+              },
+              {
+                "slug": "improved-wound-poison",
+                "rank": 1
+              },
+              {
+                "slug": "deadened-nerves",
+                "rank": 1
+              },
+              {
+                "slug": "quick-fingers",
+                "rank": 1
+              },
+              {
+                "slug": "improved-sprint",
+                "rank": 1
+              },
+              {
+                "slug": "superior-mixture",
+                "rank": 1
+              },
+              {
+                "slug": "evasion",
+                "rank": 1
+              },
+              {
+                "slug": "virulent-poisons",
+                "rank": 1
+              },
+              {
+                "slug": "graceful-guile",
+                "rank": 1
+              },
+              {
+                "slug": "featherfoot",
+                "rank": 1
+              },
+              {
+                "slug": "atrophic-poison",
+                "rank": 1
+              },
+              {
+                "slug": "deadly-precision",
+                "rank": 1
+              },
+              {
+                "slug": "deep-cuts",
+                "rank": 1
+              },
+              {
+                "slug": "danger-sense",
+                "rank": 1
+              },
+              {
+                "slug": "swift-slasher",
+                "rank": 1
+              },
+              {
+                "slug": "tight-spender",
+                "rank": 1
+              },
+              {
+                "slug": "leeching-poison",
+                "rank": 1
+              },
+              {
+                "slug": "alacrity",
+                "rank": 2
+              },
+              {
+                "slug": "soothing-darkness",
+                "rank": 1
+              },
+              {
+                "slug": "vigor",
+                "rank": 2
+              },
+              {
+                "slug": "subterfuge",
+                "rank": 2
+              },
+              {
+                "slug": "thistle-tea",
+                "rank": 1
+              },
+              {
+                "slug": "deeper-stratagem",
+                "rank": 1
+              },
+              {
+                "slug": "without-a-trace",
+                "rank": 1
+              }
+            ],
+            "spec": [
+              {
+                "slug": "deadly-poison",
+                "rank": 1
+              },
+              {
+                "slug": "motivated-murderer",
+                "rank": 1
+              },
+              {
+                "slug": "path-of-blood",
+                "rank": 1
+              },
+              {
+                "slug": "crimson-tempest",
+                "rank": 1
+              },
+              {
+                "slug": "internal-bleeding",
+                "rank": 1
+              },
+              {
+                "slug": "improved-garrote",
+                "rank": 1
+              },
+              {
+                "slug": "seal-fate",
+                "rank": 1
+              },
+              {
+                "slug": "doomblade",
+                "rank": 1
+              },
+              {
+                "slug": "razor-wire",
+                "rank": 1
+              },
+              {
+                "slug": "bloody-mess",
+                "rank": 1
+              },
+              {
+                "slug": "deathmark",
+                "rank": 1
+              },
+              {
+                "slug": "sanguine-stratagem",
+                "rank": 1
+              },
+              {
+                "slug": "iron-wire",
+                "rank": 1
+              },
+              {
+                "slug": "fatal-concoction",
+                "rank": 2
+              },
+              {
+                "slug": "finish-the-job",
+                "rank": 1
+              },
+              {
+                "slug": "lethal-dose",
+                "rank": 2
+              },
+              {
+                "slug": "venomous-wounds",
+                "rank": 1
+              },
+              {
+                "slug": "systemic-failure",
+                "rank": 1
+              },
+              {
+                "slug": "kingsbane",
+                "rank": 1
+              },
+              {
+                "slug": "rapid-injection",
+                "rank": 2
+              },
+              {
+                "slug": "shrouded-suffocation",
+                "rank": 1
+              },
+              {
+                "slug": "inspiring-strike",
+                "rank": 1
+              },
+              {
+                "slug": "avulsion",
+                "rank": 1
+              },
+              {
+                "slug": "scent-of-blood",
+                "rank": 2
+              },
+              {
+                "slug": "dragon-tempered-blades",
+                "rank": 1
+              },
+              {
+                "slug": "sudden-demise",
+                "rank": 1
+              },
+              {
+                "slug": "implacable",
+                "rank": 4
+              }
+            ],
+            "hero": [
+              {
+                "slug": "hand-of-fate",
+                "rank": 1
+              },
+              {
+                "slug": "tempted-fate",
+                "rank": 1
+              },
+              {
+                "slug": "mean-streak",
+                "rank": 1
+              },
+              {
+                "slug": "inexorable-march",
+                "rank": 1
+              },
+              {
+                "slug": "sometimes-lucky",
+                "rank": 1
+              },
+              {
+                "slug": "deal-fate",
+                "rank": 1
+              },
+              {
+                "slug": "fate-intertwined",
+                "rank": 1
+              },
+              {
+                "slug": "edge-case",
+                "rank": 1
+              },
+              {
+                "slug": "controlled-chaos",
+                "rank": 1
+              },
+              {
+                "slug": "delivered-doom",
+                "rank": 1
+              },
+              {
+                "slug": "overflowing-purse",
+                "rank": 1
+              },
+              {
+                "slug": "rush-to-the-inevitable",
+                "rank": 1
+              },
+              {
+                "slug": "ravenholdt-mint",
+                "rank": 1
+              },
+              {
+                "slug": "lucky-coin",
+                "rank": 1
+              }
+            ]
           }
         }
       },
@@ -1367,12 +2357,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CQQAAAAAAAAAAAAAAAAAAAAAAAgx2MMzMjZmtZmZMzMzsAmZbaZw2MAAAAAgZbZmZGmZmZWMzMbDAAAAjBAjZxwADMLsQLsxAMzgBG",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 55,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=19.0 (35.2%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=19.0 (35.2%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -1413,6 +2403,336 @@
               "sameAsConsensus": true,
               "differs": null
             }
+          }
+        },
+        "pvp": {
+          "title": "Outlaw — PvP (Solo Shuffle)",
+          "source": "Murlok.io top-player",
+          "updated": "2026-12-09T16:27:11.228533Z",
+          "exportString": "CQQA5HmDzx68KWyrW/8Y781L7DgZ2mhZMDzsNzMzMjxssYmZmtplBbzAAAAAAssMzMYmxMLmZGDAAAgZYgBz2sYmZGNzsxsxy20CLMAzMzMD8BA",
+          "notes": [
+            "Player: rãz",
+            "RankIndex: 8"
+          ],
+          "confidence": "low",
+          "confidenceScore": 41,
+          "confidenceRationale": "support=91.9, families=1, sources=1, agreement=6/50 (12.0%), margin=2.0 (2.1%), updated=2026-12-09T16:27:11.228533Z",
+          "sampleSize": 50,
+          "agreementCount": 6,
+          "agreementRatio": 0.12,
+          "distinctSourceCount": 1,
+          "distinctFamilyCount": 1,
+          "consensusBreakdown": {
+            "murlok": {
+              "contributors": 6,
+              "familyBest": 75.04,
+              "popularityBonus": 16.84,
+              "familySupport": 91.88
+            }
+          },
+          "selectedTalents": {
+            "class": [
+              {
+                "slug": "blind",
+                "rank": 1
+              },
+              {
+                "slug": "cloak-of-shadows",
+                "rank": 1
+              },
+              {
+                "slug": "fleet-footed",
+                "rank": 1
+              },
+              {
+                "slug": "gouge",
+                "rank": 1
+              },
+              {
+                "slug": "thrill-seeking",
+                "rank": 1
+              },
+              {
+                "slug": "master-poisoner",
+                "rank": 1
+              },
+              {
+                "slug": "elusiveness",
+                "rank": 1
+              },
+              {
+                "slug": "tricks-of-the-trade",
+                "rank": 1
+              },
+              {
+                "slug": "improved-wound-poison",
+                "rank": 1
+              },
+              {
+                "slug": "nimble-fingers",
+                "rank": 1
+              },
+              {
+                "slug": "deadened-nerves",
+                "rank": 1
+              },
+              {
+                "slug": "quick-fingers",
+                "rank": 1
+              },
+              {
+                "slug": "improved-sprint",
+                "rank": 1
+              },
+              {
+                "slug": "superior-mixture",
+                "rank": 1
+              },
+              {
+                "slug": "evasion",
+                "rank": 1
+              },
+              {
+                "slug": "iron-stomach",
+                "rank": 1
+              },
+              {
+                "slug": "graceful-guile",
+                "rank": 1
+              },
+              {
+                "slug": "featherfoot",
+                "rank": 1
+              },
+              {
+                "slug": "deadly-precision",
+                "rank": 1
+              },
+              {
+                "slug": "deep-cuts",
+                "rank": 1
+              },
+              {
+                "slug": "unbreakable-stride",
+                "rank": 1
+              },
+              {
+                "slug": "danger-sense",
+                "rank": 1
+              },
+              {
+                "slug": "swift-slasher",
+                "rank": 1
+              },
+              {
+                "slug": "tight-spender",
+                "rank": 1
+              },
+              {
+                "slug": "leeching-poison",
+                "rank": 1
+              },
+              {
+                "slug": "recuperator",
+                "rank": 1
+              },
+              {
+                "slug": "alacrity",
+                "rank": 2
+              },
+              {
+                "slug": "vigor",
+                "rank": 2
+              },
+              {
+                "slug": "supercharger",
+                "rank": 2
+              },
+              {
+                "slug": "thistle-tea",
+                "rank": 1
+              },
+              {
+                "slug": "forced-induction",
+                "rank": 1
+              },
+              {
+                "slug": "deeper-stratagem",
+                "rank": 1
+              }
+            ],
+            "spec": [
+              {
+                "slug": "opportunity",
+                "rank": 1
+              },
+              {
+                "slug": "combat-stamina",
+                "rank": 1
+              },
+              {
+                "slug": "adrenaline-rush",
+                "rank": 1
+              },
+              {
+                "slug": "retractable-hook",
+                "rank": 1
+              },
+              {
+                "slug": "expert-duelist",
+                "rank": 1
+              },
+              {
+                "slug": "combat-potency",
+                "rank": 1
+              },
+              {
+                "slug": "precision-shot",
+                "rank": 1
+              },
+              {
+                "slug": "crescendo-of-violence",
+                "rank": 1
+              },
+              {
+                "slug": "devious-stratagem",
+                "rank": 1
+              },
+              {
+                "slug": "fatal-flourish",
+                "rank": 1
+              },
+              {
+                "slug": "quick-draw",
+                "rank": 1
+              },
+              {
+                "slug": "ruthlessness",
+                "rank": 1
+              },
+              {
+                "slug": "blade-rush",
+                "rank": 1
+              },
+              {
+                "slug": "loaded-dice",
+                "rank": 1
+              },
+              {
+                "slug": "thief's-versatility",
+                "rank": 1
+              },
+              {
+                "slug": "heavy-hitter",
+                "rank": 2
+              },
+              {
+                "slug": "improved-adrenaline-rush",
+                "rank": 1
+              },
+              {
+                "slug": "ace-up-your-sleeve",
+                "rank": 2
+              },
+              {
+                "slug": "find-an-opening",
+                "rank": 1
+              },
+              {
+                "slug": "acrobatic-strikes",
+                "rank": 1
+              },
+              {
+                "slug": "menacing-rush",
+                "rank": 1
+              },
+              {
+                "slug": "zero-in",
+                "rank": 1
+              },
+              {
+                "slug": "summarily-dispatched",
+                "rank": 2
+              },
+              {
+                "slug": "dragon-bone-dice",
+                "rank": 1
+              },
+              {
+                "slug": "fan-the-hammer",
+                "rank": 2
+              },
+              {
+                "slug": "fast-action",
+                "rank": 1
+              },
+              {
+                "slug": "preparation",
+                "rank": 1
+              },
+              {
+                "slug": "gravedigger",
+                "rank": 3
+              }
+            ],
+            "hero": [
+              {
+                "slug": "hand-of-fate",
+                "rank": 1
+              },
+              {
+                "slug": "tempted-fate",
+                "rank": 1
+              },
+              {
+                "slug": "mean-streak",
+                "rank": 1
+              },
+              {
+                "slug": "death's-arrival",
+                "rank": 1
+              },
+              {
+                "slug": "sometimes-lucky",
+                "rank": 1
+              },
+              {
+                "slug": "deal-fate",
+                "rank": 1
+              },
+              {
+                "slug": "fate-intertwined",
+                "rank": 1
+              },
+              {
+                "slug": "edge-case",
+                "rank": 1
+              },
+              {
+                "slug": "controlled-chaos",
+                "rank": 1
+              },
+              {
+                "slug": "delivered-doom",
+                "rank": 1
+              },
+              {
+                "slug": "destiny-defined",
+                "rank": 1
+              },
+              {
+                "slug": "rush-to-the-inevitable",
+                "rank": 1
+              },
+              {
+                "slug": "ravenholdt-mint",
+                "rank": 1
+              },
+              {
+                "slug": "lucky-coin",
+                "rank": 1
+              }
+            ]
           }
         }
       },
@@ -1476,12 +2796,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CUQAAAAAAAAAAAAAAAAAAAAAAAgx2MAAAAAwsMGLTMbLjxMDjZmZmZGGbzYGbbzMzMzMjBjZ2GAAAAGMmFzyADYBsMMBmFMDzMAzYA",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -1567,6 +2887,340 @@
               }
             }
           }
+        },
+        "pvp": {
+          "title": "Subtlety — PvP (Solo Shuffle)",
+          "source": "Murlok.io top-player",
+          "updated": "2026-12-09T16:42:37.264318Z",
+          "exportString": "CUQA5HmDzx68KWyrW/8Y781L7DgZ2mBAAAAAmlZmZZiZZbMmZMDMzMzsMzsNjZmllhBzMGwMGAAAAGmhNzyMmlZYsww2MbTL0ysxMDzMzMYmZA",
+          "notes": [
+            "Player: poohpumpah",
+            "RankIndex: 3"
+          ],
+          "confidence": "low",
+          "confidenceScore": 39,
+          "confidenceRationale": "support=94.3, families=1, sources=1, agreement=4/50 (8.0%), margin=1.9 (2.0%), updated=2026-12-09T16:42:37.264318Z",
+          "sampleSize": 50,
+          "agreementCount": 4,
+          "agreementRatio": 0.08,
+          "distinctSourceCount": 1,
+          "distinctFamilyCount": 1,
+          "consensusBreakdown": {
+            "murlok": {
+              "contributors": 4,
+              "familyBest": 80.4,
+              "popularityBonus": 13.93,
+              "familySupport": 94.33
+            }
+          },
+          "selectedTalents": {
+            "class": [
+              {
+                "slug": "shiv",
+                "rank": 1
+              },
+              {
+                "slug": "blind",
+                "rank": 1
+              },
+              {
+                "slug": "cloak-of-shadows",
+                "rank": 1
+              },
+              {
+                "slug": "toxic-stiletto",
+                "rank": 1
+              },
+              {
+                "slug": "fleet-footed",
+                "rank": 1
+              },
+              {
+                "slug": "gouge",
+                "rank": 1
+              },
+              {
+                "slug": "thrill-seeking",
+                "rank": 1
+              },
+              {
+                "slug": "shadowrunner",
+                "rank": 1
+              },
+              {
+                "slug": "master-poisoner",
+                "rank": 1
+              },
+              {
+                "slug": "elusiveness",
+                "rank": 1
+              },
+              {
+                "slug": "tricks-of-the-trade",
+                "rank": 1
+              },
+              {
+                "slug": "improved-wound-poison",
+                "rank": 1
+              },
+              {
+                "slug": "deadened-nerves",
+                "rank": 1
+              },
+              {
+                "slug": "quick-fingers",
+                "rank": 1
+              },
+              {
+                "slug": "improved-sprint",
+                "rank": 1
+              },
+              {
+                "slug": "superior-mixture",
+                "rank": 1
+              },
+              {
+                "slug": "evasion",
+                "rank": 1
+              },
+              {
+                "slug": "graceful-guile",
+                "rank": 1
+              },
+              {
+                "slug": "featherfoot",
+                "rank": 1
+              },
+              {
+                "slug": "deadly-precision",
+                "rank": 1
+              },
+              {
+                "slug": "deep-cuts",
+                "rank": 1
+              },
+              {
+                "slug": "danger-sense",
+                "rank": 1
+              },
+              {
+                "slug": "swift-slasher",
+                "rank": 1
+              },
+              {
+                "slug": "improved-ambush",
+                "rank": 1
+              },
+              {
+                "slug": "recuperator",
+                "rank": 1
+              },
+              {
+                "slug": "alacrity",
+                "rank": 2
+              },
+              {
+                "slug": "soothing-darkness",
+                "rank": 1
+              },
+              {
+                "slug": "supercharger",
+                "rank": 2
+              },
+              {
+                "slug": "subterfuge",
+                "rank": 2
+              },
+              {
+                "slug": "forced-induction",
+                "rank": 1
+              },
+              {
+                "slug": "deeper-stratagem",
+                "rank": 1
+              },
+              {
+                "slug": "without-a-trace",
+                "rank": 1
+              }
+            ],
+            "spec": [
+              {
+                "slug": "find-weakness",
+                "rank": 1
+              },
+              {
+                "slug": "improved-backstab",
+                "rank": 1
+              },
+              {
+                "slug": "shadow-blades",
+                "rank": 1
+              },
+              {
+                "slug": "improved-shuriken-storm",
+                "rank": 1
+              },
+              {
+                "slug": "premeditation",
+                "rank": 1
+              },
+              {
+                "slug": "quick-decisions",
+                "rank": 1
+              },
+              {
+                "slug": "shot-in-the-dark",
+                "rank": 1
+              },
+              {
+                "slug": "fade-to-nothing",
+                "rank": 1
+              },
+              {
+                "slug": "master-of-shadows",
+                "rank": 1
+              },
+              {
+                "slug": "shadow-focus",
+                "rank": 1
+              },
+              {
+                "slug": "improved-secret-technique",
+                "rank": 1
+              },
+              {
+                "slug": "relentless-strikes",
+                "rank": 1
+              },
+              {
+                "slug": "warning-signs",
+                "rank": 1
+              },
+              {
+                "slug": "double-dance",
+                "rank": 1
+              },
+              {
+                "slug": "shadowed-finishers",
+                "rank": 1
+              },
+              {
+                "slug": "secret-stratagem",
+                "rank": 1
+              },
+              {
+                "slug": "umbral-edge",
+                "rank": 1
+              },
+              {
+                "slug": "deepening-shadows",
+                "rank": 1
+              },
+              {
+                "slug": "goremaw's-bite",
+                "rank": 1
+              },
+              {
+                "slug": "veiltouched",
+                "rank": 1
+              },
+              {
+                "slug": "replicating-shadows",
+                "rank": 1
+              },
+              {
+                "slug": "improved-find-weakness",
+                "rank": 1
+              },
+              {
+                "slug": "lingering-shadow",
+                "rank": 1
+              },
+              {
+                "slug": "deeper-daggers",
+                "rank": 1
+              },
+              {
+                "slug": "death-perception",
+                "rank": 2
+              },
+              {
+                "slug": "dark-shadow",
+                "rank": 2
+              },
+              {
+                "slug": "shadowcraft",
+                "rank": 1
+              },
+              {
+                "slug": "danse-macabre",
+                "rank": 1
+              },
+              {
+                "slug": "ancient-arts",
+                "rank": 4
+              }
+            ],
+            "hero": [
+              {
+                "slug": "unseen-blade",
+                "rank": 1
+              },
+              {
+                "slug": "surprising-strikes",
+                "rank": 1
+              },
+              {
+                "slug": "smoke",
+                "rank": 1
+              },
+              {
+                "slug": "flawless-form",
+                "rank": 1
+              },
+              {
+                "slug": "hoodwink",
+                "rank": 1
+              },
+              {
+                "slug": "don't-be-suspicious",
+                "rank": 1
+              },
+              {
+                "slug": "devious-distractions",
+                "rank": 1
+              },
+              {
+                "slug": "thousand-cuts",
+                "rank": 1
+              },
+              {
+                "slug": "flashing-steel",
+                "rank": 1
+              },
+              {
+                "slug": "disorienting-strikes",
+                "rank": 1
+              },
+              {
+                "slug": "cloud-cover",
+                "rank": 1
+              },
+              {
+                "slug": "nimble-flurry",
+                "rank": 1
+              },
+              {
+                "slug": "clever-combatant",
+                "rank": 1
+              },
+              {
+                "slug": "coup-de-grace",
+                "rank": 1
+              }
+            ]
+          }
         }
       }
     },
@@ -1639,12 +3293,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CAQAAAAAAAAAAAAAAAAAAAAAAADsMDWmZMmBmZbmtZmZmxMDAAAAAAAAAgxYZGMzMjNjZGsZamYAmZDDhxsMAjBLAAwYmZGDmBYmZAmB",
           "notes": [],
           "confidence": "medium",
           "confidenceScore": 65,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/3 (33.3%), margin=33.0 (61.1%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/3 (33.3%), margin=33.0 (61.1%), updated=2026-12-10 02:00:24",
           "sampleSize": 3,
           "agreementCount": 1,
           "agreementRatio": 0.333,
@@ -1705,6 +3359,336 @@
                 "consensusHero": "Oracle"
               }
             }
+          }
+        },
+        "pvp": {
+          "title": "Discipline — PvP (Solo Shuffle)",
+          "source": "Murlok.io top-player",
+          "updated": "2026-12-09T16:40:50.115159Z",
+          "exportString": "CAQAR03Gt7xPmcDNOjs2Zlb3yCDsMGWmZMzMwMbzYmZGjZGAAAAAAAAAAzMzyAzMGLzMzMssYamYwMzMbYIMmtZWmtFjxYxAAwYGGDGAzMzEMA",
+          "notes": [
+            "Player: tinyflux",
+            "RankIndex: 3"
+          ],
+          "confidence": "low",
+          "confidenceScore": 38,
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=3.5 (3.9%), updated=2026-12-09T16:40:50.115159Z",
+          "sampleSize": 50,
+          "agreementCount": 2,
+          "agreementRatio": 0.04,
+          "distinctSourceCount": 1,
+          "distinctFamilyCount": 1,
+          "consensusBreakdown": {
+            "murlok": {
+              "contributors": 2,
+              "familyBest": 80.4,
+              "popularityBonus": 9.51,
+              "familySupport": 89.91
+            }
+          },
+          "selectedTalents": {
+            "class": [
+              {
+                "slug": "improved-flash-heal",
+                "rank": 1
+              },
+              {
+                "slug": "angelic-feather",
+                "rank": 1
+              },
+              {
+                "slug": "mind-blast",
+                "rank": 1
+              },
+              {
+                "slug": "dispel-magic",
+                "rank": 1
+              },
+              {
+                "slug": "spiritual-guidance",
+                "rank": 1
+              },
+              {
+                "slug": "psychic-scream",
+                "rank": 1
+              },
+              {
+                "slug": "leap-of-faith",
+                "rank": 1
+              },
+              {
+                "slug": "power-infusion",
+                "rank": 1
+              },
+              {
+                "slug": "painful-invocation",
+                "rank": 1
+              },
+              {
+                "slug": "sheer-terror",
+                "rank": 1
+              },
+              {
+                "slug": "surge-of-light",
+                "rank": 1
+              },
+              {
+                "slug": "body-and-soul",
+                "rank": 1
+              },
+              {
+                "slug": "mass-dispel",
+                "rank": 1
+              },
+              {
+                "slug": "twins-of-the-sun-priestess",
+                "rank": 1
+              },
+              {
+                "slug": "mind-control",
+                "rank": 1
+              },
+              {
+                "slug": "psychic-voice",
+                "rank": 1
+              },
+              {
+                "slug": "everlasting-light",
+                "rank": 1
+              },
+              {
+                "slug": "move-with-grace",
+                "rank": 1
+              },
+              {
+                "slug": "twin-disciplines",
+                "rank": 1
+              },
+              {
+                "slug": "dark-enlightenment",
+                "rank": 1
+              },
+              {
+                "slug": "inspiration",
+                "rank": 1
+              },
+              {
+                "slug": "shadow-word:-death",
+                "rank": 1
+              },
+              {
+                "slug": "desperate-prayer",
+                "rank": 1
+              },
+              {
+                "slug": "twist-of-fate",
+                "rank": 2
+              },
+              {
+                "slug": "fade",
+                "rank": 1
+              },
+              {
+                "slug": "protective-light",
+                "rank": 1
+              },
+              {
+                "slug": "improved-fade",
+                "rank": 2
+              },
+              {
+                "slug": "unwavering-will",
+                "rank": 2
+              },
+              {
+                "slug": "phantasm",
+                "rank": 1
+              },
+              {
+                "slug": "angelic-bulwark",
+                "rank": 1
+              },
+              {
+                "slug": "benevolence",
+                "rank": 1
+              },
+              {
+                "slug": "phantom-reach",
+                "rank": 1
+              },
+              {
+                "slug": "translucent-image",
+                "rank": 1
+              }
+            ],
+            "spec": [
+              {
+                "slug": "atonement",
+                "rank": 1
+              },
+              {
+                "slug": "power-word:-radiance",
+                "rank": 1
+              },
+              {
+                "slug": "pain-suppression",
+                "rank": 1
+              },
+              {
+                "slug": "power-of-the-dark-side",
+                "rank": 1
+              },
+              {
+                "slug": "light's-promise",
+                "rank": 1
+              },
+              {
+                "slug": "protector-of-the-frail",
+                "rank": 1
+              },
+              {
+                "slug": "dark-indulgence",
+                "rank": 1
+              },
+              {
+                "slug": "encroaching-shadows",
+                "rank": 1
+              },
+              {
+                "slug": "shield-discipline",
+                "rank": 1
+              },
+              {
+                "slug": "ultimate-penitence",
+                "rank": 1
+              },
+              {
+                "slug": "revel-in-darkness",
+                "rank": 1
+              },
+              {
+                "slug": "holy-ray",
+                "rank": 1
+              },
+              {
+                "slug": "lenience",
+                "rank": 1
+              },
+              {
+                "slug": "purge-the-wicked",
+                "rank": 1
+              },
+              {
+                "slug": "castigation",
+                "rank": 1
+              },
+              {
+                "slug": "pain-and-suffering",
+                "rank": 2
+              },
+              {
+                "slug": "harsh-discipline",
+                "rank": 2
+              },
+              {
+                "slug": "evangelism",
+                "rank": 1
+              },
+              {
+                "slug": "inner-focus",
+                "rank": 1
+              },
+              {
+                "slug": "archangel",
+                "rank": 1
+              },
+              {
+                "slug": "divine-aegis",
+                "rank": 1
+              },
+              {
+                "slug": "borrowed-time",
+                "rank": 2
+              },
+              {
+                "slug": "blaze-of-light",
+                "rank": 2
+              },
+              {
+                "slug": "eternal-barrier",
+                "rank": 1
+              },
+              {
+                "slug": "weal-and-woe",
+                "rank": 1
+              },
+              {
+                "slug": "searing-light",
+                "rank": 1
+              },
+              {
+                "slug": "master-the-darkness",
+                "rank": 4
+              }
+            ],
+            "hero": [
+              {
+                "slug": "guiding-light",
+                "rank": 1
+              },
+              {
+                "slug": "preventive-measures",
+                "rank": 1
+              },
+              {
+                "slug": "preemptive-care",
+                "rank": 1
+              },
+              {
+                "slug": "waste-no-time",
+                "rank": 1
+              },
+              {
+                "slug": "words-of-the-wise",
+                "rank": 1
+              },
+              {
+                "slug": "assured-safety",
+                "rank": 1
+              },
+              {
+                "slug": "save-the-day",
+                "rank": 1
+              },
+              {
+                "slug": "foreseen-circumstances",
+                "rank": 1
+              },
+              {
+                "slug": "prophet's-insight",
+                "rank": 1
+              },
+              {
+                "slug": "desperate-measures",
+                "rank": 1
+              },
+              {
+                "slug": "prompt-prognosis",
+                "rank": 1
+              },
+              {
+                "slug": "piety",
+                "rank": 1
+              },
+              {
+                "slug": "unfolding-vision",
+                "rank": 1
+              },
+              {
+                "slug": "twinsight",
+                "rank": 1
+              }
+            ]
           }
         }
       },
@@ -1771,12 +3755,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CEQAAAAAAAAAAAAAAAAAAAAAAwYAAAAAAAMzMmlxMjZGDzALzMzMAAAAGzsMDmZmx2MmZAMTBwMLYIMmtBYMwiZmBAzYmxYwMAzMDYA",
           "notes": [],
           "confidence": "medium",
           "confidenceScore": 65,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/3 (33.3%), margin=33.0 (61.1%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/3 (33.3%), margin=33.0 (61.1%), updated=2026-12-10 02:00:24",
           "sampleSize": 3,
           "agreementCount": 1,
           "agreementRatio": 0.333,
@@ -1897,12 +3881,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CIQAAAAAAAAAAAAAAAAAAAAAAMMDDAAAAAAAAAAAAmZxMmZbmxMzyMGzw2MzYmZGbIzYxMNAzAMzmZY2MAkxYBAzMgxMzMmNmZbZAmBDA",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -2020,12 +4004,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CoPAAAAAAAAAAAAAAAAAAAAAAwMzyMzMmxMGMLzMz0MLzMjZmBAAAAwgZmZmZMzMjBAzMzMzAAAMmtBGwCYZYCMsAYGDAAmZAYMA",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -2120,6 +4104,344 @@
                 "consensusHero": "Deathbringer"
               }
             }
+          }
+        },
+        "pvp": {
+          "title": "Blood — PvP (Solo Shuffle)",
+          "source": "Murlok.io top-player",
+          "updated": "2026-12-09T16:21:19.423465Z",
+          "exportString": "CoPAkXBWxkyfx9CbGaHonEAhLxYWmZGmHwMzMMbjZmmZbmZMzMAAAAAmZmZmZmZYmZAAjZmZGAAgZmtxwYGbLNW22GmsNMsNAzYGAAmZmZAjB",
+          "notes": [
+            "Player: rahbekius",
+            "RankIndex: 5"
+          ],
+          "confidence": "low",
+          "confidenceScore": 37,
+          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/20 (5.0%), margin=0.0 (0.0%), updated=2026-12-09T16:21:19.423465Z",
+          "sampleSize": 20,
+          "agreementCount": 1,
+          "agreementRatio": 0.05,
+          "distinctSourceCount": 1,
+          "distinctFamilyCount": 1,
+          "consensusBreakdown": {
+            "murlok": {
+              "contributors": 1,
+              "familyBest": 80.4,
+              "popularityBonus": 6,
+              "familySupport": 86.4
+            }
+          },
+          "selectedTalents": {
+            "class": [
+              {
+                "slug": "icebound-fortitude",
+                "rank": 1
+              },
+              {
+                "slug": "death-strike",
+                "rank": 1
+              },
+              {
+                "slug": "raise-dead",
+                "rank": 1
+              },
+              {
+                "slug": "runic-attenuation",
+                "rank": 1
+              },
+              {
+                "slug": "improved-death-strike",
+                "rank": 1
+              },
+              {
+                "slug": "cleaving-strikes",
+                "rank": 1
+              },
+              {
+                "slug": "mind-freeze",
+                "rank": 1
+              },
+              {
+                "slug": "blinding-sleet",
+                "rank": 1
+              },
+              {
+                "slug": "gloom-ward",
+                "rank": 1
+              },
+              {
+                "slug": "wraith-walk",
+                "rank": 1
+              },
+              {
+                "slug": "unholy-momentum",
+                "rank": 2
+              },
+              {
+                "slug": "coldthirst",
+                "rank": 1
+              },
+              {
+                "slug": "proliferating-chill",
+                "rank": 1
+              },
+              {
+                "slug": "veteran-of-the-third-war",
+                "rank": 1
+              },
+              {
+                "slug": "death-pact",
+                "rank": 1
+              },
+              {
+                "slug": "brittle",
+                "rank": 1
+              },
+              {
+                "slug": "icy-talons",
+                "rank": 1
+              },
+              {
+                "slug": "anti-magic-zone",
+                "rank": 1
+              },
+              {
+                "slug": "death-defiance",
+                "rank": 1
+              },
+              {
+                "slug": "unholy-bond",
+                "rank": 1
+              },
+              {
+                "slug": "death's-reach",
+                "rank": 1
+              },
+              {
+                "slug": "anti-magic-barrier",
+                "rank": 1
+              },
+              {
+                "slug": "grip-of-the-dead",
+                "rank": 1
+              },
+              {
+                "slug": "blood-scent",
+                "rank": 1
+              },
+              {
+                "slug": "unholy-endurance",
+                "rank": 1
+              },
+              {
+                "slug": "insidious-chill",
+                "rank": 1
+              },
+              {
+                "slug": "runic-protection",
+                "rank": 1
+              },
+              {
+                "slug": "blood-draw",
+                "rank": 1
+              },
+              {
+                "slug": "rune-mastery",
+                "rank": 2
+              },
+              {
+                "slug": "will-of-the-necropolis",
+                "rank": 2
+              },
+              {
+                "slug": "null-magic",
+                "rank": 1
+              },
+              {
+                "slug": "death's-echo",
+                "rank": 1
+              }
+            ],
+            "spec": [
+              {
+                "slug": "heart-strike",
+                "rank": 1
+              },
+              {
+                "slug": "marrowrend",
+                "rank": 1
+              },
+              {
+                "slug": "blood-boil",
+                "rank": 1
+              },
+              {
+                "slug": "vampiric-blood",
+                "rank": 1
+              },
+              {
+                "slug": "bone-collector",
+                "rank": 1
+              },
+              {
+                "slug": "ossuary",
+                "rank": 1
+              },
+              {
+                "slug": "improved-heart-strike",
+                "rank": 2
+              },
+              {
+                "slug": "heartbreaker",
+                "rank": 1
+              },
+              {
+                "slug": "dancing-rune-weapon",
+                "rank": 1
+              },
+              {
+                "slug": "hemostasis",
+                "rank": 1
+              },
+              {
+                "slug": "gorefiend's-grasp",
+                "rank": 1
+              },
+              {
+                "slug": "improved-bone-shield",
+                "rank": 1
+              },
+              {
+                "slug": "insatiable-blade",
+                "rank": 1
+              },
+              {
+                "slug": "deadly-reach",
+                "rank": 1
+              },
+              {
+                "slug": "rapid-decomposition",
+                "rank": 1
+              },
+              {
+                "slug": "boiling-point",
+                "rank": 1
+              },
+              {
+                "slug": "lifeblood",
+                "rank": 1
+              },
+              {
+                "slug": "everlasting-bond",
+                "rank": 1
+              },
+              {
+                "slug": "voracious",
+                "rank": 1
+              },
+              {
+                "slug": "plague-infusion",
+                "rank": 1
+              },
+              {
+                "slug": "iron-heart",
+                "rank": 1
+              },
+              {
+                "slug": "bloodied-blade",
+                "rank": 1
+              },
+              {
+                "slug": "coagulopathy",
+                "rank": 1
+              },
+              {
+                "slug": "blood-mist",
+                "rank": 1
+              },
+              {
+                "slug": "sanguine-ground",
+                "rank": 1
+              },
+              {
+                "slug": "bloodshot",
+                "rank": 1
+              },
+              {
+                "slug": "red-thirst",
+                "rank": 1
+              },
+              {
+                "slug": "sanguinary-burst",
+                "rank": 1
+              },
+              {
+                "slug": "purgatory",
+                "rank": 1
+              },
+              {
+                "slug": "dance-of-midnight",
+                "rank": 4
+              }
+            ],
+            "hero": [
+              {
+                "slug": "vampiric-strike",
+                "rank": 1
+              },
+              {
+                "slug": "vampiric-speed",
+                "rank": 1
+              },
+              {
+                "slug": "desecrate",
+                "rank": 1
+              },
+              {
+                "slug": "bloody-fortitude",
+                "rank": 1
+              },
+              {
+                "slug": "thrill-of-blood",
+                "rank": 1
+              },
+              {
+                "slug": "infliction-of-sorrow",
+                "rank": 1
+              },
+              {
+                "slug": "frenzied-bloodthirst",
+                "rank": 1
+              },
+              {
+                "slug": "the-blood-is-life",
+                "rank": 1
+              },
+              {
+                "slug": "visceral-strength",
+                "rank": 1
+              },
+              {
+                "slug": "inevitable",
+                "rank": 1
+              },
+              {
+                "slug": "incite-terror",
+                "rank": 1
+              },
+              {
+                "slug": "pact-of-the-san'layn",
+                "rank": 1
+              },
+              {
+                "slug": "transfusion",
+                "rank": 1
+              },
+              {
+                "slug": "gift-of-the-san'layn",
+                "rank": 1
+              }
+            ]
           }
         }
       },
@@ -2321,12 +4643,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CwPAAAAAAAAAAAAAAAAAAAAAAAYmhZMGDz2MzMTz2MzYMjBAAAAAAAgZGDDAWmxMzmZGzMjBGYGbassBYbwGGwMAMmZGzgZGMmxA",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -2387,6 +4709,336 @@
                 "consensusHero": "San'layn"
               }
             }
+          }
+        },
+        "pvp": {
+          "title": "Unholy — PvP (Solo Shuffle)",
+          "source": "Murlok.io top-player",
+          "updated": "2026-12-10T00:26:53.075894Z",
+          "exportString": "CwPAkXBWxkyfx9CbGaHonEAhLBYmBjZGDzyYmZa2mxYmZMDAAAAAAAgZGmZAwywMzyMzYmZMYbmNzMzimZbjZjZbasBgZAYMzMmBzMzMjZMA",
+          "notes": [
+            "Player: smitedk",
+            "RankIndex: 5"
+          ],
+          "confidence": "low",
+          "confidenceScore": 40,
+          "confidenceRationale": "support=94.3, families=1, sources=1, agreement=4/50 (8.0%), margin=4.4 (4.7%), updated=2026-12-10T00:26:53.075894Z",
+          "sampleSize": 50,
+          "agreementCount": 4,
+          "agreementRatio": 0.08,
+          "distinctSourceCount": 1,
+          "distinctFamilyCount": 1,
+          "consensusBreakdown": {
+            "murlok": {
+              "contributors": 4,
+              "familyBest": 80.4,
+              "popularityBonus": 13.93,
+              "familySupport": 94.33
+            }
+          },
+          "selectedTalents": {
+            "class": [
+              {
+                "slug": "icebound-fortitude",
+                "rank": 1
+              },
+              {
+                "slug": "death-strike",
+                "rank": 1
+              },
+              {
+                "slug": "raise-dead",
+                "rank": 1
+              },
+              {
+                "slug": "runic-attenuation",
+                "rank": 1
+              },
+              {
+                "slug": "improved-death-strike",
+                "rank": 1
+              },
+              {
+                "slug": "cleaving-strikes",
+                "rank": 1
+              },
+              {
+                "slug": "mind-freeze",
+                "rank": 1
+              },
+              {
+                "slug": "blinding-sleet",
+                "rank": 1
+              },
+              {
+                "slug": "gloom-ward",
+                "rank": 2
+              },
+              {
+                "slug": "wraith-walk",
+                "rank": 1
+              },
+              {
+                "slug": "unholy-momentum",
+                "rank": 2
+              },
+              {
+                "slug": "enfeeble",
+                "rank": 1
+              },
+              {
+                "slug": "coldthirst",
+                "rank": 1
+              },
+              {
+                "slug": "veteran-of-the-third-war",
+                "rank": 1
+              },
+              {
+                "slug": "death-pact",
+                "rank": 1
+              },
+              {
+                "slug": "brittle",
+                "rank": 1
+              },
+              {
+                "slug": "icy-talons",
+                "rank": 1
+              },
+              {
+                "slug": "anti-magic-zone",
+                "rank": 1
+              },
+              {
+                "slug": "death-defiance",
+                "rank": 1
+              },
+              {
+                "slug": "unholy-bond",
+                "rank": 1
+              },
+              {
+                "slug": "asphyxiate",
+                "rank": 1
+              },
+              {
+                "slug": "anti-magic-barrier",
+                "rank": 1
+              },
+              {
+                "slug": "suppression",
+                "rank": 1
+              },
+              {
+                "slug": "unholy-endurance",
+                "rank": 1
+              },
+              {
+                "slug": "osmosis",
+                "rank": 1
+              },
+              {
+                "slug": "runic-protection",
+                "rank": 1
+              },
+              {
+                "slug": "blood-draw",
+                "rank": 1
+              },
+              {
+                "slug": "rune-mastery",
+                "rank": 2
+              },
+              {
+                "slug": "will-of-the-necropolis",
+                "rank": 2
+              },
+              {
+                "slug": "null-magic",
+                "rank": 1
+              },
+              {
+                "slug": "death's-echo",
+                "rank": 1
+              }
+            ],
+            "spec": [
+              {
+                "slug": "outbreak",
+                "rank": 1
+              },
+              {
+                "slug": "scourge-strike",
+                "rank": 1
+              },
+              {
+                "slug": "sudden-doom",
+                "rank": 1
+              },
+              {
+                "slug": "clawing-shadows",
+                "rank": 1
+              },
+              {
+                "slug": "putrefy",
+                "rank": 1
+              },
+              {
+                "slug": "dark-transformation",
+                "rank": 1
+              },
+              {
+                "slug": "foul-infections",
+                "rank": 1
+              },
+              {
+                "slug": "plague-mastery",
+                "rank": 1
+              },
+              {
+                "slug": "necromancer's-cunning",
+                "rank": 1
+              },
+              {
+                "slug": "ebon-fever",
+                "rank": 1
+              },
+              {
+                "slug": "festering-scythe",
+                "rank": 1
+              },
+              {
+                "slug": "magus-of-the-dead",
+                "rank": 1
+              },
+              {
+                "slug": "infected-claws",
+                "rank": 1
+              },
+              {
+                "slug": "coil-of-devastation",
+                "rank": 1
+              },
+              {
+                "slug": "army-of-the-dead",
+                "rank": 1
+              },
+              {
+                "slug": "reaping",
+                "rank": 1
+              },
+              {
+                "slug": "ghoulish-frenzy",
+                "rank": 1
+              },
+              {
+                "slug": "morbidity",
+                "rank": 1
+              },
+              {
+                "slug": "harbinger-of-doom",
+                "rank": 1
+              },
+              {
+                "slug": "raise-abomination",
+                "rank": 1
+              },
+              {
+                "slug": "unholy-devotion",
+                "rank": 1
+              },
+              {
+                "slug": "blightburst",
+                "rank": 1
+              },
+              {
+                "slug": "putrid-echoes",
+                "rank": 1
+              },
+              {
+                "slug": "doomed-bidding",
+                "rank": 1
+              },
+              {
+                "slug": "unholy-aura",
+                "rank": 2
+              },
+              {
+                "slug": "commander-of-the-dead",
+                "rank": 2
+              },
+              {
+                "slug": "lord-of-the-dead",
+                "rank": 1
+              },
+              {
+                "slug": "outnumber",
+                "rank": 1
+              },
+              {
+                "slug": "forbidden-knowledge",
+                "rank": 4
+              }
+            ],
+            "hero": [
+              {
+                "slug": "vampiric-strike",
+                "rank": 1
+              },
+              {
+                "slug": "vampiric-speed",
+                "rank": 1
+              },
+              {
+                "slug": "blood-soaked-ground",
+                "rank": 1
+              },
+              {
+                "slug": "bloody-fortitude",
+                "rank": 1
+              },
+              {
+                "slug": "thrill-of-blood",
+                "rank": 1
+              },
+              {
+                "slug": "infliction-of-sorrow",
+                "rank": 1
+              },
+              {
+                "slug": "frenzied-bloodthirst",
+                "rank": 1
+              },
+              {
+                "slug": "the-blood-is-life",
+                "rank": 1
+              },
+              {
+                "slug": "visceral-strength",
+                "rank": 1
+              },
+              {
+                "slug": "inevitable",
+                "rank": 1
+              },
+              {
+                "slug": "incite-terror",
+                "rank": 1
+              },
+              {
+                "slug": "sanguine-scent",
+                "rank": 1
+              },
+              {
+                "slug": "transfusion",
+                "rank": 1
+              },
+              {
+                "slug": "gift-of-the-san'layn",
+                "rank": 1
+              }
+            ]
           }
         }
       }
@@ -2463,12 +5115,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CYQAAAAAAAAAAAAAAAAAAAAAAAAAAAzMbLzMGjZZZZMmhBAAAAsYmNYADY2YCMLAwsMzMjx2ipNmZMWmZmZMsMLGLzMjZmFAgZAwMjhhB",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -2530,6 +5182,368 @@
                 "consensusHero": "Farseer"
               }
             }
+          }
+        },
+        "pvp": {
+          "title": "Elemental — PvP (Solo Shuffle)",
+          "source": "Murlok.io top-player",
+          "updated": "2026-12-10T00:35:39.799998Z",
+          "exportString": "CYQALMl7AwW51MWzGneuHE3tPCAAAAzMLLzMGjZZbhxMMDAAAAsYmNYADY2YCZWAgZbMzYmtFTLzMzYsYMzYmZzGzyMYmZZAgZGAMzYYGfA",
+          "notes": [
+            "Player: enabled",
+            "RankIndex: 4"
+          ],
+          "confidence": "low",
+          "confidenceScore": 37,
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=0.0 (0.0%), updated=2026-12-10T00:35:39.799998Z",
+          "sampleSize": 50,
+          "agreementCount": 2,
+          "agreementRatio": 0.04,
+          "distinctSourceCount": 1,
+          "distinctFamilyCount": 1,
+          "consensusBreakdown": {
+            "murlok": {
+              "contributors": 2,
+              "familyBest": 80.4,
+              "popularityBonus": 9.51,
+              "familySupport": 89.91
+            }
+          },
+          "selectedTalents": {
+            "class": [
+              {
+                "slug": "lava-burst",
+                "rank": 1
+              },
+              {
+                "slug": "lava-burst",
+                "rank": 1
+              },
+              {
+                "slug": "chain-heal",
+                "rank": 1
+              },
+              {
+                "slug": "lava-burst",
+                "rank": 1
+              },
+              {
+                "slug": "chain-lightning",
+                "rank": 1
+              },
+              {
+                "slug": "chain-lightning",
+                "rank": 1
+              },
+              {
+                "slug": "earth-shield",
+                "rank": 1
+              },
+              {
+                "slug": "fire-and-ice",
+                "rank": 1
+              },
+              {
+                "slug": "thunderous-paws",
+                "rank": 1
+              },
+              {
+                "slug": "elemental-orbit",
+                "rank": 1
+              },
+              {
+                "slug": "gust-of-wind",
+                "rank": 1
+              },
+              {
+                "slug": "astral-shift",
+                "rank": 1
+              },
+              {
+                "slug": "nature's-guardian",
+                "rank": 1
+              },
+              {
+                "slug": "healing-stream-totem",
+                "rank": 1
+              },
+              {
+                "slug": "planes-traveler",
+                "rank": 1
+              },
+              {
+                "slug": "brimming-with-life",
+                "rank": 2
+              },
+              {
+                "slug": "wind-shear",
+                "rank": 1
+              },
+              {
+                "slug": "elemental-resistance",
+                "rank": 1
+              },
+              {
+                "slug": "earthgrab-totem",
+                "rank": 1
+              },
+              {
+                "slug": "capacitor-totem",
+                "rank": 1
+              },
+              {
+                "slug": "spiritual-awakening",
+                "rank": 1
+              },
+              {
+                "slug": "enhanced-imbues",
+                "rank": 1
+              },
+              {
+                "slug": "cleanse-spirit",
+                "rank": 1
+              },
+              {
+                "slug": "earth-elemental",
+                "rank": 1
+              },
+              {
+                "slug": "greater-purge",
+                "rank": 1
+              },
+              {
+                "slug": "nature's-fury",
+                "rank": 2
+              },
+              {
+                "slug": "hex",
+                "rank": 1
+              },
+              {
+                "slug": "spiritwalker's-grace",
+                "rank": 1
+              },
+              {
+                "slug": "totemic-projection",
+                "rank": 1
+              },
+              {
+                "slug": "elemental-warding",
+                "rank": 1
+              },
+              {
+                "slug": "spiritwalker's-aegis",
+                "rank": 1
+              },
+              {
+                "slug": "tremor-totem",
+                "rank": 1
+              },
+              {
+                "slug": "therazane's-resilience",
+                "rank": 1
+              },
+              {
+                "slug": "voodoo-mastery",
+                "rank": 1
+              },
+              {
+                "slug": "nature's-swiftness",
+                "rank": 1
+              },
+              {
+                "slug": "totemic-surge",
+                "rank": 1
+              },
+              {
+                "slug": "instinctive-imbuements",
+                "rank": 1
+              }
+            ],
+            "spec": [
+              {
+                "slug": "earth-shock",
+                "rank": 1
+              },
+              {
+                "slug": "earthquake",
+                "rank": 1
+              },
+              {
+                "slug": "elemental-fury",
+                "rank": 1
+              },
+              {
+                "slug": "echo-of-the-elements",
+                "rank": 1
+              },
+              {
+                "slug": "flash-of-lightning",
+                "rank": 1
+              },
+              {
+                "slug": "tectonic-collapse",
+                "rank": 1
+              },
+              {
+                "slug": "master-of-the-elements",
+                "rank": 1
+              },
+              {
+                "slug": "lightning-capacitor",
+                "rank": 1
+              },
+              {
+                "slug": "stormkeeper",
+                "rank": 1
+              },
+              {
+                "slug": "flametongue-weapon",
+                "rank": 1
+              },
+              {
+                "slug": "swelling-maelstrom",
+                "rank": 1
+              },
+              {
+                "slug": "primordial-fury",
+                "rank": 1
+              },
+              {
+                "slug": "fury-of-the-storms",
+                "rank": 1
+              },
+              {
+                "slug": "flames-of-the-cauldron",
+                "rank": 1
+              },
+              {
+                "slug": "amped-up",
+                "rank": 1
+              },
+              {
+                "slug": "elemental-resonance",
+                "rank": 1
+              },
+              {
+                "slug": "path-of-the-seer",
+                "rank": 1
+              },
+              {
+                "slug": "elemental-unity",
+                "rank": 1
+              },
+              {
+                "slug": "earthshatter",
+                "rank": 1
+              },
+              {
+                "slug": "echo-chamber",
+                "rank": 1
+              },
+              {
+                "slug": "lava-flows",
+                "rank": 1
+              },
+              {
+                "slug": "ascendance",
+                "rank": 1
+              },
+              {
+                "slug": "inferno-arc",
+                "rank": 1
+              },
+              {
+                "slug": "flames-of-the-firelord",
+                "rank": 1
+              },
+              {
+                "slug": "call-of-fire",
+                "rank": 1
+              },
+              {
+                "slug": "voltaic-blaze",
+                "rank": 1
+              },
+              {
+                "slug": "first-ascendant",
+                "rank": 1
+              },
+              {
+                "slug": "primal-elementalist",
+                "rank": 1
+              },
+              {
+                "slug": "crackling-fury",
+                "rank": 2
+              },
+              {
+                "slug": "purging-flames",
+                "rank": 1
+              },
+              {
+                "slug": "feedback-loop",
+                "rank": 3
+              }
+            ],
+            "hero": [
+              {
+                "slug": "call-of-the-ancestors",
+                "rank": 1
+              },
+              {
+                "slug": "ancient-fellowship",
+                "rank": 1
+              },
+              {
+                "slug": "routine-communication",
+                "rank": 1
+              },
+              {
+                "slug": "elemental-reverb",
+                "rank": 1
+              },
+              {
+                "slug": "ancestral-influence",
+                "rank": 1
+              },
+              {
+                "slug": "offering-from-beyond",
+                "rank": 1
+              },
+              {
+                "slug": "primordial-capacity",
+                "rank": 1
+              },
+              {
+                "slug": "spiritwalker's-momentum",
+                "rank": 1
+              },
+              {
+                "slug": "windspeaker",
+                "rank": 1
+              },
+              {
+                "slug": "natural-harmony",
+                "rank": 1
+              },
+              {
+                "slug": "maelstrom-supremacy",
+                "rank": 1
+              },
+              {
+                "slug": "final-calling",
+                "rank": 1
+              },
+              {
+                "slug": "mystic-knowledge",
+                "rank": 1
+              },
+              {
+                "slug": "ancestral-swiftness",
+                "rank": 1
+              }
+            ]
           }
         }
       },
@@ -2610,12 +5624,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CcQAAAAAAAAAAAAAAAAAAAAAAMzMzgZmZmZmhZmZAAAAAAAAA2AsZGDbwCMDDNYBgZZGzYssYsxMz2YZmZmZwCzAAMDjZGmJwMDGMGA",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -2753,12 +5767,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CgQAAAAAAAAAAAAAAAAAAAAAAAAAAgBAAAAzMzsstMzMzMjZGjZgFYDmxiGbDgZgNmZGMbzMGNbLzMbmxswixMjhlZZAAAgZmBzMAwgZA",
           "notes": [],
           "confidence": "medium",
           "confidenceScore": 65,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/3 (33.3%), margin=33.0 (61.1%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/3 (33.3%), margin=33.0 (61.1%), updated=2026-12-10 02:00:24",
           "sampleSize": 3,
           "agreementCount": 1,
           "agreementRatio": 0.333,
@@ -2884,12 +5898,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "C4DAAAAAAAAAAAAAAAAAAAAAAMzwYZmZmFMzQzMGAAAGAwMz0sssMDAgNAA2gZmhNLzYmlZMmZmZGWYmZmZGAgBAAYAmZAGAMMzM",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -2943,6 +5957,340 @@
                 "consensusHero": "Sunfury"
               }
             }
+          }
+        },
+        "pvp": {
+          "title": "Arcane — PvP (Solo Shuffle)",
+          "source": "Murlok.io top-player",
+          "updated": "2026-12-10T00:45:29.810052Z",
+          "exportString": "C4DAche08tHz49KSVf7iKFnyuNmtlxyMzMbDzgGjZAAAMAgZmpZbZZmZmZWWmZiFAAWGMzgNLzYmlZMmZmZmxCzMzMzAAMAAAzMbYmBGDA+AGzA",
+          "notes": [
+            "Player: магпадальщик",
+            "RankIndex: 2"
+          ],
+          "confidence": "low",
+          "confidenceScore": 38,
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/48 (4.2%), margin=3.5 (3.9%), updated=2026-12-10T00:45:29.810052Z",
+          "sampleSize": 48,
+          "agreementCount": 2,
+          "agreementRatio": 0.042,
+          "distinctSourceCount": 1,
+          "distinctFamilyCount": 1,
+          "consensusBreakdown": {
+            "murlok": {
+              "contributors": 2,
+              "familyBest": 80.4,
+              "popularityBonus": 9.51,
+              "familySupport": 89.91
+            }
+          },
+          "selectedTalents": {
+            "class": [
+              {
+                "slug": "prismatic-barrier",
+                "rank": 1
+              },
+              {
+                "slug": "alter-time",
+                "rank": 1
+              },
+              {
+                "slug": "ice-block",
+                "rank": 1
+              },
+              {
+                "slug": "time-walk",
+                "rank": 1
+              },
+              {
+                "slug": "master-of-time",
+                "rank": 2
+              },
+              {
+                "slug": "frost-conditioning",
+                "rank": 1
+              },
+              {
+                "slug": "arcane-warding",
+                "rank": 2
+              },
+              {
+                "slug": "inspired-intellect",
+                "rank": 1
+              },
+              {
+                "slug": "mirror-image",
+                "rank": 1
+              },
+              {
+                "slug": "spellsteal",
+                "rank": 1
+              },
+              {
+                "slug": "quick-witted",
+                "rank": 1
+              },
+              {
+                "slug": "dragon's-breath",
+                "rank": 1
+              },
+              {
+                "slug": "improved-conjuration",
+                "rank": 2
+              },
+              {
+                "slug": "improved-blink",
+                "rank": 1
+              },
+              {
+                "slug": "improved-counterspell",
+                "rank": 1
+              },
+              {
+                "slug": "overflowing-energy",
+                "rank": 1
+              },
+              {
+                "slug": "greater-invisibility",
+                "rank": 1
+              },
+              {
+                "slug": "tome-of-rhonin",
+                "rank": 1
+              },
+              {
+                "slug": "tome-of-antonidas",
+                "rank": 1
+              },
+              {
+                "slug": "master-of-escape",
+                "rank": 1
+              },
+              {
+                "slug": "charm-of-aegwynn",
+                "rank": 1
+              },
+              {
+                "slug": "brainstorm",
+                "rank": 1
+              },
+              {
+                "slug": "flow-of-time",
+                "rank": 1
+              },
+              {
+                "slug": "charm-of-medivh",
+                "rank": 1
+              },
+              {
+                "slug": "permafrost-bauble",
+                "rank": 1
+              },
+              {
+                "slug": "ice-nova",
+                "rank": 1
+              },
+              {
+                "slug": "time-manipulation",
+                "rank": 1
+              },
+              {
+                "slug": "ring-of-frost",
+                "rank": 1
+              },
+              {
+                "slug": "energized-barriers",
+                "rank": 1
+              },
+              {
+                "slug": "barrier-diffusion",
+                "rank": 1
+              },
+              {
+                "slug": "spatial-manipulation",
+                "rank": 1
+              },
+              {
+                "slug": "improved-prismatic-barrier",
+                "rank": 1
+              }
+            ],
+            "spec": [
+              {
+                "slug": "arcane-missiles",
+                "rank": 1
+              },
+              {
+                "slug": "concentrated-power",
+                "rank": 1
+              },
+              {
+                "slug": "arcane-salvo",
+                "rank": 1
+              },
+              {
+                "slug": "improved-clearcasting",
+                "rank": 1
+              },
+              {
+                "slug": "refractive-images",
+                "rank": 1
+              },
+              {
+                "slug": "arcing-cleave",
+                "rank": 1
+              },
+              {
+                "slug": "arcane-surge",
+                "rank": 1
+              },
+              {
+                "slug": "arcane-orb",
+                "rank": 1
+              },
+              {
+                "slug": "slipstream",
+                "rank": 1
+              },
+              {
+                "slug": "charged-orb",
+                "rank": 1
+              },
+              {
+                "slug": "intuition",
+                "rank": 1
+              },
+              {
+                "slug": "amplification",
+                "rank": 1
+              },
+              {
+                "slug": "touch-of-the-magi",
+                "rank": 1
+              },
+              {
+                "slug": "expanded-mind",
+                "rank": 1
+              },
+              {
+                "slug": "consortium's-bauble",
+                "rank": 1
+              },
+              {
+                "slug": "arcane-tempo",
+                "rank": 1
+              },
+              {
+                "slug": "aether-attunement",
+                "rank": 2
+              },
+              {
+                "slug": "aegwynn's-technique",
+                "rank": 1
+              },
+              {
+                "slug": "resonance",
+                "rank": 1
+              },
+              {
+                "slug": "enlightened",
+                "rank": 1
+              },
+              {
+                "slug": "illuminated-thoughts",
+                "rank": 1
+              },
+              {
+                "slug": "prodigious-savant",
+                "rank": 2
+              },
+              {
+                "slug": "eureka",
+                "rank": 1
+              },
+              {
+                "slug": "arcane-singularity",
+                "rank": 2
+              },
+              {
+                "slug": "high-voltage",
+                "rank": 1
+              },
+              {
+                "slug": "overpowered-missiles",
+                "rank": 1
+              },
+              {
+                "slug": "orb-mastery",
+                "rank": 1
+              },
+              {
+                "slug": "orb-barrage",
+                "rank": 1
+              },
+              {
+                "slug": "prismatic-bolt",
+                "rank": 3
+              }
+            ],
+            "hero": [
+              {
+                "slug": "splintering-sorcery",
+                "rank": 1
+              },
+              {
+                "slug": "augury-abounds",
+                "rank": 1
+              },
+              {
+                "slug": "force-of-will",
+                "rank": 1
+              },
+              {
+                "slug": "splintering-orbs",
+                "rank": 1
+              },
+              {
+                "slug": "shifting-shards",
+                "rank": 1
+              },
+              {
+                "slug": "slippery-slinging",
+                "rank": 1
+              },
+              {
+                "slug": "controlled-instincts",
+                "rank": 1
+              },
+              {
+                "slug": "reactive-barrier",
+                "rank": 1
+              },
+              {
+                "slug": "infused-splinters",
+                "rank": 1
+              },
+              {
+                "slug": "archmage's-wrath",
+                "rank": 1
+              },
+              {
+                "slug": "signature-spell",
+                "rank": 1
+              },
+              {
+                "slug": "spellfrost-teachings",
+                "rank": 1
+              },
+              {
+                "slug": "polished-focus",
+                "rank": 1
+              },
+              {
+                "slug": "splinterstorm",
+                "rank": 1
+              }
+            ]
           }
         }
       },
@@ -3015,12 +6363,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "C8DAAAAAAAAAAAAAAAAAAAAAAMzwYZmZmFMzIzMzMAAAGAwMz0sstNDAwmZmx2MzMzYDAAAAALmZmZAAgZMmZmZMzsNAMzAMGwMMGA",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -3136,12 +6484,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CAEAAAAAAAAAAAAAAAAAAAAAAwsZsMzMzywMTMzMzMzMzMLmZmxMmBAAAmZmZZZmpNAAYDAAAsBw22YmZGMbDjZYDAAgZ2AmBGwMYYA",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -3289,12 +6637,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CkQAAAAAAAAAAAAAAAAAAAAAAwMjZGNbmZ2mZGzyAAAmZmlZxMz2YAgx2yADYAzwWghtBAAgZAAAMzMmxM2GjZMmZmZMMzMDAwAG",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -3417,12 +6765,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CoQAAAAAAAAAAAAAAAAAAAAAAwMMzoZzMz2MzYWGAAAAAAAwYGDLwAbDL0wixMjlZbmZGzAAzMGzMzMAjZMzsBAAGzMzYYYZGDYA",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -3547,12 +6895,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CsQAAAAAAAAAAAAAAAAAAAAAAwMMzoZzMz2MzYWmNzMzsYmZZZMAAYGjZmZDMmxwCMw2wCNWYAAgxgBAYmBYMjZmNAAAzMzAAgZYA",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -3678,12 +7026,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CwQAAAAAAAAAAAAAAAAAAAAAAAAAAgZbzYGGzyMzGzMjBAAAAAAYZBzEzMwMM2gxMzMDz2YmxYZYZ7B22mNMLAAwysMtMbzsMAAAAG2AzMgpxAAAG",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -3801,12 +7149,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "C0QAAAAAAAAAAAAAAAAAAAAAAMzYAMGbzMz2MAAAAAAAAAAAALDzEmhhBMjhZmZGmNMDzyMBAsYmtZmxMzMDAgNAYWmlmZmZBgZgZGAYZMgBM",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -3903,6 +7251,356 @@
               }
             }
           }
+        },
+        "pvp": {
+          "title": "Windwalker — PvP (Solo Shuffle)",
+          "source": "Murlok.io top-player",
+          "updated": "2026-12-10T00:35:36.369596Z",
+          "exportString": "C0QAQnG51S19isUJoJoTeJ/IKbmZMYMDbzMz2MAAAAAAAAAAAALDjwMzGGDGzMmZmZYWmFGmlZCAYzMLzMMzMzABwmZWmlx0sNLNzMzCwwAzMzAgBwMzs5DA",
+          "notes": [
+            "Player: greengôblin",
+            "RankIndex: 2"
+          ],
+          "confidence": "low",
+          "confidenceScore": 39,
+          "confidenceRationale": "support=94.3, families=1, sources=1, agreement=4/50 (8.0%), margin=1.9 (2.0%), updated=2026-12-10T00:35:36.369596Z",
+          "sampleSize": 50,
+          "agreementCount": 4,
+          "agreementRatio": 0.08,
+          "distinctSourceCount": 1,
+          "distinctFamilyCount": 1,
+          "consensusBreakdown": {
+            "murlok": {
+              "contributors": 4,
+              "familyBest": 80.4,
+              "popularityBonus": 13.93,
+              "familySupport": 94.33
+            }
+          },
+          "selectedTalents": {
+            "class": [
+              {
+                "slug": "rising-sun-kick",
+                "rank": 1
+              },
+              {
+                "slug": "paralysis",
+                "rank": 1
+              },
+              {
+                "slug": "rising-sun-kick",
+                "rank": 1
+              },
+              {
+                "slug": "tiger's-lust",
+                "rank": 1
+              },
+              {
+                "slug": "disable",
+                "rank": 1
+              },
+              {
+                "slug": "fast-feet",
+                "rank": 1
+              },
+              {
+                "slug": "grace-of-the-crane",
+                "rank": 1
+              },
+              {
+                "slug": "bounding-agility",
+                "rank": 1
+              },
+              {
+                "slug": "calming-presence",
+                "rank": 1
+              },
+              {
+                "slug": "wind's-reach",
+                "rank": 1
+              },
+              {
+                "slug": "vivacious-vivification",
+                "rank": 1
+              },
+              {
+                "slug": "spear-hand-strike",
+                "rank": 1
+              },
+              {
+                "slug": "ancient-arts",
+                "rank": 2
+              },
+              {
+                "slug": "tiger-fang",
+                "rank": 1
+              },
+              {
+                "slug": "transcendence",
+                "rank": 1
+              },
+              {
+                "slug": "celerity",
+                "rank": 1
+              },
+              {
+                "slug": "ferocity-of-xuen",
+                "rank": 2
+              },
+              {
+                "slug": "ring-of-peace",
+                "rank": 1
+              },
+              {
+                "slug": "tiger-tail-sweep",
+                "rank": 1
+              },
+              {
+                "slug": "improved-touch-of-death",
+                "rank": 1
+              },
+              {
+                "slug": "yu'lon's-grace",
+                "rank": 1
+              },
+              {
+                "slug": "peace-and-prosperity",
+                "rank": 1
+              },
+              {
+                "slug": "fortifying-brew",
+                "rank": 1
+              },
+              {
+                "slug": "dance-of-the-wind",
+                "rank": 1
+              },
+              {
+                "slug": "swift-art",
+                "rank": 1
+              },
+              {
+                "slug": "zenith-stomp",
+                "rank": 1
+              },
+              {
+                "slug": "ironshell-brew",
+                "rank": 1
+              },
+              {
+                "slug": "chi-proficiency",
+                "rank": 2
+              },
+              {
+                "slug": "windwalking",
+                "rank": 1
+              },
+              {
+                "slug": "martial-instincts",
+                "rank": 2
+              },
+              {
+                "slug": "lighter-than-air",
+                "rank": 1
+              },
+              {
+                "slug": "flow-of-chi",
+                "rank": 1
+              },
+              {
+                "slug": "escape-from-reality",
+                "rank": 1
+              }
+            ],
+            "spec": [
+              {
+                "slug": "fists-of-fury",
+                "rank": 1
+              },
+              {
+                "slug": "momentum-boost",
+                "rank": 1
+              },
+              {
+                "slug": "combat-wisdom",
+                "rank": 1
+              },
+              {
+                "slug": "sharp-reflexes",
+                "rank": 1
+              },
+              {
+                "slug": "touch-of-the-tiger",
+                "rank": 1
+              },
+              {
+                "slug": "ascension",
+                "rank": 1
+              },
+              {
+                "slug": "dual-threat",
+                "rank": 1
+              },
+              {
+                "slug": "teachings-of-the-monastery",
+                "rank": 1
+              },
+              {
+                "slug": "glory-of-the-dawn",
+                "rank": 1
+              },
+              {
+                "slug": "rising-star",
+                "rank": 1
+              },
+              {
+                "slug": "zenith",
+                "rank": 1
+              },
+              {
+                "slug": "hit-combo",
+                "rank": 1
+              },
+              {
+                "slug": "brawler's-intensity",
+                "rank": 1
+              },
+              {
+                "slug": "crashing-fists",
+                "rank": 1
+              },
+              {
+                "slug": "spiritual-focus",
+                "rank": 1
+              },
+              {
+                "slug": "combo-breaker",
+                "rank": 1
+              },
+              {
+                "slug": "dance-of-chi-ji",
+                "rank": 1
+              },
+              {
+                "slug": "strike-of-the-windlord",
+                "rank": 1
+              },
+              {
+                "slug": "energy-burst",
+                "rank": 1
+              },
+              {
+                "slug": "inner-peace",
+                "rank": 1
+              },
+              {
+                "slug": "sequenced-strikes",
+                "rank": 1
+              },
+              {
+                "slug": "sunfire-spiral",
+                "rank": 1
+              },
+              {
+                "slug": "communion-with-wind",
+                "rank": 1
+              },
+              {
+                "slug": "echo-technique",
+                "rank": 1
+              },
+              {
+                "slug": "universal-energy",
+                "rank": 1
+              },
+              {
+                "slug": "memory-of-the-monastery",
+                "rank": 1
+              },
+              {
+                "slug": "rushing-wind-kick",
+                "rank": 1
+              },
+              {
+                "slug": "xuen's-battlegear",
+                "rank": 1
+              },
+              {
+                "slug": "weapon-of-wind",
+                "rank": 1
+              },
+              {
+                "slug": "skyfire-heel",
+                "rank": 1
+              },
+              {
+                "slug": "martial-agility",
+                "rank": 1
+              },
+              {
+                "slug": "tigereye-brew",
+                "rank": 3
+              }
+            ],
+            "hero": [
+              {
+                "slug": "flurry-strikes",
+                "rank": 1
+              },
+              {
+                "slug": "pride-of-pandaria",
+                "rank": 1
+              },
+              {
+                "slug": "veteran's-eye",
+                "rank": 1
+              },
+              {
+                "slug": "martial-precision",
+                "rank": 1
+              },
+              {
+                "slug": "shado-over-the-battlefield",
+                "rank": 1
+              },
+              {
+                "slug": "combat-stance",
+                "rank": 1
+              },
+              {
+                "slug": "one-versus-many",
+                "rank": 1
+              },
+              {
+                "slug": "predictive-training",
+                "rank": 1
+              },
+              {
+                "slug": "stand-ready",
+                "rank": 1
+              },
+              {
+                "slug": "against-all-odds",
+                "rank": 1
+              },
+              {
+                "slug": "efficient-training",
+                "rank": 1
+              },
+              {
+                "slug": "vigilant-watch",
+                "rank": 1
+              },
+              {
+                "slug": "weapons-of-the-wall",
+                "rank": 1
+              },
+              {
+                "slug": "wisdom-of-the-wall",
+                "rank": 1
+              }
+            ]
+          }
         }
       },
       "Mistweaver": {
@@ -3982,12 +7680,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "C4QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAghxyMLjZx2MmZsZstsMjZ2Mz2yyMjFmRzYGwgBMLzMzMMbYGmlHYCAAAAMbTbz2MLzGAAAADwMDAMGYBDA",
           "notes": [],
           "confidence": "medium",
           "confidenceScore": 65,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/3 (33.3%), margin=33.0 (61.1%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/3 (33.3%), margin=33.0 (61.1%), updated=2026-12-10 02:00:24",
           "sampleSize": 3,
           "agreementCount": 1,
           "agreementRatio": 0.333,
@@ -4088,6 +7786,352 @@
               }
             }
           }
+        },
+        "pvp": {
+          "title": "Mistweaver — PvP (Solo Shuffle)",
+          "source": "Murlok.io top-player",
+          "updated": "2026-12-10T00:04:47.602391Z",
+          "exportString": "C4QAQnG51S19isUJoJoTeJ/IKDAAAAAAAghZWmZZMbzmxMjFDYY2egZ2sNzYBjmxMWwgZhxsNzMzwsNLgZbmAAAAAzy02sNzysZbmlZZmBEAAjZmBzAAsIjZA",
+          "notes": [
+            "Player: meepsweep",
+            "RankIndex: 1"
+          ],
+          "confidence": "low",
+          "confidenceScore": 41,
+          "confidenceRationale": "support=94.3, families=1, sources=1, agreement=4/50 (8.0%), margin=7.9 (8.4%), updated=2026-12-10T00:04:47.602391Z",
+          "sampleSize": 50,
+          "agreementCount": 4,
+          "agreementRatio": 0.08,
+          "distinctSourceCount": 1,
+          "distinctFamilyCount": 1,
+          "consensusBreakdown": {
+            "murlok": {
+              "contributors": 4,
+              "familyBest": 80.4,
+              "popularityBonus": 13.93,
+              "familySupport": 94.33
+            }
+          },
+          "selectedTalents": {
+            "class": [
+              {
+                "slug": "soothing-mist",
+                "rank": 1
+              },
+              {
+                "slug": "soothing-mist",
+                "rank": 1
+              },
+              {
+                "slug": "rising-sun-kick",
+                "rank": 1
+              },
+              {
+                "slug": "paralysis",
+                "rank": 1
+              },
+              {
+                "slug": "rising-sun-kick",
+                "rank": 1
+              },
+              {
+                "slug": "elusive-mists",
+                "rank": 1
+              },
+              {
+                "slug": "tiger's-lust",
+                "rank": 1
+              },
+              {
+                "slug": "crashing-momentum",
+                "rank": 1
+              },
+              {
+                "slug": "fast-feet",
+                "rank": 1
+              },
+              {
+                "slug": "grace-of-the-crane",
+                "rank": 1
+              },
+              {
+                "slug": "bounding-agility",
+                "rank": 1
+              },
+              {
+                "slug": "calming-presence",
+                "rank": 1
+              },
+              {
+                "slug": "improved-detox",
+                "rank": 1
+              },
+              {
+                "slug": "vivacious-vivification",
+                "rank": 1
+              },
+              {
+                "slug": "chi-warding",
+                "rank": 1
+              },
+              {
+                "slug": "ancient-arts",
+                "rank": 2
+              },
+              {
+                "slug": "transcendence",
+                "rank": 1
+              },
+              {
+                "slug": "chi-torpedo",
+                "rank": 1
+              },
+              {
+                "slug": "quick-footed",
+                "rank": 1
+              },
+              {
+                "slug": "ferocity-of-xuen",
+                "rank": 2
+              },
+              {
+                "slug": "ring-of-peace",
+                "rank": 1
+              },
+              {
+                "slug": "tiger-tail-sweep",
+                "rank": 1
+              },
+              {
+                "slug": "improved-touch-of-death",
+                "rank": 1
+              },
+              {
+                "slug": "yu'lon's-grace",
+                "rank": 1
+              },
+              {
+                "slug": "peace-and-prosperity",
+                "rank": 1
+              },
+              {
+                "slug": "fortifying-brew",
+                "rank": 1
+              },
+              {
+                "slug": "save-them-all",
+                "rank": 1
+              },
+              {
+                "slug": "summon-jade-serpent-statue",
+                "rank": 1
+              },
+              {
+                "slug": "expeditious-fortification",
+                "rank": 1
+              },
+              {
+                "slug": "diffuse-magic",
+                "rank": 1
+              },
+              {
+                "slug": "chi-proficiency",
+                "rank": 2
+              },
+              {
+                "slug": "windwalking",
+                "rank": 1
+              },
+              {
+                "slug": "lighter-than-air",
+                "rank": 1
+              },
+              {
+                "slug": "flow-of-chi",
+                "rank": 1
+              },
+              {
+                "slug": "escape-from-reality",
+                "rank": 1
+              }
+            ],
+            "spec": [
+              {
+                "slug": "enveloping-mist",
+                "rank": 1
+              },
+              {
+                "slug": "thunder-focus-tea",
+                "rank": 1
+              },
+              {
+                "slug": "misty-coalescence",
+                "rank": 1
+              },
+              {
+                "slug": "life-cocoon",
+                "rank": 1
+              },
+              {
+                "slug": "mana-tea",
+                "rank": 1
+              },
+              {
+                "slug": "invigorating-mists",
+                "rank": 1
+              },
+              {
+                "slug": "crane-style",
+                "rank": 1
+              },
+              {
+                "slug": "restoral",
+                "rank": 1
+              },
+              {
+                "slug": "healing-elixir",
+                "rank": 1
+              },
+              {
+                "slug": "calming-coalescence",
+                "rank": 1
+              },
+              {
+                "slug": "way-of-the-crane",
+                "rank": 1
+              },
+              {
+                "slug": "mists-of-life",
+                "rank": 1
+              },
+              {
+                "slug": "overflowing-mists",
+                "rank": 1
+              },
+              {
+                "slug": "invoke-chi-ji,-the-red-crane",
+                "rank": 1
+              },
+              {
+                "slug": "rapid-diffusion",
+                "rank": 2
+              },
+              {
+                "slug": "chrysalis",
+                "rank": 1
+              },
+              {
+                "slug": "mist-wrap",
+                "rank": 1
+              },
+              {
+                "slug": "celestial-harmony",
+                "rank": 1
+              },
+              {
+                "slug": "lotus-infusion",
+                "rank": 1
+              },
+              {
+                "slug": "amplified-rush",
+                "rank": 1
+              },
+              {
+                "slug": "pool-of-mists",
+                "rank": 1
+              },
+              {
+                "slug": "jade-bond",
+                "rank": 1
+              },
+              {
+                "slug": "morning-breeze",
+                "rank": 1
+              },
+              {
+                "slug": "focused-thunder",
+                "rank": 1
+              },
+              {
+                "slug": "rushing-wind-kick",
+                "rank": 1
+              },
+              {
+                "slug": "resplendent-mist",
+                "rank": 1
+              },
+              {
+                "slug": "secret-infusion",
+                "rank": 2
+              },
+              {
+                "slug": "emperor's-elixir",
+                "rank": 1
+              },
+              {
+                "slug": "spiritfont",
+                "rank": 4
+              }
+            ],
+            "hero": [
+              {
+                "slug": "aspect-of-harmony",
+                "rank": 1
+              },
+              {
+                "slug": "manifestation",
+                "rank": 1
+              },
+              {
+                "slug": "harmonic-gambit",
+                "rank": 1
+              },
+              {
+                "slug": "balanced-stratagem",
+                "rank": 1
+              },
+              {
+                "slug": "harmonic-surge",
+                "rank": 1
+              },
+              {
+                "slug": "tiger's-vigor",
+                "rank": 1
+              },
+              {
+                "slug": "endless-draught",
+                "rank": 1
+              },
+              {
+                "slug": "mantra-of-purity",
+                "rank": 1
+              },
+              {
+                "slug": "potential-energy",
+                "rank": 1
+              },
+              {
+                "slug": "overwhelming-force",
+                "rank": 1
+              },
+              {
+                "slug": "way-of-a-thousand-strikes",
+                "rank": 1
+              },
+              {
+                "slug": "clarity-of-purpose",
+                "rank": 1
+              },
+              {
+                "slug": "meditative-focus",
+                "rank": 1
+              },
+              {
+                "slug": "coalescence",
+                "rank": 1
+              }
+            ]
+          }
         }
       }
     },
@@ -4151,12 +8195,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CYGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWoMbNMmZgxsMzMzMLMgxMLzsYmZswyMLjxMjNMAYstNzgxsNAmAAAAswMzMD2MmxYAAYmBLDA",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -4267,12 +8311,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CcGAAAAAAAAAAAAAAAAAAAAAAAAAAAAgZmZ2MzMzMGzmx2YbGzMmZAAAAYJY2M8AmZUzYWGzMzsMmxMAAAAAAGYAAAA0MLzyMzMAgFwMDwCDGAAAzshB",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -4404,12 +8448,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CgGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgZmxsYmZMziZxMmZZZgZzwoJamZWmZmZmlxMAAAAAAMjNDYZbmBjZZAMBAAAshZGgFjhBsYBgZGAD",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -4523,12 +8567,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CkGAAAAAAAAAAAAAAAAAAAAAAMMmZZMjZmxsNMMzsMsZbGAAAAAAAAAAsMoZzw0MjZwsYmZmZZm8AzAAAAAAAgBAAAAAz2MbNbzsYjxMDMzCoZAAmZAYA",
           "notes": [],
           "confidence": "medium",
           "confidenceScore": 65,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/3 (33.3%), margin=33.0 (61.1%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/3 (33.3%), margin=33.0 (61.1%), updated=2026-12-10 02:00:24",
           "sampleSize": 3,
           "agreementCount": 1,
           "agreementRatio": 0.333,
@@ -4666,12 +8710,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CEkAAAAAAAAAAAAAAAAAAAAAAYmZGzMz2MmZmxYmMmZAAAAAAAzixsNDzMwMWmZmZYmBzyALzmZMMLMNmZGzYDAAAYAAAAMzgBAAAgB",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -4843,12 +8887,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CUkAAAAAAAAAAAAAAAAAAAAAAAAYMzMjhZkZmBWMjZwMjZGz8AzMzYYmZmx2YGjxMAAAAAAAAMzM2AAAAwAzMzMzSbzMzAgZAAAAMA",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -5159,12 +9203,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CsbBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAzMDMDzwMwYGjZaMzMNjZWmxMzMzYmZGwMzMGzMmZGYgxgFYZMasNAmBBbYGMzghB",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
@@ -5234,6 +9278,340 @@
               }
             }
           }
+        },
+        "pvp": {
+          "title": "Devastation — PvP (Solo Shuffle)",
+          "source": "Murlok.io top-player",
+          "updated": "2026-12-10T00:31:18.991104Z",
+          "exportString": "CsbBPJc41CfcseY0baneJ1IHrBAAAAAAAAAAAjZGMDzYmZMzMYYaMzMNjxyMmZmZmHYmZGgZMDzMLjZgBGD2glxox2AyMBYDDMzAjB",
+          "notes": [
+            "Player: ðrågøñðrêãm",
+            "RankIndex: 5"
+          ],
+          "confidence": "low",
+          "confidenceScore": 38,
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=3.5 (3.9%), updated=2026-12-10T00:31:18.991104Z",
+          "sampleSize": 50,
+          "agreementCount": 2,
+          "agreementRatio": 0.04,
+          "distinctSourceCount": 1,
+          "distinctFamilyCount": 1,
+          "consensusBreakdown": {
+            "murlok": {
+              "contributors": 2,
+              "familyBest": 80.4,
+              "popularityBonus": 9.51,
+              "familySupport": 89.91
+            }
+          },
+          "selectedTalents": {
+            "class": [
+              {
+                "slug": "landslide",
+                "rank": 1
+              },
+              {
+                "slug": "landslide",
+                "rank": 1
+              },
+              {
+                "slug": "obsidian-scales",
+                "rank": 1
+              },
+              {
+                "slug": "expunge",
+                "rank": 1
+              },
+              {
+                "slug": "natural-convergence",
+                "rank": 1
+              },
+              {
+                "slug": "heavy-wingbeats",
+                "rank": 1
+              },
+              {
+                "slug": "verdant-embrace",
+                "rank": 1
+              },
+              {
+                "slug": "obsidian-bulwark",
+                "rank": 1
+              },
+              {
+                "slug": "enkindled",
+                "rank": 2
+              },
+              {
+                "slug": "inner-radiance",
+                "rank": 1
+              },
+              {
+                "slug": "tailwind",
+                "rank": 1
+              },
+              {
+                "slug": "cauterizing-flame",
+                "rank": 1
+              },
+              {
+                "slug": "instinctive-arcana",
+                "rank": 2
+              },
+              {
+                "slug": "tip-the-scales",
+                "rank": 1
+              },
+              {
+                "slug": "attuned-to-the-dream",
+                "rank": 2
+              },
+              {
+                "slug": "sleep-walk",
+                "rank": 1
+              },
+              {
+                "slug": "inherent-resistance",
+                "rank": 2
+              },
+              {
+                "slug": "draconic-legacy",
+                "rank": 1
+              },
+              {
+                "slug": "extended-flight",
+                "rank": 2
+              },
+              {
+                "slug": "blast-furnace",
+                "rank": 1
+              },
+              {
+                "slug": "renewing-blaze",
+                "rank": 1
+              },
+              {
+                "slug": "panacea",
+                "rank": 1
+              },
+              {
+                "slug": "stretch-time",
+                "rank": 1
+              },
+              {
+                "slug": "foci-of-life",
+                "rank": 1
+              },
+              {
+                "slug": "rescue",
+                "rank": 1
+              },
+              {
+                "slug": "source-of-magic",
+                "rank": 1
+              },
+              {
+                "slug": "strike-from-above",
+                "rank": 1
+              },
+              {
+                "slug": "aerial-mastery",
+                "rank": 1
+              },
+              {
+                "slug": "twin-guardian",
+                "rank": 1
+              },
+              {
+                "slug": "potent-mana",
+                "rank": 1
+              },
+              {
+                "slug": "terror-of-the-skies",
+                "rank": 1
+              },
+              {
+                "slug": "time-spiral",
+                "rank": 1
+              }
+            ],
+            "spec": [
+              {
+                "slug": "pyre",
+                "rank": 1
+              },
+              {
+                "slug": "ruby-essence-burst",
+                "rank": 1
+              },
+              {
+                "slug": "azure-essence-burst",
+                "rank": 1
+              },
+              {
+                "slug": "lay-waste",
+                "rank": 1
+              },
+              {
+                "slug": "quell",
+                "rank": 1
+              },
+              {
+                "slug": "eternity-surge",
+                "rank": 1
+              },
+              {
+                "slug": "power-nexus",
+                "rank": 1
+              },
+              {
+                "slug": "dragonrage",
+                "rank": 1
+              },
+              {
+                "slug": "arcane-intensity",
+                "rank": 2
+              },
+              {
+                "slug": "animosity",
+                "rank": 1
+              },
+              {
+                "slug": "essence-attunement",
+                "rank": 1
+              },
+              {
+                "slug": "heat-wave",
+                "rank": 2
+              },
+              {
+                "slug": "honed-aggression",
+                "rank": 1
+              },
+              {
+                "slug": "eternity's-span",
+                "rank": 1
+              },
+              {
+                "slug": "eye-of-infinity",
+                "rank": 1
+              },
+              {
+                "slug": "catalyze",
+                "rank": 1
+              },
+              {
+                "slug": "tyranny",
+                "rank": 1
+              },
+              {
+                "slug": "shattering-stars",
+                "rank": 1
+              },
+              {
+                "slug": "burnout",
+                "rank": 1
+              },
+              {
+                "slug": "onyx-legacy",
+                "rank": 1
+              },
+              {
+                "slug": "spellweaver's-dominance",
+                "rank": 1
+              },
+              {
+                "slug": "imminent-destruction",
+                "rank": 1
+              },
+              {
+                "slug": "titanic-wrath",
+                "rank": 1
+              },
+              {
+                "slug": "azure-celerity",
+                "rank": 1
+              },
+              {
+                "slug": "power-swell",
+                "rank": 1
+              },
+              {
+                "slug": "strafing-run",
+                "rank": 1
+              },
+              {
+                "slug": "causality",
+                "rank": 1
+              },
+              {
+                "slug": "scintillation",
+                "rank": 1
+              },
+              {
+                "slug": "rising-fury",
+                "rank": 4
+              }
+            ],
+            "hero": [
+              {
+                "slug": "mass-disintegrate",
+                "rank": 1
+              },
+              {
+                "slug": "might-of-the-black-dragonflight",
+                "rank": 1
+              },
+              {
+                "slug": "bombardments",
+                "rank": 1
+              },
+              {
+                "slug": "onslaught",
+                "rank": 1
+              },
+              {
+                "slug": "command-squadron",
+                "rank": 1
+              },
+              {
+                "slug": "melt-armor",
+                "rank": 1
+              },
+              {
+                "slug": "wingleader",
+                "rank": 1
+              },
+              {
+                "slug": "unrelenting-siege",
+                "rank": 1
+              },
+              {
+                "slug": "concentrated-power",
+                "rank": 1
+              },
+              {
+                "slug": "hardened-scales",
+                "rank": 1
+              },
+              {
+                "slug": "diverted-power",
+                "rank": 1
+              },
+              {
+                "slug": "slipstream",
+                "rank": 1
+              },
+              {
+                "slug": "refined-essence",
+                "rank": 1
+              },
+              {
+                "slug": "maneuverability",
+                "rank": 1
+              }
+            ]
+          }
         }
       },
       "Preservation": {
@@ -5302,12 +9680,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAegZmZ2WGzYYMmNzYMz2wAAAzYmZmZMMTMmBAAAMzMTGzMzMGzAAjZgFwGYGmAbwmhZAmZYA",
           "notes": [],
           "confidence": "medium",
           "confidenceScore": 65,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/3 (33.3%), margin=33.0 (61.1%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/3 (33.3%), margin=33.0 (61.1%), updated=2026-12-10 02:00:24",
           "sampleSize": 3,
           "agreementCount": 1,
           "agreementRatio": 0.333,
@@ -5371,6 +9749,328 @@
                 "consensusHero": "Flameshaper"
               }
             }
+          }
+        },
+        "pvp": {
+          "title": "Preservation — PvP (Solo Shuffle)",
+          "source": "Murlok.io top-player",
+          "updated": "2026-12-10T00:31:34.519864Z",
+          "exportString": "CwbBPJc41CfcseY0baneJ1IHrBAAAAAmZmZ22GYYmZYmxDgthBAAzMMzMGDzEmZAAAgtZmZaGjZmZZMDAMmZMzyGLWYYmZmGa2MsZYMzgZGGA",
+          "notes": [
+            "Player: shxrk",
+            "RankIndex: 2"
+          ],
+          "confidence": "low",
+          "confidenceScore": 41,
+          "confidenceRationale": "support=97.2, families=1, sources=1, agreement=6/50 (12.0%), margin=2.9 (3.0%), updated=2026-12-10T00:31:34.519864Z",
+          "sampleSize": 50,
+          "agreementCount": 6,
+          "agreementRatio": 0.12,
+          "distinctSourceCount": 1,
+          "distinctFamilyCount": 1,
+          "consensusBreakdown": {
+            "murlok": {
+              "contributors": 6,
+              "familyBest": 80.4,
+              "popularityBonus": 16.84,
+              "familySupport": 97.24
+            }
+          },
+          "selectedTalents": {
+            "class": [
+              {
+                "slug": "landslide",
+                "rank": 1
+              },
+              {
+                "slug": "obsidian-scales",
+                "rank": 1
+              },
+              {
+                "slug": "expunge",
+                "rank": 1
+              },
+              {
+                "slug": "expunge",
+                "rank": 1
+              },
+              {
+                "slug": "natural-convergence",
+                "rank": 1
+              },
+              {
+                "slug": "heavy-wingbeats",
+                "rank": 1
+              },
+              {
+                "slug": "verdant-embrace",
+                "rank": 1
+              },
+              {
+                "slug": "obsidian-bulwark",
+                "rank": 1
+              },
+              {
+                "slug": "enkindled",
+                "rank": 2
+              },
+              {
+                "slug": "scarlet-adaptation",
+                "rank": 1
+              },
+              {
+                "slug": "inner-radiance",
+                "rank": 1
+              },
+              {
+                "slug": "cauterizing-flame",
+                "rank": 1
+              },
+              {
+                "slug": "ancient-flame",
+                "rank": 1
+              },
+              {
+                "slug": "instinctive-arcana",
+                "rank": 2
+              },
+              {
+                "slug": "tip-the-scales",
+                "rank": 1
+              },
+              {
+                "slug": "attuned-to-the-dream",
+                "rank": 2
+              },
+              {
+                "slug": "sleep-walk",
+                "rank": 1
+              },
+              {
+                "slug": "inherent-resistance",
+                "rank": 2
+              },
+              {
+                "slug": "draconic-legacy",
+                "rank": 1
+              },
+              {
+                "slug": "extended-flight",
+                "rank": 2
+              },
+              {
+                "slug": "renewing-blaze",
+                "rank": 1
+              },
+              {
+                "slug": "panacea",
+                "rank": 1
+              },
+              {
+                "slug": "oppressing-roar",
+                "rank": 1
+              },
+              {
+                "slug": "foci-of-life",
+                "rank": 1
+              },
+              {
+                "slug": "rescue",
+                "rank": 1
+              },
+              {
+                "slug": "lush-growth",
+                "rank": 2
+              },
+              {
+                "slug": "leaping-flames",
+                "rank": 1
+              },
+              {
+                "slug": "aerial-mastery",
+                "rank": 1
+              },
+              {
+                "slug": "twin-guardian",
+                "rank": 1
+              },
+              {
+                "slug": "terror-of-the-skies",
+                "rank": 1
+              },
+              {
+                "slug": "time-spiral",
+                "rank": 1
+              }
+            ],
+            "spec": [
+              {
+                "slug": "echo",
+                "rank": 1
+              },
+              {
+                "slug": "dream-breath",
+                "rank": 1
+              },
+              {
+                "slug": "reversion",
+                "rank": 1
+              },
+              {
+                "slug": "temporal-compression",
+                "rank": 1
+              },
+              {
+                "slug": "essence-burst",
+                "rank": 1
+              },
+              {
+                "slug": "rewind",
+                "rank": 1
+              },
+              {
+                "slug": "lifebind",
+                "rank": 1
+              },
+              {
+                "slug": "essence-attunement",
+                "rank": 1
+              },
+              {
+                "slug": "time-dilation",
+                "rank": 1
+              },
+              {
+                "slug": "unshakable",
+                "rank": 1
+              },
+              {
+                "slug": "golden-hour",
+                "rank": 1
+              },
+              {
+                "slug": "just-in-time",
+                "rank": 1
+              },
+              {
+                "slug": "spiritual-clarity",
+                "rank": 1
+              },
+              {
+                "slug": "time-lord",
+                "rank": 2
+              },
+              {
+                "slug": "flow-state",
+                "rank": 2
+              },
+              {
+                "slug": "call-of-ysera",
+                "rank": 1
+              },
+              {
+                "slug": "stasis",
+                "rank": 1
+              },
+              {
+                "slug": "grace-period",
+                "rank": 1
+              },
+              {
+                "slug": "life-giver's-flame",
+                "rank": 1
+              },
+              {
+                "slug": "energy-loop",
+                "rank": 1
+              },
+              {
+                "slug": "time-of-need",
+                "rank": 1
+              },
+              {
+                "slug": "renewing-breath",
+                "rank": 2
+              },
+              {
+                "slug": "lifeforce-mender",
+                "rank": 2
+              },
+              {
+                "slug": "timeless-magic",
+                "rank": 1
+              },
+              {
+                "slug": "wings-of-liberty",
+                "rank": 1
+              },
+              {
+                "slug": "titan's-gift",
+                "rank": 1
+              },
+              {
+                "slug": "merithra's-blessing",
+                "rank": 4
+              }
+            ],
+            "hero": [
+              {
+                "slug": "legacy-of-the-lifebinder",
+                "rank": 1
+              },
+              {
+                "slug": "trailblazer",
+                "rank": 1
+              },
+              {
+                "slug": "ashes-in-motion",
+                "rank": 1
+              },
+              {
+                "slug": "expanded-lungs",
+                "rank": 1
+              },
+              {
+                "slug": "essence-well",
+                "rank": 1
+              },
+              {
+                "slug": "conduit-of-flame",
+                "rank": 1
+              },
+              {
+                "slug": "burning-adrenaline",
+                "rank": 1
+              },
+              {
+                "slug": "fulminous-roar",
+                "rank": 1
+              },
+              {
+                "slug": "twin-flame",
+                "rank": 1
+              },
+              {
+                "slug": "titanic-precision",
+                "rank": 1
+              },
+              {
+                "slug": "deep-exhalation",
+                "rank": 1
+              },
+              {
+                "slug": "lifecinders",
+                "rank": 1
+              },
+              {
+                "slug": "fire-torrent",
+                "rank": 1
+              },
+              {
+                "slug": "consume-flame",
+                "rank": 1
+              }
+            ]
           }
         }
       },
@@ -5439,12 +10139,12 @@
         "aoe": {
           "title": "All Dungeons",
           "source": "PeaversTalentsData/ParsesMythicDB",
-          "updated": "2026-12-09 02:00:26",
+          "updated": "2026-12-10 02:00:24",
           "exportString": "CEcBAAAAAAAAAAAAAAAAAAAAAMMzMbjZGMDzMLzYmZMzGAAAAAAAAmhZGYM1YmZGAAAAMzMjxMz2YmBmZzYwCsMGN2GAzgYDjZwMDgB",
           "notes": [],
           "confidence": "low",
           "confidenceScore": 56,
-          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-09 02:00:26",
+          "confidenceRationale": "support=54.0, families=1, sources=1, agreement=1/4 (25.0%), margin=21.0 (38.9%), updated=2026-12-10 02:00:24",
           "sampleSize": 4,
           "agreementCount": 1,
           "agreementRatio": 0.25,
