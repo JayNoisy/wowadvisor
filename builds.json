@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T05:52:17.592Z",
+  "generatedAt": "2027-01-01T19:34:47.054Z",
   "sources": {
     "weightConfig": {
       "ok": true,
@@ -7,9 +7,9 @@
     },
     "murlok": {
       "ok": true,
-      "mplusMetaUpdatedAt": "2027-01-01T02:10:15.812829Z",
+      "mplusMetaUpdatedAt": "2027-01-01T18:10:16.912818Z",
       "pvpOk": true,
-      "pvpCount": 1842,
+      "pvpCount": 1854,
       "pveOk": true,
       "pveCount": 2000
     },
@@ -112,26 +112,26 @@
         "aoe": {
           "title": "Arms — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:59:46.142044Z",
-          "exportString": "CcEASWsDSHNyPDXnbxuIhH3ZdjZmZmFzYmZGAAAghphZGmZzMzMzYmxMDAAAAgxyMDMhxy2ALgBMDTIzgNwMDDDmlZ2GgZGAMDDA",
+          "updated": "2027-01-01T16:59:34.43884Z",
+          "exportString": "CcEASWsDSHNyPDXnbxuIhH3ZdjZmZmFzYmZGAAAghphZGzMbmZmZGmxMDAAAAgxyMDMhxy2ALgBMDTIzgNwMDDDmlZ2GgZGAMDDA",
           "notes": [
-            "Player: 감자맛젤리",
-            "RankIndex: 4"
+            "Player: benwarr",
+            "RankIndex: 5"
           ],
           "confidence": "low",
-          "confidenceScore": 42,
-          "confidenceRationale": "support=73.0, families=1, sources=1, agreement=8/54 (14.8%), margin=1.0 (1.4%), updated=2027-01-01T00:59:46.142044Z",
+          "confidenceScore": 44,
+          "confidenceRationale": "support=74.8, families=1, sources=1, agreement=10/54 (18.5%), margin=2.8 (3.7%), updated=2027-01-01T16:59:34.43884Z",
           "sampleSize": 54,
-          "agreementCount": 8,
-          "agreementRatio": 0.148,
+          "agreementCount": 10,
+          "agreementRatio": 0.185,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 8,
+              "contributors": 10,
               "familyBest": 54,
-              "popularityBonus": 19.02,
-              "familySupport": 73.02
+              "popularityBonus": 20.76,
+              "familySupport": 74.76
             }
           },
           "selectedTalents": {
@@ -150,6 +150,10 @@
               },
               {
                 "slug": "defensive-stance",
+                "rank": 1
+              },
+              {
+                "slug": "fast-footwork",
                 "rank": 1
               },
               {
@@ -210,10 +214,6 @@
               },
               {
                 "slug": "spell-reflection",
-                "rank": 1
-              },
-              {
-                "slug": "rumbling-earth",
                 "rank": 1
               },
               {
@@ -469,7 +469,7 @@
               "sameAsConsensus": false,
               "differs": {
                 "takes": [
-                  "Fast Footwork (class)",
+                  "Rumbling Earth (class)",
                   "Vicious Agility (hero)"
                 ],
                 "skips": [
@@ -485,26 +485,26 @@
         "pvp": {
           "title": "Arms — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:51:03.962805Z",
-          "exportString": "CcEASWsDSHNyPDXnbxuIhH3ZdDzMzsMzMmZAAAAMMNMzYGLMzMzwYmZAAAAAM2MDMZxYbbWMz2wmhhZmZajmZwCwMWMLzMsMz2gZmZGAmZYA",
+          "updated": "2027-01-01T16:43:22.94486Z",
+          "exportString": "CcEASWsDSHNyPDXnbxuIhH3ZdDzMzsMzMmZAAAAMMNMGzYhZmZGzYmZAAAAAMWmZgJMW2GYDMgZYCZGsBMjFzyMYZmtBYmBgZGGA",
           "notes": [
-            "Player: инфлэймх",
-            "RankIndex: 1"
+            "Player: permapump",
+            "RankIndex: 4"
           ],
           "confidence": "low",
-          "confidenceScore": 37,
-          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=0.0 (0.0%), updated=2027-01-01T00:51:03.962805Z",
+          "confidenceScore": 38,
+          "confidenceRationale": "support=92.4, families=1, sources=1, agreement=3/50 (6.0%), margin=2.5 (2.7%), updated=2027-01-01T16:43:22.94486Z",
           "sampleSize": 50,
-          "agreementCount": 2,
-          "agreementRatio": 0.04,
+          "agreementCount": 3,
+          "agreementRatio": 0.06,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 2,
+              "contributors": 3,
               "familyBest": 80.4,
-              "popularityBonus": 9.51,
-              "familySupport": 89.91
+              "popularityBonus": 12,
+              "familySupport": 92.4
             }
           },
           "selectedTalents": {
@@ -554,10 +554,6 @@
                 "rank": 1
               },
               {
-                "slug": "second-wind",
-                "rank": 1
-              },
-              {
                 "slug": "bounding-stride",
                 "rank": 1
               },
@@ -583,6 +579,10 @@
               },
               {
                 "slug": "spell-reflection",
+                "rank": 1
+              },
+              {
+                "slug": "rumbling-earth",
                 "rank": 1
               },
               {
@@ -688,10 +688,6 @@
                 "rank": 1
               },
               {
-                "slug": "overpowering-finish",
-                "rank": 1
-              },
-              {
                 "slug": "strength-of-arms",
                 "rank": 2
               },
@@ -705,10 +701,6 @@
               },
               {
                 "slug": "powerful-momentum",
-                "rank": 1
-              },
-              {
-                "slug": "martial-prowess",
                 "rank": 1
               },
               {
@@ -728,8 +720,12 @@
                 "rank": 2
               },
               {
-                "slug": "ravager",
+                "slug": "bladestorm",
                 "rank": 1
+              },
+              {
+                "slug": "critical-thinking",
+                "rank": 2
               },
               {
                 "slug": "bloodletting",
@@ -758,59 +754,59 @@
             ],
             "hero": [
               {
-                "slug": "demolish",
+                "slug": "slayer's-dominance",
                 "rank": 1
               },
               {
-                "slug": "martial-expert",
+                "slug": "imminent-demise",
                 "rank": 1
               },
               {
-                "slug": "colossal-might",
+                "slug": "overwhelming-blades",
                 "rank": 1
               },
               {
-                "slug": "boneshaker",
+                "slug": "vicious-agility",
                 "rank": 1
               },
               {
-                "slug": "decimator",
+                "slug": "violent-euphoria",
                 "rank": 1
               },
               {
-                "slug": "arterial-bleed",
+                "slug": "death-drive",
                 "rank": 1
               },
               {
-                "slug": "tide-of-battle",
+                "slug": "culling-cyclone",
                 "rank": 1
               },
               {
-                "slug": "veteran-vitality",
+                "slug": "opportunist",
                 "rank": 1
               },
               {
-                "slug": "cut-to-the-bone",
+                "slug": "deadly-focus",
                 "rank": 1
               },
               {
-                "slug": "practiced-strikes",
+                "slug": "show-no-mercy",
                 "rank": 1
               },
               {
-                "slug": "precise-might",
+                "slug": "reap-the-storm",
                 "rank": 1
               },
               {
-                "slug": "mountain-of-muscle-and-scars",
+                "slug": "slayer's-malice",
                 "rank": 1
               },
               {
-                "slug": "celeritous-conclusion",
+                "slug": "unhinged",
                 "rank": 1
               },
               {
-                "slug": "dominance-of-the-colossus",
+                "slug": "unrelenting-onslaught",
                 "rank": 1
               }
             ]
@@ -884,26 +880,26 @@
         "aoe": {
           "title": "Fury — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:59:57.980897Z",
+          "updated": "2027-01-01T16:59:38.380328Z",
           "exportString": "CgEASWsDSHNyPDXnbxuIhH3ZdDAAAAAAgGDjxMzmZmZmZmZMzMzMzMzDsMjxMjZzMzMAAQMW2GYBMBzwEYG2AmZYAAAmZYMLDjBjB",
           "notes": [
-            "Player: biscuit",
-            "RankIndex: 5"
+            "Player: tjæsk",
+            "RankIndex: 2"
           ],
           "confidence": "low",
-          "confidenceScore": 46,
-          "confidenceRationale": "support=74.8, families=1, sources=1, agreement=10/54 (18.5%), margin=6.8 (9.1%), updated=2027-01-01T00:59:57.980897Z",
+          "confidenceScore": 47,
+          "confidenceRationale": "support=75.5, families=1, sources=1, agreement=11/54 (20.4%), margin=7.6 (10.0%), updated=2027-01-01T16:59:38.380328Z",
           "sampleSize": 54,
-          "agreementCount": 10,
-          "agreementRatio": 0.185,
+          "agreementCount": 11,
+          "agreementRatio": 0.204,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 10,
+              "contributors": 11,
               "familyBest": 54,
-              "popularityBonus": 20.76,
-              "familySupport": 74.76
+              "popularityBonus": 21.51,
+              "familySupport": 75.51
             }
           },
           "selectedTalents": {
@@ -1246,7 +1242,7 @@
         "pvp": {
           "title": "Fury — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:35:19.088252Z",
+          "updated": "2027-01-01T16:39:24.678191Z",
           "exportString": "CgEASWsDSHNyPDXnbxuIhH3ZdDAAAAAAgGDzMjZWYmZGjxMzMzYmZmlhxMzMLmZmBAACDsBLLGNmBkZDzYBwMLGLAwMDAjxwYGGD",
           "notes": [
             "Player: sinimidget",
@@ -1254,7 +1250,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 38,
-          "confidenceRationale": "support=92.4, families=1, sources=1, agreement=3/50 (6.0%), margin=2.5 (2.7%), updated=2027-01-01T00:35:19.088252Z",
+          "confidenceRationale": "support=92.4, families=1, sources=1, agreement=3/50 (6.0%), margin=2.5 (2.7%), updated=2027-01-01T16:39:24.678191Z",
           "sampleSize": 50,
           "agreementCount": 3,
           "agreementRatio": 0.06,
@@ -1624,15 +1620,15 @@
         "aoe": {
           "title": "Protection — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T01:00:28.880023Z",
-          "exportString": "CkEASWsDSHNyPDXnbxuIhH3Zd3yAAAjZMzMzMDzmZmlZMGjGzYssYmZmxMMzAAAAglZGAjBYw22MmtltRzMDzwys0YmNYMzMMAAzMzMAgZgxA",
+          "updated": "2027-01-01T16:59:49.912868Z",
+          "exportString": "CkEASWsDSHNyPDXnbxuIhH3Zd3yAAAjZmZmZmZY2MzsMjxY0wYssMzMzMMjZGAAAAsMzAYMADsAbLGNmBwsFzsBGzMMAAzMAAMDMG",
           "notes": [
-            "Player: forrestclaps",
+            "Player: джагмент",
             "RankIndex: 5"
           ],
           "confidence": "low",
           "confidenceScore": 36,
-          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T01:00:28.880023Z",
+          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T16:59:49.912868Z",
           "sampleSize": 54,
           "agreementCount": 1,
           "agreementRatio": 0.019,
@@ -1685,11 +1681,11 @@
                 "rank": 1
               },
               {
-                "slug": "storm-bolt",
+                "slug": "blood-and-thunder",
                 "rank": 1
               },
               {
-                "slug": "blood-and-thunder",
+                "slug": "frothing-berserker",
                 "rank": 1
               },
               {
@@ -1702,6 +1698,10 @@
               },
               {
                 "slug": "shockwave",
+                "rank": 1
+              },
+              {
+                "slug": "overwhelming-rage",
                 "rank": 1
               },
               {
@@ -1718,10 +1718,6 @@
               },
               {
                 "slug": "wrecking-throw",
-                "rank": 1
-              },
-              {
-                "slug": "rumbling-earth",
                 "rank": 1
               },
               {
@@ -1799,11 +1795,11 @@
                 "rank": 1
               },
               {
-                "slug": "devastator",
+                "slug": "fight-through-the-flames",
                 "rank": 1
               },
               {
-                "slug": "disrupting-shout",
+                "slug": "devastator",
                 "rank": 1
               },
               {
@@ -1859,11 +1855,11 @@
                 "rank": 1
               },
               {
-                "slug": "shield-specialization",
+                "slug": "focused-vigor",
                 "rank": 1
               },
               {
-                "slug": "enduring-alacrity",
+                "slug": "shield-specialization",
                 "rank": 1
               },
               {
@@ -1925,7 +1921,7 @@
                 "rank": 1
               },
               {
-                "slug": "storm-bolts",
+                "slug": "storm-shield",
                 "rank": 1
               },
               {
@@ -1941,7 +1937,7 @@
                 "rank": 1
               },
               {
-                "slug": "thorim's-might",
+                "slug": "gathering-clouds",
                 "rank": 1
               },
               {
@@ -1986,16 +1982,26 @@
               "differs": {
                 "takes": [
                   "Best Served Cold (spec)",
+                  "Storm Bolt (class)",
+                  "Rumbling Earth (class)",
                   "Punish (spec)",
+                  "Thorim's Might (hero)",
                   "Flashing Skies (hero)",
+                  "Storm Bolts (hero)",
+                  "Disrupting Shout (spec)",
                   "Crushing Force (class)",
                   "Piercing Howl (class)"
                 ],
                 "skips": [
                   "Bloodborne (spec)",
+                  "Fight Through the Flames (spec)",
                   "Berserker Shout (class)",
+                  "Frothing Berserker (class)",
+                  "Overwhelming Rage (class)",
+                  "Gathering Clouds (hero)",
                   "Snap Induction (hero)",
-                  "Enduring Alacrity (spec)",
+                  "Storm Shield (hero)",
+                  "Focused Vigor (spec)",
                   "Resonant Voice (class)"
                 ],
                 "sameHero": true,
@@ -2007,15 +2013,15 @@
         "pvp": {
           "title": "Protection — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:40:09.187047Z",
-          "exportString": "CkEASWsDSHNyPDXnbxuIhH3Zd3GAAYmZGmZGzMz2Mmlhxw0YmZssZmZGmxMzAAAAglxAMjBAWMjhNyAzwCNmZhxMMDjFAAzMAgBMG",
+          "updated": "2027-01-01T16:51:16.675112Z",
+          "exportString": "CkEASWsDSHNyPDXnbxuIhH3Zd3GAAYmZGzMzYmZ2MmlhxYmmZmZmFmZmBYmBAAAALDAzYAGssNjZZbb0MzwMsMbNmZjZmZMDzsAAzMAAYgPwA",
           "notes": [
-            "Player: humanlog",
-            "RankIndex: 5"
+            "Player: tankequalwin",
+            "RankIndex: 1"
           ],
           "confidence": "low",
-          "confidenceScore": 37,
-          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=0.0 (0.0%), updated=2027-01-01T00:40:09.187047Z",
+          "confidenceScore": 38,
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=3.5 (3.9%), updated=2027-01-01T16:51:16.675112Z",
           "sampleSize": 50,
           "agreementCount": 2,
           "agreementRatio": 0.04,
@@ -2048,6 +2054,10 @@
                 "rank": 1
               },
               {
+                "slug": "war-machine",
+                "rank": 1
+              },
+              {
                 "slug": "thunder-clap",
                 "rank": 1
               },
@@ -2072,6 +2082,10 @@
                 "rank": 1
               },
               {
+                "slug": "second-wind",
+                "rank": 1
+              },
+              {
                 "slug": "bounding-stride",
                 "rank": 1
               },
@@ -2084,23 +2098,15 @@
                 "rank": 1
               },
               {
-                "slug": "shockwave",
-                "rank": 1
-              },
-              {
                 "slug": "rallying-cry",
                 "rank": 1
               },
               {
+                "slug": "field-dressing",
+                "rank": 1
+              },
+              {
                 "slug": "spell-reflection",
-                "rank": 1
-              },
-              {
-                "slug": "shattering-throw",
-                "rank": 1
-              },
-              {
-                "slug": "rumbling-earth",
                 "rank": 1
               },
               {
@@ -2128,11 +2134,15 @@
                 "rank": 2
               },
               {
-                "slug": "javelineer",
+                "slug": "barbaric-training",
                 "rank": 1
               },
               {
                 "slug": "resonant-voice",
+                "rank": 1
+              },
+              {
+                "slug": "crushing-force",
                 "rank": 1
               },
               {
@@ -2149,10 +2159,6 @@
               },
               {
                 "slug": "anger-management",
-                "rank": 1
-              },
-              {
-                "slug": "champion's-spear",
                 "rank": 1
               },
               {
@@ -2186,6 +2192,10 @@
                 "rank": 1
               },
               {
+                "slug": "disrupting-shout",
+                "rank": 1
+              },
+              {
                 "slug": "strategist",
                 "rank": 1
               },
@@ -2195,6 +2205,10 @@
               },
               {
                 "slug": "brutal-vitality",
+                "rank": 1
+              },
+              {
+                "slug": "instigate",
                 "rank": 1
               },
               {
@@ -2211,6 +2225,10 @@
               },
               {
                 "slug": "defender's-aegis",
+                "rank": 1
+              },
+              {
+                "slug": "last-stand",
                 "rank": 1
               },
               {
@@ -2262,15 +2280,7 @@
                 "rank": 1
               },
               {
-                "slug": "heavy-handed",
-                "rank": 1
-              },
-              {
                 "slug": "shield-charge",
-                "rank": 1
-              },
-              {
-                "slug": "battle-scarred-veteran",
                 "rank": 1
               },
               {
@@ -2279,64 +2289,64 @@
               },
               {
                 "slug": "phalanx",
-                "rank": 4
+                "rank": 3
               }
             ],
             "hero": [
               {
-                "slug": "demolish",
+                "slug": "lightning-strikes",
                 "rank": 1
               },
               {
-                "slug": "martial-expert",
+                "slug": "crashing-thunder",
                 "rank": 1
               },
               {
-                "slug": "colossal-might",
+                "slug": "ground-current",
                 "rank": 1
               },
               {
-                "slug": "boneshaker",
+                "slug": "strength-of-the-mountain",
                 "rank": 1
               },
               {
-                "slug": "decimator",
+                "slug": "storm-surge",
                 "rank": 1
               },
               {
-                "slug": "arterial-bleed",
+                "slug": "thunder-blast",
                 "rank": 1
               },
               {
-                "slug": "tide-of-battle",
+                "slug": "storm-shield",
                 "rank": 1
               },
               {
-                "slug": "no-stranger-to-pain",
+                "slug": "steadfast-as-the-peaks",
                 "rank": 1
               },
               {
-                "slug": "cut-to-the-bone",
+                "slug": "conductivity",
                 "rank": 1
               },
               {
-                "slug": "practiced-strikes",
+                "slug": "flashing-skies",
                 "rank": 1
               },
               {
-                "slug": "precise-might",
+                "slug": "thorim's-might",
                 "rank": 1
               },
               {
-                "slug": "mountain-of-muscle-and-scars",
+                "slug": "burst-of-power",
                 "rank": 1
               },
               {
-                "slug": "celeritous-conclusion",
+                "slug": "capacitance",
                 "rank": 1
               },
               {
-                "slug": "dominance-of-the-colossus",
+                "slug": "avatar-of-the-storm",
                 "rank": 1
               }
             ]
@@ -2408,26 +2418,26 @@
         "aoe": {
           "title": "Holy — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:57:14.847129Z",
-          "exportString": "CEEAzbn3egSOtoSwvPw1U1vTLAAAgZBAmBAAWGwMzyMzsMjZMsY2MziZaiZZGzMzYMbZAYAYDsxiZGAEAwMzyyilZG2YbYwGwMGAgZGAmxY0A",
+          "updated": "2027-01-01T16:56:49.018312Z",
+          "exportString": "CEEAzbn3egSOtoSwvPw1U1vTLAAAgZBAmBAAWGwMzyMzsMjZMsY2MziZaiZxYmZGjZLDADAbgN2MzAgAAmZWWWsMzwGbDD2AmZbAAmZAYGjRDA",
           "notes": [
-            "Player: 억구팔",
-            "RankIndex: 5"
+            "Player: rooiben",
+            "RankIndex: 1"
           ],
           "confidence": "low",
-          "confidenceScore": 37,
-          "confidenceRationale": "support=63.5, families=1, sources=1, agreement=2/53 (3.8%), margin=0.0 (0.0%), updated=2027-01-01T00:57:14.847129Z",
+          "confidenceScore": 38,
+          "confidenceRationale": "support=66.0, families=1, sources=1, agreement=3/53 (5.7%), margin=1.7 (2.5%), updated=2027-01-01T16:56:49.018312Z",
           "sampleSize": 53,
-          "agreementCount": 2,
-          "agreementRatio": 0.038,
+          "agreementCount": 3,
+          "agreementRatio": 0.057,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 2,
+              "contributors": 3,
               "familyBest": 54,
-              "popularityBonus": 9.51,
-              "familySupport": 63.51
+              "popularityBonus": 12,
+              "familySupport": 66
             }
           },
           "selectedTalents": {
@@ -2493,7 +2503,7 @@
                 "rank": 1
               },
               {
-                "slug": "echoing-blessings",
+                "slug": "unbound-freedom",
                 "rank": 1
               },
               {
@@ -2541,15 +2551,15 @@
                 "rank": 1
               },
               {
+                "slug": "righteous-protection",
+                "rank": 1
+              },
+              {
                 "slug": "holy-ritual",
                 "rank": 1
               },
               {
                 "slug": "inspired-guard",
-                "rank": 1
-              },
-              {
-                "slug": "light's-revocation",
                 "rank": 1
               },
               {
@@ -2780,11 +2790,15 @@
               "sameAsConsensus": false,
               "differs": {
                 "takes": [
+                  "Light's Revocation (class)",
+                  "Echoing Blessings (class)",
                   "Vengeful Wrath (class)"
                 ],
                 "skips": [
                   "Faith's Armor (class)",
-                  "Sacrifice of the Just (class)"
+                  "Sacrifice of the Just (class)",
+                  "Unbound Freedom (class)",
+                  "Righteous Protection (class)"
                 ],
                 "sameHero": true,
                 "consensusHero": "Lightsmith"
@@ -2795,26 +2809,26 @@
         "pvp": {
           "title": "Holy — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:45:21.998392Z",
-          "exportString": "CEEAzbn3egSOtoSwvPw1U1vTLAAAALAwMAADWGmZMzyMjlZYMsM2mZWMTTMLzYmBDbBADALgNzyMzMLzyMzs0AAmZW2WsNzwCAjNzMmZMzwAYmBzMYANA",
+          "updated": "2027-01-01T16:42:52.878398Z",
+          "exportString": "CEEAzbn3egSOtoSwvPw1U1vTLAAAALAwMAADWGGMzyMzsMjZMsN2mZWMTTMLzwMYMbZAYAYDsxmZGAEAwMzy2ilZG2ADsZGmZYYGAzMAYwoB",
           "notes": [
-            "Player: houlobera",
-            "RankIndex: 9"
+            "Player: hadzime",
+            "RankIndex: 5"
           ],
           "confidence": "low",
-          "confidenceScore": 38,
-          "confidenceRationale": "support=87.0, families=1, sources=1, agreement=3/50 (6.0%), margin=0.6 (0.7%), updated=2027-01-01T00:45:21.998392Z",
+          "confidenceScore": 36,
+          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/50 (2.0%), margin=0.0 (0.0%), updated=2027-01-01T16:42:52.878398Z",
           "sampleSize": 50,
-          "agreementCount": 3,
-          "agreementRatio": 0.06,
+          "agreementCount": 1,
+          "agreementRatio": 0.02,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 3,
-              "familyBest": 75.04,
-              "popularityBonus": 12,
-              "familySupport": 87.04
+              "contributors": 1,
+              "familyBest": 80.4,
+              "popularityBonus": 6,
+              "familySupport": 86.4
             }
           },
           "selectedTalents": {
@@ -2852,19 +2866,11 @@
                 "rank": 2
               },
               {
-                "slug": "afterimage",
-                "rank": 1
-              },
-              {
                 "slug": "divine-steed",
                 "rank": 1
               },
               {
-                "slug": "light's-countenance",
-                "rank": 1
-              },
-              {
-                "slug": "holy-reprieve",
+                "slug": "greater-judgment",
                 "rank": 1
               },
               {
@@ -2876,11 +2882,19 @@
                 "rank": 1
               },
               {
+                "slug": "armory-of-light",
+                "rank": 1
+              },
+              {
+                "slug": "obduracy",
+                "rank": 2
+              },
+              {
                 "slug": "divine-toll",
                 "rank": 1
               },
               {
-                "slug": "echoing-blessings",
+                "slug": "unbound-freedom",
                 "rank": 1
               },
               {
@@ -2892,7 +2906,7 @@
                 "rank": 1
               },
               {
-                "slug": "divine-resonance",
+                "slug": "quickened-invocation",
                 "rank": 1
               },
               {
@@ -2920,14 +2934,6 @@
                 "rank": 1
               },
               {
-                "slug": "holy-ritual",
-                "rank": 1
-              },
-              {
-                "slug": "blessed-calling",
-                "rank": 1
-              },
-              {
                 "slug": "inspired-guard",
                 "rank": 1
               },
@@ -2944,11 +2950,11 @@
                 "rank": 2
               },
               {
-                "slug": "selfless-healer",
-                "rank": 1
+                "slug": "vengeful-wrath",
+                "rank": 2
               },
               {
-                "slug": "blessing-of-dawn",
+                "slug": "selfless-healer",
                 "rank": 1
               },
               {
@@ -2998,11 +3004,11 @@
                 "rank": 1
               },
               {
-                "slug": "unwavering-spirit",
+                "slug": "divine-favor",
                 "rank": 1
               },
               {
-                "slug": "light-of-the-martyr",
+                "slug": "unwavering-spirit",
                 "rank": 1
               },
               {
@@ -3026,6 +3032,10 @@
                 "rank": 1
               },
               {
+                "slug": "glistening-radiance",
+                "rank": 1
+              },
+              {
                 "slug": "divine-revelations",
                 "rank": 1
               },
@@ -3034,15 +3044,11 @@
                 "rank": 1
               },
               {
-                "slug": "bestow-light",
-                "rank": 1
-              },
-              {
                 "slug": "beacon-of-faith",
                 "rank": 1
               },
               {
-                "slug": "avenging-wrath",
+                "slug": "avenging-crusader",
                 "rank": 1
               },
               {
@@ -3058,15 +3064,15 @@
                 "rank": 1
               },
               {
+                "slug": "truth-prevails",
+                "rank": 1
+              },
+              {
                 "slug": "divine-overload",
                 "rank": 1
               },
               {
                 "slug": "rising-sunlight",
-                "rank": 1
-              },
-              {
-                "slug": "glorious-dawn",
                 "rank": 1
               },
               {
@@ -3084,59 +3090,59 @@
             ],
             "hero": [
               {
-                "slug": "dawnlight",
+                "slug": "holy-armaments",
                 "rank": 1
               },
               {
-                "slug": "morning-star",
+                "slug": "rite-of-sanctification",
                 "rank": 1
               },
               {
-                "slug": "eternal-flame",
+                "slug": "solidarity",
                 "rank": 1
               },
               {
-                "slug": "luminosity",
+                "slug": "divine-guidance",
                 "rank": 1
               },
               {
-                "slug": "endless-gleam",
+                "slug": "masterwork",
                 "rank": 1
               },
               {
-                "slug": "illumine",
+                "slug": "laying-down-arms",
                 "rank": 1
               },
               {
-                "slug": "blessing-of-an'she",
+                "slug": "divine-inspiration",
                 "rank": 1
               },
               {
-                "slug": "sun-sear",
+                "slug": "tempered-in-battle",
                 "rank": 1
               },
               {
-                "slug": "solar-grace",
+                "slug": "hammer-and-anvil",
                 "rank": 1
               },
               {
-                "slug": "aurora",
+                "slug": "shared-resolve",
                 "rank": 1
               },
               {
-                "slug": "walk-into-light",
+                "slug": "valiance",
                 "rank": 1
               },
               {
-                "slug": "second-sunrise",
+                "slug": "reflection-of-radiance",
                 "rank": 1
               },
               {
-                "slug": "born-in-sunlight",
+                "slug": "resounding-strike",
                 "rank": 1
               },
               {
-                "slug": "sun's-avatar",
+                "slug": "blessing-of-the-forge",
                 "rank": 1
               }
             ]
@@ -3197,15 +3203,15 @@
         "aoe": {
           "title": "Protection — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:57:27.162575Z",
-          "exportString": "CIEAzbn3egSOtoSwvPw1U1vTLsZYWGzYmZmZWWGjZZWmlZMAADAAAAAAaamZZmxMDDbtBgBGwMYDAAMzkZGmZmltlWmZsYZBDgBzsZMAYmZbGgZGwYB",
+          "updated": "2027-01-01T16:57:04.427071Z",
+          "exportString": "CIEAzbn3egSOtoSwvPw1U1vTLsZYWGzYmZmZW2GjZZWmlZMAADAAAAAAaamZxMmZGDbtBgBGwMYDAAgAMzsst0yMjFLLMDAGzshBAzMAYmBMWA",
           "notes": [
-            "Player: selectx",
-            "RankIndex: 2"
+            "Player: lagbugdc",
+            "RankIndex: 4"
           ],
           "confidence": "low",
           "confidenceScore": 36,
-          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T00:57:27.162575Z",
+          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T16:57:04.427071Z",
           "sampleSize": 54,
           "agreementCount": 1,
           "agreementRatio": 0.019,
@@ -3235,10 +3241,6 @@
               },
               {
                 "slug": "cleanse-toxins",
-                "rank": 1
-              },
-              {
-                "slug": "empyreal-ward",
                 "rank": 1
               },
               {
@@ -3322,11 +3324,15 @@
                 "rank": 1
               },
               {
+                "slug": "improved-blessing-of-protection",
+                "rank": 1
+              },
+              {
                 "slug": "unbreakable-spirit",
                 "rank": 1
               },
               {
-                "slug": "lead-the-charge",
+                "slug": "lightforged-blessing",
                 "rank": 1
               },
               {
@@ -3335,10 +3341,6 @@
               },
               {
                 "slug": "inspired-guard",
-                "rank": 1
-              },
-              {
-                "slug": "light's-revocation",
                 "rank": 1
               },
               {
@@ -3352,6 +3354,10 @@
               {
                 "slug": "vengeful-wrath",
                 "rank": 2
+              },
+              {
+                "slug": "lightbearer",
+                "rank": 1
               },
               {
                 "slug": "blessing-of-dusk",
@@ -3376,7 +3382,7 @@
                 "rank": 1
               },
               {
-                "slug": "imbued-shield",
+                "slug": "redoubt",
                 "rank": 1
               },
               {
@@ -3571,15 +3577,21 @@
               "differs": {
                 "takes": [
                   "Blessed Word (spec)",
+                  "Imbued Shield (spec)",
+                  "Light's Revocation (class)",
                   "Eye for an Eye (class)",
                   "Obduracy (class)",
-                  "Instrument of the Divine (spec)"
+                  "Instrument of the Divine (spec)",
+                  "Lead the Charge (class)"
                 ],
                 "skips": [
+                  "Redoubt (spec)",
                   "Searing Sunlight (spec)",
+                  "Improved Blessing of Protection (class)",
                   "Afterimage (class)",
                   "Solace (spec)",
-                  "Empyreal Ward (class)",
+                  "Lightforged Blessing (class)",
+                  "Lightbearer (class)",
                   "Righteous Protection (class)"
                 ],
                 "sameHero": true,
@@ -3591,18 +3603,18 @@
         "pvp": {
           "title": "Protection — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:45:46.571734Z",
-          "exportString": "CIEAzbn3egSOtoSwvPw1U1vTLsZY2mZGzMzMjFGz2sYZYAAGAAAAAA00MziZMzwwWbAYgBMD2GAAYmptZmlZmZW2WaZmxitFmhBGjZMMAYmZbGgZGwYB",
+          "updated": "2027-01-01T16:43:14.145915Z",
+          "exportString": "CIEAzbn3egSOtoSwvPw1U1vTLsZY2mZGzMzMjFGz2sYZYAAGAAAAAA00MzyMjZmxwWbAYAgB2AAAzMtMzsNzMzy2SLzMWstwMMwYMjxMAYmZbGgZGwYB",
           "notes": [
-            "Player: chadan",
+            "Player: danaey",
             "RankIndex: 5"
           ],
           "confidence": "low",
           "confidenceScore": 37,
-          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/20 (5.0%), margin=0.0 (0.0%), updated=2027-01-01T00:45:46.571734Z",
-          "sampleSize": 20,
+          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/27 (3.7%), margin=0.0 (0.0%), updated=2027-01-01T16:43:14.145915Z",
+          "sampleSize": 27,
           "agreementCount": 1,
-          "agreementRatio": 0.05,
+          "agreementRatio": 0.037,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
@@ -3637,10 +3649,6 @@
               },
               {
                 "slug": "blinding-light",
-                "rank": 1
-              },
-              {
-                "slug": "afterimage",
                 "rank": 1
               },
               {
@@ -3684,10 +3692,6 @@
                 "rank": 2
               },
               {
-                "slug": "punishment",
-                "rank": 1
-              },
-              {
                 "slug": "blessing-of-sacrifice",
                 "rank": 1
               },
@@ -3716,6 +3720,10 @@
                 "rank": 1
               },
               {
+                "slug": "improved-blessing-of-protection",
+                "rank": 1
+              },
+              {
                 "slug": "unbreakable-spirit",
                 "rank": 1
               },
@@ -3728,7 +3736,15 @@
                 "rank": 1
               },
               {
+                "slug": "blessed-calling",
+                "rank": 1
+              },
+              {
                 "slug": "inspired-guard",
+                "rank": 1
+              },
+              {
+                "slug": "light's-revocation",
                 "rank": 1
               },
               {
@@ -3738,10 +3754,6 @@
               {
                 "slug": "vengeful-wrath",
                 "rank": 2
-              },
-              {
-                "slug": "blessing-of-dawn",
-                "rank": 1
               },
               {
                 "slug": "lightbearer",
@@ -3997,26 +4009,26 @@
         "aoe": {
           "title": "Retribution — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:57:38.051161Z",
+          "updated": "2027-01-01T16:57:18.47045Z",
           "exportString": "CYEAzbn3egSOtoSwvPw1U1vTLAAAAAwoZbbmZWGzYGAAAAAAzUmlZYmx2Y2GmZbGjxYYGLsBgZZ2mZmtGEAAwCgBAjZ2AmxMzGwMzwYGDG",
           "notes": [
             "Player: spamcelot",
             "RankIndex: 10"
           ],
           "confidence": "low",
-          "confidenceScore": 49,
-          "confidenceRationale": "support=73.8, families=1, sources=1, agreement=14/54 (25.9%), margin=7.8 (10.6%), updated=2027-01-01T00:57:38.051161Z",
+          "confidenceScore": 47,
+          "confidenceRationale": "support=72.6, families=1, sources=1, agreement=12/54 (22.2%), margin=4.7 (6.4%), updated=2027-01-01T16:57:18.47045Z",
           "sampleSize": 54,
-          "agreementCount": 14,
-          "agreementRatio": 0.259,
+          "agreementCount": 12,
+          "agreementRatio": 0.222,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 14,
+              "contributors": 12,
               "familyBest": 50.4,
-              "popularityBonus": 23.44,
-              "familySupport": 73.84
+              "popularityBonus": 22.2,
+              "familySupport": 72.6
             }
           },
           "selectedTalents": {
@@ -4372,26 +4384,26 @@
         "pvp": {
           "title": "Retribution — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:22:33.571601Z",
-          "exportString": "CYEAzbn3egSOtoSwvPw1U1vTLAAAAAANLbzMzyYmZMAAAAAAzUmlZYG2G2GmZZGPgxMDzYhtBgZZ2mZmtmZmWMjZAALAGAzMmxMDmxwGMzMzwYYwA",
+          "updated": "2027-01-01T16:44:03.996789Z",
+          "exportString": "CYEAzbn3egSOtoSwvPw1U1vTLAAAAAANLbzMzyYmZMAAAAAAzUmlZYmZ2G2GmZbGPgxMDzYhtBgZZ2mZmtmZmWmZWmBAsAYAMzYGGYGDbYbmZmhxwgB",
           "notes": [
-            "Player: ðentaßilis",
-            "RankIndex: 4"
+            "Player: risdon",
+            "RankIndex: 5"
           ],
           "confidence": "low",
-          "confidenceScore": 38,
-          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=3.5 (3.9%), updated=2027-01-01T00:22:33.571601Z",
+          "confidenceScore": 36,
+          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/50 (2.0%), margin=0.0 (0.0%), updated=2027-01-01T16:44:03.996789Z",
           "sampleSize": 50,
-          "agreementCount": 2,
-          "agreementRatio": 0.04,
+          "agreementCount": 1,
+          "agreementRatio": 0.02,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 2,
+              "contributors": 1,
               "familyBest": 80.4,
-              "popularityBonus": 9.51,
-              "familySupport": 89.91
+              "popularityBonus": 6,
+              "familySupport": 86.4
             }
           },
           "selectedTalents": {
@@ -4477,6 +4489,10 @@
                 "rank": 1
               },
               {
+                "slug": "blessing-of-protection",
+                "rank": 1
+              },
+              {
                 "slug": "consecrated-ground",
                 "rank": 1
               },
@@ -4493,19 +4509,15 @@
                 "rank": 1
               },
               {
+                "slug": "improved-blessing-of-protection",
+                "rank": 1
+              },
+              {
                 "slug": "unbreakable-spirit",
                 "rank": 1
               },
               {
                 "slug": "lead-the-charge",
-                "rank": 1
-              },
-              {
-                "slug": "holy-ritual",
-                "rank": 1
-              },
-              {
-                "slug": "blessed-calling",
                 "rank": 1
               },
               {
@@ -4563,7 +4575,7 @@
                 "rank": 1
               },
               {
-                "slug": "improved-blade-of-justice",
+                "slug": "holy-blade",
                 "rank": 1
               },
               {
@@ -4778,7 +4790,7 @@
         "aoe": {
           "title": "Beast Mastery — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:55:41.78756Z",
+          "updated": "2027-01-01T16:55:00.439389Z",
           "exportString": "C0PAD57yiELKEty14ekTDtZEqAMmxwCsAzwQDbAAYGzMzs8AzYmZmZMzgZGzMMzYmZGbzMjZMDLjpZAAAAAAAAgHYMGwMbEwsA2GAA",
           "notes": [
             "Player: nextberserk",
@@ -4786,18 +4798,18 @@
           ],
           "confidence": "low",
           "confidenceScore": 40,
-          "confidenceRationale": "support=67.9, families=1, sources=1, agreement=4/54 (7.4%), margin=5.5 (8.1%), updated=2027-01-01T00:55:41.78756Z",
+          "confidenceRationale": "support=66.0, families=1, sources=1, agreement=3/54 (5.6%), margin=6.0 (9.1%), updated=2027-01-01T16:55:00.439389Z",
           "sampleSize": 54,
-          "agreementCount": 4,
-          "agreementRatio": 0.074,
+          "agreementCount": 3,
+          "agreementRatio": 0.056,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 4,
+              "contributors": 3,
               "familyBest": 54,
-              "popularityBonus": 13.93,
-              "familySupport": 67.93
+              "popularityBonus": 12,
+              "familySupport": 66
             }
           },
           "selectedTalents": {
@@ -5137,26 +5149,26 @@
         "pvp": {
           "title": "Beast Mastery — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:18:29.862708Z",
-          "exportString": "C0PAD57yiELKEty14ekTDtZEqAMmxwCsAzwQDbAAYGzYmFzwMmZY8AzMGmxMzMGzYxMjZmZYxoZAAAAAzAAAwMMzAmZjsgZWALDAD",
+          "updated": "2027-01-01T16:37:35.222202Z",
+          "exportString": "C0PAD57yiELKEty14ekTDtZEqYzsMjZmhFDLMzMbGaGbAAYGzYmFzwMmZMDzMGmxMzMGzYxMjZmZMMaGAAAAwMAAAMDzMMzMzCZBzsA2GAG",
           "notes": [
-            "Player: gennarohunt",
-            "RankIndex: 4"
+            "Player: smiteh",
+            "RankIndex: 2"
           ],
           "confidence": "low",
           "confidenceScore": 38,
-          "confidenceRationale": "support=92.4, families=1, sources=1, agreement=3/50 (6.0%), margin=2.5 (2.7%), updated=2027-01-01T00:18:29.862708Z",
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=2.9 (3.2%), updated=2027-01-01T16:37:35.222202Z",
           "sampleSize": 50,
-          "agreementCount": 3,
-          "agreementRatio": 0.06,
+          "agreementCount": 2,
+          "agreementRatio": 0.04,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 3,
+              "contributors": 2,
               "familyBest": 80.4,
-              "popularityBonus": 12,
-              "familySupport": 92.4
+              "popularityBonus": 9.51,
+              "familySupport": 89.91
             }
           },
           "selectedTalents": {
@@ -5218,10 +5230,6 @@
                 "rank": 2
               },
               {
-                "slug": "kodo-tranquilizer",
-                "rank": 1
-              },
-              {
                 "slug": "trigger-finger",
                 "rank": 2
               },
@@ -5250,6 +5258,10 @@
                 "rank": 1
               },
               {
+                "slug": "improved-snaring",
+                "rank": 1
+              },
+              {
                 "slug": "lone-survivor",
                 "rank": 1
               },
@@ -5274,7 +5286,7 @@
                 "rank": 1
               },
               {
-                "slug": "roar-of-sacrifice",
+                "slug": "guardian's-hide",
                 "rank": 1
               },
               {
@@ -5368,11 +5380,11 @@
                 "rank": 2
               },
               {
-                "slug": "killer-instinct",
+                "slug": "huntmaster's-call",
                 "rank": 1
               },
               {
-                "slug": "huntmaster's-call",
+                "slug": "razor-sharp",
                 "rank": 1
               },
               {
@@ -5442,7 +5454,7 @@
                 "rank": 1
               },
               {
-                "slug": "wyvern's-gaze",
+                "slug": "hoof-and-blade",
                 "rank": 1
               },
               {
@@ -5531,26 +5543,26 @@
         "aoe": {
           "title": "Marksmanship — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T01:00:33.684258Z",
+          "updated": "2027-01-01T16:55:14.737929Z",
           "exportString": "C4PAD57yiELKEty14ekTDtZEqwCMwMGNWGQmBbAAAAAAAAgZMzMjtZMzMmBjpZMYW22mZmZmZmZmFmZZYGAAAPwYMAMjNYGgNmZbGD",
           "notes": [
             "Player: frekzz",
-            "RankIndex: 5"
+            "RankIndex: 4"
           ],
           "confidence": "low",
-          "confidenceScore": 36,
-          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T01:00:33.684258Z",
+          "confidenceScore": 38,
+          "confidenceRationale": "support=63.5, families=1, sources=1, agreement=2/54 (3.7%), margin=3.5 (5.5%), updated=2027-01-01T16:55:14.737929Z",
           "sampleSize": 54,
-          "agreementCount": 1,
-          "agreementRatio": 0.019,
+          "agreementCount": 2,
+          "agreementRatio": 0.037,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 1,
+              "contributors": 2,
               "familyBest": 54,
-              "popularityBonus": 6,
-              "familySupport": 60
+              "popularityBonus": 9.51,
+              "familySupport": 63.51
             }
           },
           "selectedTalents": {
@@ -5898,26 +5910,26 @@
         "pvp": {
           "title": "Marksmanship — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:41:43.993701Z",
-          "exportString": "C4PAD57yiELKEty14ekTDtZEqYbZWGDjZMTjlZG2yMMLAAAAAAAAgZ8AjZsYMzMzMwoZMzMz2yyMjxMMjtxYbYGAAgZGzMzMzgZstgZAWYmFzMA",
+          "updated": "2027-01-01T16:38:05.838663Z",
+          "exportString": "C4PAD57yiELKEty14ekTDtZEqYbZWGDjZMTjlZG2yMMLAAAAAAAAgZ8AzMjFjZmZMYGNjZmZ2WWmZMmhZsNGbDzAAAMzYmZmZGMjNYGgFmZxMD",
           "notes": [
-            "Player: bubbahubbà",
-            "RankIndex: 1"
+            "Player: lñïñê",
+            "RankIndex: 3"
           ],
           "confidence": "low",
-          "confidenceScore": 38,
-          "confidenceRationale": "support=92.4, families=1, sources=1, agreement=3/50 (6.0%), margin=2.5 (2.7%), updated=2027-01-01T00:41:43.993701Z",
+          "confidenceScore": 37,
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=0.0 (0.0%), updated=2027-01-01T16:38:05.838663Z",
           "sampleSize": 50,
-          "agreementCount": 3,
-          "agreementRatio": 0.06,
+          "agreementCount": 2,
+          "agreementRatio": 0.04,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 3,
+              "contributors": 2,
               "familyBest": 80.4,
-              "popularityBonus": 12,
-              "familySupport": 92.4
+              "popularityBonus": 9.51,
+              "familySupport": 89.91
             }
           },
           "selectedTalents": {
@@ -6023,15 +6035,15 @@
                 "rank": 1
               },
               {
-                "slug": "keen-eyesight",
+                "slug": "born-to-be-wild",
                 "rank": 2
               },
               {
-                "slug": "tar-coated-bindings",
+                "slug": "improved-traps",
                 "rank": 1
               },
               {
-                "slug": "improved-traps",
+                "slug": "emergency-salve",
                 "rank": 1
               },
               {
@@ -6294,7 +6306,7 @@
         "aoe": {
           "title": "Survival — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:55:55.042382Z",
+          "updated": "2027-01-01T16:55:25.361968Z",
           "exportString": "C8PAD57yiELKEty14ekTDtZEqMgxMG2ILwMM0gFzMzMzMWGAAAAAAmxMzM2mxYGzgx0MAAAADAegxyyMzDswMzwMGDYmNAMGzMLGAA",
           "notes": [
             "Player: mysmys",
@@ -6302,7 +6314,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 36,
-          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T00:55:55.042382Z",
+          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T16:55:25.361968Z",
           "sampleSize": 54,
           "agreementCount": 1,
           "agreementRatio": 0.019,
@@ -6688,7 +6700,7 @@
         "pvp": {
           "title": "Survival — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:41:58.696354Z",
+          "updated": "2027-01-01T16:38:48.425953Z",
           "exportString": "C8PAD57yiELKEty14ekTDtZEqM2gBmxoxyAYmgtZMzwY2mBAAAAAwMMmZZZGDjHYYZGZAAAAGAgltZMLmZmZmZMzAwM2WwMGzMLGAA",
           "notes": [
             "Player: belaux",
@@ -6696,7 +6708,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 38,
-          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=3.5 (3.9%), updated=2027-01-01T00:41:58.696354Z",
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=3.5 (3.9%), updated=2027-01-01T16:38:48.425953Z",
           "sampleSize": 50,
           "agreementCount": 2,
           "agreementRatio": 0.04,
@@ -7065,26 +7077,26 @@
         "aoe": {
           "title": "Assassination — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:58:53.512075Z",
-          "exportString": "CMQA5HmDzx68KWyrW/8Y781L7bmlZmFDGAAAAAYWGsNDAAAAAotlxMzMzMGbzMzsNzyMz8AmxMjxwMjxMgNzyADYJYZYCMsAmZAGjB",
+          "updated": "2027-01-01T16:58:09.410615Z",
+          "exportString": "CMQA5HmDzx68KWyrW/8Y781L7bmlZmFDGAAAAAYWGsNDAAAAAotlxMzMzMGbzMzsNzyMz8AmxMjxwMjxAsZWGYALBLDTghFDmZAGjB",
           "notes": [
-            "Player: ronninn",
-            "RankIndex: 3"
+            "Player: liúneng",
+            "RankIndex: 10"
           ],
           "confidence": "low",
-          "confidenceScore": 40,
-          "confidenceRationale": "support=70.8, families=1, sources=1, agreement=6/54 (11.1%), margin=0.0 (0.0%), updated=2027-01-01T00:58:53.512075Z",
+          "confidenceScore": 41,
+          "confidenceRationale": "support=68.4, families=1, sources=1, agreement=7/54 (13.0%), margin=0.5 (0.7%), updated=2027-01-01T16:58:09.410615Z",
           "sampleSize": 54,
-          "agreementCount": 6,
-          "agreementRatio": 0.111,
+          "agreementCount": 7,
+          "agreementRatio": 0.13,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 6,
-              "familyBest": 54,
-              "popularityBonus": 16.84,
-              "familySupport": 70.84
+              "contributors": 7,
+              "familyBest": 50.4,
+              "popularityBonus": 18,
+              "familySupport": 68.4
             }
           },
           "selectedTalents": {
@@ -7154,11 +7166,11 @@
                 "rank": 1
               },
               {
-                "slug": "stillshroud",
+                "slug": "graceful-guile",
                 "rank": 1
               },
               {
-                "slug": "graceful-guile",
+                "slug": "featherfoot",
                 "rank": 1
               },
               {
@@ -7425,13 +7437,11 @@
                   "Inexorable March (hero)",
                   "Tempted Fate (hero)",
                   "Fate Intertwined (hero)",
-                  "Featherfoot (class)",
                   "Ravenholdt Mint (hero)",
                   "Sometimes Lucky (hero)",
                   "Controlled Chaos (hero)"
                 ],
                 "skips": [
-                  "Stillshroud (class)",
                   "Bait and Switch (hero)",
                   "Corrupt the Blood (hero)",
                   "Lingering Darkness (hero)",
@@ -7456,7 +7466,7 @@
         "pvp": {
           "title": "Assassination — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:40:20.524299Z",
+          "updated": "2027-01-01T16:43:50.124581Z",
           "exportString": "CMQA5HmDzx68KWyrW/8Y781L7bmlxsZGAAAAAAz2MmtZAAAAAAtsMMDzMGLzMzsNzyMjZmZMDmxMmxwgtZ2GLMmxs0YWWGmsNMsNDbzMYmZwA",
           "notes": [
             "Player: krupiu",
@@ -7464,7 +7474,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 38,
-          "confidenceRationale": "support=92.4, families=1, sources=1, agreement=3/50 (6.0%), margin=2.5 (2.7%), updated=2027-01-01T00:40:20.524299Z",
+          "confidenceRationale": "support=92.4, families=1, sources=1, agreement=3/50 (6.0%), margin=2.5 (2.7%), updated=2027-01-01T16:43:50.124581Z",
           "sampleSize": 50,
           "agreementCount": 3,
           "agreementRatio": 0.06,
@@ -7845,7 +7855,7 @@
         "aoe": {
           "title": "Outlaw — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:58:34.280642Z",
+          "updated": "2027-01-01T16:58:21.495098Z",
           "exportString": "CQQA5HmDzx68KWyrW/8Y781L7Dgx2MMzMzMzsNzMzMzMjFwMbTLD2mBAAAAAYbZmZGmZMziZmZbAAAAYMAYMLGGyAzCL0CbMAzMYGMA",
           "notes": [
             "Player: 중국산단무지",
@@ -7853,7 +7863,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 41,
-          "confidenceRationale": "support=67.9, families=1, sources=1, agreement=4/54 (7.4%), margin=7.9 (11.7%), updated=2027-01-01T00:58:34.280642Z",
+          "confidenceRationale": "support=67.9, families=1, sources=1, agreement=4/54 (7.4%), margin=7.9 (11.7%), updated=2027-01-01T16:58:21.495098Z",
           "sampleSize": 54,
           "agreementCount": 4,
           "agreementRatio": 0.074,
@@ -8219,26 +8229,26 @@
         "pvp": {
           "title": "Outlaw — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:28:28.072383Z",
+          "updated": "2027-01-01T16:29:43.329695Z",
           "exportString": "CQQA5HmDzx68KWyrW/8Y781L7DgZ2mhZMDzsNzMzMjxssYmZmtptBbzAAAAAAssMzMYmxMLmZGDAAAgZYgBz2sYmZGNzsxsxy20CLMAzMzMD8BA",
           "notes": [
-            "Player: bodymasage",
-            "RankIndex: 5"
+            "Player: antogt",
+            "RankIndex: 2"
           ],
           "confidence": "low",
-          "confidenceScore": 40,
-          "confidenceRationale": "support=94.3, families=1, sources=1, agreement=4/50 (8.0%), margin=3.8 (4.0%), updated=2027-01-01T00:28:28.072383Z",
+          "confidenceScore": 41,
+          "confidenceRationale": "support=95.9, families=1, sources=1, agreement=5/50 (10.0%), margin=6.0 (6.3%), updated=2027-01-01T16:29:43.329695Z",
           "sampleSize": 50,
-          "agreementCount": 4,
-          "agreementRatio": 0.08,
+          "agreementCount": 5,
+          "agreementRatio": 0.1,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 4,
+              "contributors": 5,
               "familyBest": 80.4,
-              "popularityBonus": 13.93,
-              "familySupport": 94.33
+              "popularityBonus": 15.51,
+              "familySupport": 95.91
             }
           },
           "selectedTalents": {
@@ -8607,15 +8617,15 @@
         "aoe": {
           "title": "Subtlety — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:58:50.937755Z",
-          "exportString": "CUQA5HmDzx68KWyrW/8Y781L7Dgx2MAAAAAwsMGLTMbLjxMMjhZmZGzMbzYmZbZMzMzMjBjZ2GAAAAGMGwYWMMwAziWoFbwAmZwMzA",
+          "updated": "2027-01-01T16:58:34.730621Z",
+          "exportString": "CUQA5HmDzx68KWyrW/8Y781L7Dgx2MAAAAAwsMGLTMbLjxMMjhZmZGzMbzYmZbZMzMzMjBjZ2GAAAAGMGwYWMMwAziWoFbYGwMDmxA",
           "notes": [
-            "Player: ryndyk",
-            "RankIndex: 15"
+            "Player: vitch",
+            "RankIndex: 18"
           ],
           "confidence": "low",
-          "confidenceScore": 41,
-          "confidenceRationale": "support=64.1, families=1, sources=1, agreement=6/54 (11.1%), margin=1.3 (2.1%), updated=2027-01-01T00:58:50.937755Z",
+          "confidenceScore": 40,
+          "confidenceRationale": "support=64.1, families=1, sources=1, agreement=6/54 (11.1%), margin=0.6 (0.9%), updated=2027-01-01T16:58:34.730621Z",
           "sampleSize": 54,
           "agreementCount": 6,
           "agreementRatio": 0.111,
@@ -8641,10 +8651,6 @@
               },
               {
                 "slug": "cloak-of-shadows",
-                "rank": 1
-              },
-              {
-                "slug": "toxic-stiletto",
                 "rank": 1
               },
               {
@@ -8701,6 +8707,10 @@
               },
               {
                 "slug": "graceful-guile",
+                "rank": 1
+              },
+              {
+                "slug": "featherfoot",
                 "rank": 1
               },
               {
@@ -8970,14 +8980,12 @@
                 "takes": [
                   "Veiltouched (spec)",
                   "Cheat Death (class)",
-                  "Iron Stomach (class)",
-                  "Featherfoot (class)"
+                  "Iron Stomach (class)"
                 ],
                 "skips": [
                   "Danse Macabre (spec)",
                   "Shiv (class)",
-                  "Elusiveness (class)",
-                  "Toxic Stiletto (class)"
+                  "Elusiveness (class)"
                 ],
                 "sameHero": true,
                 "consensusHero": "Trickster"
@@ -8988,7 +8996,7 @@
         "pvp": {
           "title": "Subtlety — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:30:17.572766Z",
+          "updated": "2027-01-01T16:34:45.386565Z",
           "exportString": "CUQA5HmDzx68KWyrW/8Y781L7DgZ2mBAAAAAmlZmZZiZZbMmZMDMzMzsMzsNjZmllxMYmxAmxAAAAwghFzyMmtZYsww2MbTL0ysxMDzMzMYmZA",
           "notes": [
             "Player: tomoè",
@@ -8996,7 +9004,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 37,
-          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=0.0 (0.0%), updated=2027-01-01T00:30:17.572766Z",
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=0.0 (0.0%), updated=2027-01-01T16:34:45.386565Z",
           "sampleSize": 50,
           "agreementCount": 2,
           "agreementRatio": 0.04,
@@ -9390,7 +9398,7 @@
         "aoe": {
           "title": "Discipline — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:57:50.611592Z",
+          "updated": "2027-01-01T16:57:29.949772Z",
           "exportString": "CAQAR03Gt7xPmcDNOjs2Zlb3yCDsMDWmZMPwMzwMbzwMzMDzAAAAAAAAAAYYWmhZmZGmxMDYamYGwMLYIMmlBYMYBAAGzMGDzMAzMjgZA",
           "notes": [
             "Player: emmihtx",
@@ -9398,7 +9406,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 40,
-          "confidenceRationale": "support=66.0, families=1, sources=1, agreement=3/53 (5.7%), margin=6.0 (9.1%), updated=2027-01-01T00:57:50.611592Z",
+          "confidenceRationale": "support=66.0, families=1, sources=1, agreement=3/53 (5.7%), margin=6.0 (9.1%), updated=2027-01-01T16:57:29.949772Z",
           "sampleSize": 53,
           "agreementCount": 3,
           "agreementRatio": 0.057,
@@ -9780,15 +9788,15 @@
         "pvp": {
           "title": "Discipline — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:46:35.426635Z",
-          "exportString": "CAQAR03Gt7xPmcDNOjs2Zlb3yCDsMGWmZMzAmZbGzMzMjZGAAAAAAAAAAzMzyMYMGLzMjhlFTzEDmZmZDDhxsMz2stZMGLGAAGzwYYGAzMzEMA",
+          "updated": "2027-01-01T16:44:59.297284Z",
+          "exportString": "CAQAR03Gt7xPmcDNOjs2Zlb3yCDsMGWmZMzMwMbzYmZGjZGAAAAAAAAAAzMzyMYMGLmZmhlFTzEDmZmZDDhxsNzystZMGLGAAGz8AGDGAzMzEMA",
           "notes": [
-            "Player: kryggz",
-            "RankIndex: 4"
+            "Player: al",
+            "RankIndex: 5"
           ],
           "confidence": "low",
           "confidenceScore": 36,
-          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/50 (2.0%), margin=0.0 (0.0%), updated=2027-01-01T00:46:35.426635Z",
+          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/50 (2.0%), margin=0.0 (0.0%), updated=2027-01-01T16:44:59.297284Z",
           "sampleSize": 50,
           "agreementCount": 1,
           "agreementRatio": 0.02,
@@ -9869,11 +9877,11 @@
                 "rank": 1
               },
               {
-                "slug": "move-with-grace",
+                "slug": "everlasting-light",
                 "rank": 1
               },
               {
-                "slug": "mental-agility",
+                "slug": "move-with-grace",
                 "rank": 1
               },
               {
@@ -9882,10 +9890,6 @@
               },
               {
                 "slug": "dark-enlightenment",
-                "rank": 1
-              },
-              {
-                "slug": "inspiration",
                 "rank": 1
               },
               {
@@ -9919,6 +9923,10 @@
               {
                 "slug": "unwavering-will",
                 "rank": 2
+              },
+              {
+                "slug": "spell-warding",
+                "rank": 1
               },
               {
                 "slug": "phantasm",
@@ -9979,7 +9987,7 @@
                 "rank": 1
               },
               {
-                "slug": "painful-punishment",
+                "slug": "revel-in-darkness",
                 "rank": 1
               },
               {
@@ -10085,7 +10093,7 @@
                 "rank": 1
               },
               {
-                "slug": "prophet's-will",
+                "slug": "desperate-measures",
                 "rank": 1
               },
               {
@@ -10171,26 +10179,26 @@
         "aoe": {
           "title": "Holy — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:58:04.76298Z",
+          "updated": "2027-01-01T16:57:42.612705Z",
           "exportString": "CEQAR03Gt7xPmcDNOjs2Zlb3yyYAAAAAAAMzMmlxMjZGDzALzMzMAAAAGzsMDmZmhZMzAYmCgZ2wQYMLDwYgFjZWA0MmZMGMDwMzMwA",
           "notes": [
             "Player: kinkypretsel",
             "RankIndex: 5"
           ],
           "confidence": "low",
-          "confidenceScore": 36,
-          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/53 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T00:58:04.76298Z",
+          "confidenceScore": 38,
+          "confidenceRationale": "support=63.5, families=1, sources=1, agreement=2/53 (3.8%), margin=3.5 (5.5%), updated=2027-01-01T16:57:42.612705Z",
           "sampleSize": 53,
-          "agreementCount": 1,
-          "agreementRatio": 0.019,
+          "agreementCount": 2,
+          "agreementRatio": 0.038,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 1,
+              "contributors": 2,
               "familyBest": 54,
-              "popularityBonus": 6,
-              "familySupport": 60
+              "popularityBonus": 9.51,
+              "familySupport": 63.51
             }
           },
           "selectedTalents": {
@@ -10550,26 +10558,26 @@
         "pvp": {
           "title": "Holy — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:46:59.889794Z",
-          "exportString": "CEQAR03Gt7xPmcDNOjs2Zlb3yCDAAAAAAwMzMmlZmhZGDzwMbzMzMAAAAmZmFYGjxyMzMDLLGzUAMzmZbMZ2mZWGgZmBLmZAQzYGGDGAzMzAfA",
+          "updated": "2027-01-01T16:45:11.38782Z",
+          "exportString": "CEQAR03Gt7xPmcDNOjs2Zlb3yyYAAAAAAAmZmhtZmxMzAzwMbzMzMAAAAmZmlZwMjxiZGDLLGzUAMz2MLzMZ2mZ2GgZmBLGjFANDjZMYstNYmZG4DA",
           "notes": [
-            "Player: mazikeen",
-            "RankIndex: 2"
+            "Player: kallenbella",
+            "RankIndex: 4"
           ],
           "confidence": "low",
-          "confidenceScore": 38,
-          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=3.5 (3.9%), updated=2027-01-01T00:46:59.889794Z",
+          "confidenceScore": 36,
+          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/50 (2.0%), margin=0.0 (0.0%), updated=2027-01-01T16:45:11.38782Z",
           "sampleSize": 50,
-          "agreementCount": 2,
-          "agreementRatio": 0.04,
+          "agreementCount": 1,
+          "agreementRatio": 0.02,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 2,
+              "contributors": 1,
               "familyBest": 80.4,
-              "popularityBonus": 9.51,
-              "familySupport": 89.91
+              "popularityBonus": 6,
+              "familySupport": 86.4
             }
           },
           "selectedTalents": {
@@ -10611,10 +10619,6 @@
                 "rank": 1
               },
               {
-                "slug": "painful-invocation",
-                "rank": 1
-              },
-              {
                 "slug": "sheer-terror",
                 "rank": 1
               },
@@ -10643,10 +10647,6 @@
                 "rank": 1
               },
               {
-                "slug": "everlasting-light",
-                "rank": 1
-              },
-              {
                 "slug": "move-with-grace",
                 "rank": 1
               },
@@ -10659,7 +10659,7 @@
                 "rank": 1
               },
               {
-                "slug": "inspiration",
+                "slug": "binding-heals",
                 "rank": 1
               },
               {
@@ -10679,7 +10679,11 @@
                 "rank": 1
               },
               {
-                "slug": "angel's-mercy",
+                "slug": "protective-light",
+                "rank": 1
+              },
+              {
+                "slug": "mindpierce",
                 "rank": 1
               },
               {
@@ -10705,6 +10709,10 @@
               {
                 "slug": "phantom-reach",
                 "rank": 1
+              },
+              {
+                "slug": "translucent-image",
+                "rank": 1
               }
             ],
             "spec": [
@@ -10726,6 +10734,10 @@
               },
               {
                 "slug": "guardian-angel",
+                "rank": 1
+              },
+              {
+                "slug": "censure",
                 "rank": 1
               },
               {
@@ -10765,7 +10777,7 @@
                 "rank": 1
               },
               {
-                "slug": "seraphic-crescendo",
+                "slug": "gales-of-song",
                 "rank": 1
               },
               {
@@ -10774,10 +10786,6 @@
               },
               {
                 "slug": "renewed-faith",
-                "rank": 1
-              },
-              {
-                "slug": "angelic-touch",
                 "rank": 1
               },
               {
@@ -10793,7 +10801,7 @@
                 "rank": 1
               },
               {
-                "slug": "ultimate-serenity",
+                "slug": "eternal-sanctity",
                 "rank": 1
               },
               {
@@ -10817,7 +10825,7 @@
                 "rank": 1
               },
               {
-                "slug": "lasting-words",
+                "slug": "divine-image",
                 "rank": 1
               },
               {
@@ -10867,7 +10875,7 @@
                 "rank": 1
               },
               {
-                "slug": "prophet's-will",
+                "slug": "desperate-measures",
                 "rank": 1
               },
               {
@@ -10949,15 +10957,15 @@
         "aoe": {
           "title": "Shadow — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:58:12.540581Z",
-          "exportString": "CIQAR03Gt7xPmcDNOjs2Zlb3yOMDDAAAAAAAAAAAAmZxMmZbmxMzyMGDz2MzYmZGbMZGMTDwMAzsZGNbGAyYsAgZGwYmZGzGzstMAzgB",
+          "updated": "2027-01-01T16:57:54.432593Z",
+          "exportString": "CIQAR03Gt7xPmcDNOjs2Zlb3yOMDDAAAAAAAAAAAAmZxMmZbmxMzyMGDz2MzYmZGbIDLmpxAzAMzmZ0sZAIjxCAmZAjZmZMbMz2yAMDGA",
           "notes": [
-            "Player: xipto",
-            "RankIndex: 1"
+            "Player: jóshua",
+            "RankIndex: 4"
           ],
           "confidence": "low",
-          "confidenceScore": 38,
-          "confidenceRationale": "support=63.5, families=1, sources=1, agreement=2/54 (3.7%), margin=3.5 (5.5%), updated=2027-01-01T00:58:12.540581Z",
+          "confidenceScore": 37,
+          "confidenceRationale": "support=63.5, families=1, sources=1, agreement=2/54 (3.7%), margin=0.0 (0.0%), updated=2027-01-01T16:57:54.432593Z",
           "sampleSize": 54,
           "agreementCount": 2,
           "agreementRatio": 0.037,
@@ -10973,6 +10981,10 @@
           },
           "selectedTalents": {
             "class": [
+              {
+                "slug": "improved-flash-heal",
+                "rank": 1
+              },
               {
                 "slug": "angelic-feather",
                 "rank": 1
@@ -10995,10 +11007,6 @@
               },
               {
                 "slug": "leap-of-faith",
-                "rank": 1
-              },
-              {
-                "slug": "purify-disease",
                 "rank": 1
               },
               {
@@ -11030,7 +11038,7 @@
                 "rank": 1
               },
               {
-                "slug": "move-with-grace",
+                "slug": "psychic-voice",
                 "rank": 1
               },
               {
@@ -11307,11 +11315,11 @@
               "differs": {
                 "takes": [
                   "Phantom Reach (class)",
-                  "Psychic Voice (class)"
+                  "Purify Disease (class)"
                 ],
                 "skips": [
                   "Angelic Bulwark (class)",
-                  "Move with Grace (class)"
+                  "Improved Flash Heal (class)"
                 ],
                 "sameHero": true,
                 "consensusHero": "Archon"
@@ -11322,7 +11330,7 @@
         "pvp": {
           "title": "Shadow — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:47:20.994541Z",
+          "updated": "2027-01-01T16:45:50.230179Z",
           "exportString": "CIQAR03Gt7xPmcDNOjs2Zlb3yaYMAAAAAAAAAAAAYMLzMmZZmxMz2MzYMz2MzYmZGLMZYZx0AMzMDMLMa2MY2mtlMmZjBAzgxMjxsMmBzMYGMA",
           "notes": [
             "Player: deathlí",
@@ -11330,7 +11338,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 37,
-          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=0.0 (0.0%), updated=2027-01-01T00:47:20.994541Z",
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=0.0 (0.0%), updated=2027-01-01T16:45:50.230179Z",
           "sampleSize": 50,
           "agreementCount": 2,
           "agreementRatio": 0.04,
@@ -11731,26 +11739,26 @@
         "aoe": {
           "title": "Blood — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:53:02.588983Z",
-          "exportString": "CoPAkXBWxkyfx9CbGaHonEAhLxMzyYGmxMzMMbzMz0MLzMjZmBAAAAwMMzMzMjZGDAYmZmZGAAgZmtxwYGLLNW2WGmsNMsBYGDAAmZmZAjB",
+          "updated": "2027-01-01T16:52:24.102517Z",
+          "exportString": "CoPAkXBWxkyfx9CbGaHonEAhLxMzyYGmxMzMMbzMz0MLzMjZmBAAAAwMMzMzMjZGDAYmZmZGAAADMwMW0YZDktBsBYGDAAwMDYMA",
           "notes": [
-            "Player: frostydn",
-            "RankIndex: 4"
+            "Player: alendk",
+            "RankIndex: 10"
           ],
           "confidence": "low",
-          "confidenceScore": 38,
-          "confidenceRationale": "support=66.0, families=1, sources=1, agreement=3/54 (5.6%), margin=0.0 (0.0%), updated=2027-01-01T00:53:02.588983Z",
+          "confidenceScore": 40,
+          "confidenceRationale": "support=65.9, families=1, sources=1, agreement=5/54 (9.3%), margin=2.4 (3.6%), updated=2027-01-01T16:52:24.102517Z",
           "sampleSize": 54,
-          "agreementCount": 3,
-          "agreementRatio": 0.056,
+          "agreementCount": 5,
+          "agreementRatio": 0.093,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 3,
-              "familyBest": 54,
-              "popularityBonus": 12,
-              "familySupport": 66
+              "contributors": 5,
+              "familyBest": 50.4,
+              "popularityBonus": 15.51,
+              "familySupport": 65.91
             }
           },
           "selectedTalents": {
@@ -12093,21 +12101,9 @@
                   "Asphyxiate (class)",
                   "Suppression (class)",
                   "Blood Mist (spec)",
-                  "Infliction of Sorrow (hero)",
-                  "Incite Terror (hero)",
-                  "Inevitable (hero)",
-                  "The Blood is Life (hero)",
-                  "Blood-Soaked Ground (hero)",
-                  "Vampiric Strike (hero)",
-                  "Gift of the San'layn (hero)",
-                  "Pact of the San'layn (hero)",
                   "Vampiric Aura (hero)",
                   "Newly Turned (hero)",
-                  "Frenzied Bloodthirst (hero)",
                   "Plague Infusion (spec)",
-                  "Transfusion (hero)",
-                  "Thrill of Blood (hero)",
-                  "Visceral Strength (hero)",
                   "Death Notes (class)"
                 ],
                 "skips": [
@@ -12116,24 +12112,12 @@
                   "Blood Scent (class)",
                   "Coldthirst (class)",
                   "Improved Vampiric Blood (spec)",
-                  "Swift and Painful (hero)",
-                  "Grim Reaper (hero)",
-                  "Rune Carved Plates (hero)",
-                  "Wave of Souls (hero)",
-                  "Bind in Darkness (hero)",
-                  "Death's Messenger (hero)",
-                  "Dark Talons (hero)",
-                  "Wither Away (hero)",
-                  "Soul Rupture (hero)",
-                  "Reaper's Mark (hero)",
-                  "Exterminate (hero)",
-                  "Echoing Fury (hero)",
-                  "Deathly Blows (hero)",
-                  "Frigid Resolve (hero)",
+                  "Bloody Fortitude (hero)",
+                  "Vampiric Speed (hero)",
                   "Death Defiance (class)"
                 ],
-                "sameHero": false,
-                "consensusHero": "Deathbringer"
+                "sameHero": true,
+                "consensusHero": "San'layn"
               }
             }
           }
@@ -12141,7 +12125,7 @@
         "pvp": {
           "title": "Blood — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:24:49.82165Z",
+          "updated": "2027-01-01T16:29:19.501071Z",
           "exportString": "CoPAkXBWxkyfx9CbGaHonEAhLhZWmZGmxYmhZZmZmmZzYMzMmBAAAAMMzMzMzMzMjZAYMzMzAAAMzsNGGzYbpxy2ywkthhlBYGAAwMzMDgB",
           "notes": [
             "Player: flêau",
@@ -12149,10 +12133,10 @@
           ],
           "confidence": "low",
           "confidenceScore": 42,
-          "confidenceRationale": "support=87.0, families=1, sources=1, agreement=3/21 (14.3%), margin=0.6 (0.7%), updated=2027-01-01T00:24:49.82165Z",
-          "sampleSize": 21,
+          "confidenceRationale": "support=87.0, families=1, sources=1, agreement=3/20 (15.0%), margin=0.6 (0.7%), updated=2027-01-01T16:29:19.501071Z",
+          "sampleSize": 20,
           "agreementCount": 3,
-          "agreementRatio": 0.143,
+          "agreementRatio": 0.15,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
@@ -12606,26 +12590,26 @@
         "pvp": {
           "title": "Frost — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:26:13.673296Z",
+          "updated": "2027-01-01T16:29:32.99311Z",
           "exportString": "CsPAkXBWxkyfx9CbGaHonEAhLNDYmZYMzYYWmZmZYbGjmZMzMDzwYmZGMzMzMDAAAAAAAAAjZbWMbzwYhhlZ2mGaGLGzMMzAGADzMYmhBD",
           "notes": [
-            "Player: jüdås",
-            "RankIndex: 5"
+            "Player: höetsü",
+            "RankIndex: 2"
           ],
           "confidence": "low",
-          "confidenceScore": 38,
-          "confidenceRationale": "support=92.4, families=1, sources=1, agreement=3/49 (6.1%), margin=1.9 (2.0%), updated=2027-01-01T00:26:13.673296Z",
+          "confidenceScore": 39,
+          "confidenceRationale": "support=94.3, families=1, sources=1, agreement=4/49 (8.2%), margin=1.9 (2.0%), updated=2027-01-01T16:29:32.99311Z",
           "sampleSize": 49,
-          "agreementCount": 3,
-          "agreementRatio": 0.061,
+          "agreementCount": 4,
+          "agreementRatio": 0.082,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 3,
+              "contributors": 4,
               "familyBest": 80.4,
-              "popularityBonus": 12,
-              "familySupport": 92.4
+              "popularityBonus": 13.93,
+              "familySupport": 94.33
             }
           },
           "selectedTalents": {
@@ -12993,15 +12977,15 @@
         "aoe": {
           "title": "Unholy — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:53:25.512485Z",
+          "updated": "2027-01-01T16:52:42.489974Z",
           "exportString": "CwPAkXBWxkyfx9CbGaHonEAhLBYmhZMGDz2MzMTz2MGzMjBAAAAAAAgZGjZAwywMz2MzYmZMYbmFzMzmmZZjZjZbashBMDAjZmhBzMzMjZMA",
           "notes": [
             "Player: 霜刃影歌",
-            "RankIndex: 4"
+            "RankIndex: 5"
           ],
           "confidence": "low",
           "confidenceScore": 36,
-          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T00:53:25.512485Z",
+          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T16:52:42.489974Z",
           "sampleSize": 54,
           "agreementCount": 1,
           "agreementRatio": 0.019,
@@ -13376,26 +13360,26 @@
         "pvp": {
           "title": "Unholy — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:27:03.864594Z",
-          "exportString": "CwPAkXBWxkyfx9CbGaHonEAhLBYmBjZGDzyYmZa2mxYmZMDAAAAAAAgZGmZAwyMmZMzMmZGD2mZzMzsoZ22Y2Y2mGbAYGAGzMjZwMzMzYGD",
+          "updated": "2027-01-01T16:29:41.597979Z",
+          "exportString": "CwPAkXBWxkyfx9CbGaHonEAhLBYmBMzMjZWGzMTjZMmZGzAAAAAAAAYmxMzAglZMzwMjZmxgtZ2MzMLamtNmNmtpxGDwMAMmZGzgZmZmxMG",
           "notes": [
-            "Player: øóøøódemøn",
+            "Player: puzikovatr",
             "RankIndex: 5"
           ],
           "confidence": "low",
-          "confidenceScore": 38,
-          "confidenceRationale": "support=92.4, families=1, sources=1, agreement=3/49 (6.1%), margin=2.5 (2.7%), updated=2027-01-01T00:27:03.864594Z",
+          "confidenceScore": 37,
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/49 (4.1%), margin=0.0 (0.0%), updated=2027-01-01T16:29:41.597979Z",
           "sampleSize": 49,
-          "agreementCount": 3,
-          "agreementRatio": 0.061,
+          "agreementCount": 2,
+          "agreementRatio": 0.041,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 3,
+              "contributors": 2,
               "familyBest": 80.4,
-              "popularityBonus": 12,
-              "familySupport": 92.4
+              "popularityBonus": 9.51,
+              "familySupport": 89.91
             }
           },
           "selectedTalents": {
@@ -13433,14 +13417,6 @@
                 "rank": 1
               },
               {
-                "slug": "gloom-ward",
-                "rank": 2
-              },
-              {
-                "slug": "wraith-walk",
-                "rank": 1
-              },
-              {
                 "slug": "unholy-momentum",
                 "rank": 2
               },
@@ -13453,6 +13429,10 @@
                 "rank": 1
               },
               {
+                "slug": "proliferating-chill",
+                "rank": 1
+              },
+              {
                 "slug": "veteran-of-the-third-war",
                 "rank": 1
               },
@@ -13462,6 +13442,10 @@
               },
               {
                 "slug": "brittle",
+                "rank": 1
+              },
+              {
+                "slug": "blood-bond",
                 "rank": 1
               },
               {
@@ -13486,6 +13470,10 @@
               },
               {
                 "slug": "anti-magic-barrier",
+                "rank": 1
+              },
+              {
+                "slug": "grip-of-the-dead",
                 "rank": 1
               },
               {
@@ -13575,7 +13563,7 @@
                 "rank": 1
               },
               {
-                "slug": "infected-claws",
+                "slug": "cycle-of-death",
                 "rank": 1
               },
               {
@@ -13777,7 +13765,7 @@
         "aoe": {
           "title": "Elemental — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:59:01.196664Z",
+          "updated": "2027-01-01T16:58:43.479456Z",
           "exportString": "CYQALMl7AwW51MWzGneuHE3tPCAAAAzMbbzMGjZZbZMmhZAAAAgFzsBDYAzGTIzCAMLzMzgNjgZ2mZZmZmxMWmlZmlhxMzCAYGAYmxwwA",
           "notes": [
             "Player: oww",
@@ -13785,7 +13773,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 36,
-          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T00:59:01.196664Z",
+          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T16:58:43.479456Z",
           "sampleSize": 54,
           "agreementCount": 1,
           "agreementRatio": 0.019,
@@ -14179,15 +14167,15 @@
         "pvp": {
           "title": "Elemental — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:24:07.44215Z",
-          "exportString": "CYQALMl7AwW51MWzGneuHE3tPCAAAAzMLLzMGjZZbhxMMDAAAAsYmNYADY2YCZWAgZbMzYmtFTLmZGjFjZGzMb2MzyMYmZZAgZGAMzYYGfA",
+          "updated": "2027-01-01T16:33:48.379333Z",
+          "exportString": "CYQALMl7AwW51MWzGneuHE3tPCAAAAzMLLzMGjZZbhxMMDAAAAsYmNYADY2YCZWAgZbMzYmtFTLzMzYsYMzYmZzGzyMYmZZAgZGAMzYYGfA",
           "notes": [
-            "Player: swapxy",
-            "RankIndex: 2"
+            "Player: enabled",
+            "RankIndex: 5"
           ],
           "confidence": "low",
-          "confidenceScore": 38,
-          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=2.9 (3.2%), updated=2027-01-01T00:24:07.44215Z",
+          "confidenceScore": 37,
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=0.0 (0.0%), updated=2027-01-01T16:33:48.379333Z",
           "sampleSize": 50,
           "agreementCount": 2,
           "agreementRatio": 0.04,
@@ -14292,10 +14280,6 @@
                 "rank": 1
               },
               {
-                "slug": "windveil",
-                "rank": 1
-              },
-              {
                 "slug": "cleanse-spirit",
                 "rank": 1
               },
@@ -14337,6 +14321,10 @@
               },
               {
                 "slug": "therazane's-resilience",
+                "rank": 1
+              },
+              {
+                "slug": "voodoo-mastery",
                 "rank": 1
               },
               {
@@ -14616,15 +14604,15 @@
         "aoe": {
           "title": "Enhancement — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:59:12.053161Z",
+          "updated": "2027-01-01T16:58:55.868471Z",
           "exportString": "CcQALMl7AwW51MWzGneuHE3tPOzMzgZmZmZmhZmZAAAAAAAAA2AsZGDbkFYGGawCAz2MmxYZxYjZmtxyMzMzwswMAAzwYmhRgZGMYMA",
           "notes": [
             "Player: hellofriday",
-            "RankIndex: 3"
+            "RankIndex: 2"
           ],
           "confidence": "low",
           "confidenceScore": 38,
-          "confidenceRationale": "support=63.5, families=1, sources=1, agreement=2/54 (3.7%), margin=3.5 (5.5%), updated=2027-01-01T00:59:12.053161Z",
+          "confidenceRationale": "support=63.5, families=1, sources=1, agreement=2/54 (3.7%), margin=3.5 (5.5%), updated=2027-01-01T16:58:55.868471Z",
           "sampleSize": 54,
           "agreementCount": 2,
           "agreementRatio": 0.037,
@@ -15010,26 +14998,26 @@
         "pvp": {
           "title": "Enhancement — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:13:09.928129Z",
-          "exportString": "CcQALMl7AwW51MWzGneuHE3tPOzMjZGmZmZmZmZGzAAAAAAAAAgNstMjZmlFNLbDzwMTD2AY2GMGLLzYZMzgFzMzMmZbYAAMMjZMzEzMzMYwYA",
+          "updated": "2027-01-01T16:48:22.745467Z",
+          "exportString": "CcQALMl7AwW51MWzGneuHE3tPOzMjZGmZmZmZmZGzAAAAAAAAAgFstYMzstox2wMMz0gNAmlBjx2yMWGzMbsYmZGmZbMDAghZMjZmYmxMYwYA",
           "notes": [
-            "Player: swrdfsh",
-            "RankIndex: 10"
+            "Player: lõveless",
+            "RankIndex: 5"
           ],
           "confidence": "low",
-          "confidenceScore": 38,
-          "confidenceRationale": "support=87.0, families=1, sources=1, agreement=3/50 (6.0%), margin=0.6 (0.7%), updated=2027-01-01T00:13:09.928129Z",
+          "confidenceScore": 36,
+          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/50 (2.0%), margin=0.0 (0.0%), updated=2027-01-01T16:48:22.745467Z",
           "sampleSize": 50,
-          "agreementCount": 3,
-          "agreementRatio": 0.06,
+          "agreementCount": 1,
+          "agreementRatio": 0.02,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 3,
-              "familyBest": 75.04,
-              "popularityBonus": 12,
-              "familySupport": 87.04
+              "contributors": 1,
+              "familyBest": 80.4,
+              "popularityBonus": 6,
+              "familySupport": 86.4
             }
           },
           "selectedTalents": {
@@ -15059,7 +15047,7 @@
                 "rank": 1
               },
               {
-                "slug": "thunderous-paws",
+                "slug": "spirit-wolf",
                 "rank": 1
               },
               {
@@ -15075,7 +15063,7 @@
                 "rank": 1
               },
               {
-                "slug": "spirit-walk",
+                "slug": "gust-of-wind",
                 "rank": 1
               },
               {
@@ -15127,8 +15115,8 @@
                 "rank": 1
               },
               {
-                "slug": "static-charge",
-                "rank": 2
+                "slug": "wind-rush-totem",
+                "rank": 1
               },
               {
                 "slug": "greater-purge",
@@ -15137,6 +15125,10 @@
               {
                 "slug": "nature's-fury",
                 "rank": 2
+              },
+              {
+                "slug": "jet-stream",
+                "rank": 1
               },
               {
                 "slug": "hex",
@@ -15319,7 +15311,7 @@
                 "rank": 1
               },
               {
-                "slug": "swift-recall",
+                "slug": "oversized-totems",
                 "rank": 1
               },
               {
@@ -15433,7 +15425,7 @@
         "aoe": {
           "title": "Restoration — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:59:20.705567Z",
+          "updated": "2027-01-01T16:59:11.5464Z",
           "exportString": "CgQALMl7AwW51MWzGneuHE3tPCAAAgBAAAAzMzsstMmZmZMzYMMWWmZxGjZsMN2mZhJzwYDzMDz2MzMaWWmZYGDWmxMjZsMLDAAGAzMYmBzMMGMA",
           "notes": [
             "Player: 소주한잔의정열",
@@ -15441,7 +15433,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 36,
-          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/53 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T00:59:20.705567Z",
+          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/53 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T16:59:11.5464Z",
           "sampleSize": 53,
           "agreementCount": 1,
           "agreementRatio": 0.019,
@@ -15869,7 +15861,7 @@
         "pvp": {
           "title": "Restoration — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:49:37.502818Z",
+          "updated": "2027-01-01T16:48:56.742308Z",
           "exportString": "CgQALMl7AwW51MWzGneuHE3tPCAAAAAAAAYmZGLbzwMzMzMzMzYsYmFYATwswEYsgZGMbMGNLLzMLmZgFjZmZmZb2MAAAwMDAmZYmBD",
           "notes": [
             "Player: moñteverdi",
@@ -15877,7 +15869,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 36,
-          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/50 (2.0%), margin=0.0 (0.0%), updated=2027-01-01T00:49:37.502818Z",
+          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/50 (2.0%), margin=0.0 (0.0%), updated=2027-01-01T16:48:56.742308Z",
           "sampleSize": 50,
           "agreementCount": 1,
           "agreementRatio": 0.02,
@@ -16290,15 +16282,15 @@
         "aoe": {
           "title": "Arcane — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:56:03.58097Z",
-          "exportString": "C4DAche08tHz49KSVf7iKFnyuZGmZZmZmFMzQzMGAAAGAwMz0sssMDAEbAAsBzMDbWmxMLzYMzMzMswMzMzMAADAAwAMzAMAYYmZA",
+          "updated": "2027-01-01T16:55:36.462771Z",
+          "exportString": "C4DAche08tHz49KSVf7iKFnyuNzwMLzMPwsgZQzMzAAAwAAmZmmlllZAgYDAgNYmZYzyMmZZGjZmZmhFmZmZmBAYAAAGgZGgBADzMD",
           "notes": [
-            "Player: enözorf",
-            "RankIndex: 5"
+            "Player: 윤귀중",
+            "RankIndex: 4"
           ],
           "confidence": "low",
           "confidenceScore": 38,
-          "confidenceRationale": "support=66.0, families=1, sources=1, agreement=3/54 (5.6%), margin=0.0 (0.0%), updated=2027-01-01T00:56:03.58097Z",
+          "confidenceRationale": "support=66.0, families=1, sources=1, agreement=3/54 (5.6%), margin=2.5 (3.8%), updated=2027-01-01T16:55:36.462771Z",
           "sampleSize": 54,
           "agreementCount": 3,
           "agreementRatio": 0.056,
@@ -16332,7 +16324,7 @@
               },
               {
                 "slug": "master-of-time",
-                "rank": 2
+                "rank": 1
               },
               {
                 "slug": "winter's-protection",
@@ -16351,15 +16343,15 @@
                 "rank": 1
               },
               {
+                "slug": "spellsteal",
+                "rank": 1
+              },
+              {
                 "slug": "quick-witted",
                 "rank": 1
               },
               {
                 "slug": "supernova",
-                "rank": 1
-              },
-              {
-                "slug": "remove-curse",
                 "rank": 1
               },
               {
@@ -16376,6 +16368,10 @@
               },
               {
                 "slug": "greater-invisibility",
+                "rank": 1
+              },
+              {
+                "slug": "captured-thoughts",
                 "rank": 1
               },
               {
@@ -16642,12 +16638,11 @@
               "sameAsConsensus": false,
               "differs": {
                 "takes": [
-                  "Spellsteal (class)",
                   "Mana Confluence (class)"
                 ],
                 "skips": [
                   "Mass Invisibility (class)",
-                  "Remove Curse (class)"
+                  "Captured Thoughts (class)"
                 ],
                 "sameHero": true,
                 "consensusHero": "Sunfury"
@@ -16658,7 +16653,7 @@
         "pvp": {
           "title": "Arcane — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:42:45.914606Z",
+          "updated": "2027-01-01T16:39:14.777906Z",
           "exportString": "C4DAche08tHz49KSVf7iKFnyuNmtlxyMzMbDzgGjZAAAMAgZmpZbZZmZmZWWmZiFAAWGMzgNLzYmlZMmZmZmxCzMzMzAAMAAAzMbYmBGDA+AGzA",
           "notes": [
             "Player: магобманщик",
@@ -16666,7 +16661,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 38,
-          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=3.5 (3.9%), updated=2027-01-01T00:42:45.914606Z",
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=3.5 (3.9%), updated=2027-01-01T16:39:14.777906Z",
           "sampleSize": 50,
           "agreementCount": 2,
           "agreementRatio": 0.04,
@@ -17059,7 +17054,7 @@
         "aoe": {
           "title": "Fire — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:56:18.085114Z",
+          "updated": "2027-01-01T16:55:50.388015Z",
           "exportString": "C8DAche08tHz49KSVf7iKFnyuNzwMLzMPwsgZGZmZmBAAwAAmZmmlttZAA2MzM2mZmZGLAAAAAYxMzMDAAMjxMzMjZmtBgZGCjBMDjB",
           "notes": [
             "Player: clounyara",
@@ -17067,7 +17062,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 36,
-          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T00:56:18.085114Z",
+          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T16:55:50.388015Z",
           "sampleSize": 54,
           "agreementCount": 1,
           "agreementRatio": 0.019,
@@ -17438,26 +17433,26 @@
         "pvp": {
           "title": "Fire — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:43:27.018371Z",
+          "updated": "2027-01-01T16:39:51.947191Z",
           "exportString": "C8DAche08tHz49KSVf7iKFnyuNstMzyMzMbWMzIDmBAAwMLzYmZZWmZmmtllZAA2MzMz2MGzMLAAAAAYxMzMDAAMjxMMDzsMDgZGyYGgZYMA",
           "notes": [
             "Player: frozy",
             "RankIndex: 1"
           ],
           "confidence": "low",
-          "confidenceScore": 38,
-          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/45 (4.4%), margin=3.5 (3.9%), updated=2027-01-01T00:43:27.018371Z",
-          "sampleSize": 45,
-          "agreementCount": 2,
-          "agreementRatio": 0.044,
+          "confidenceScore": 36,
+          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/46 (2.2%), margin=0.0 (0.0%), updated=2027-01-01T16:39:51.947191Z",
+          "sampleSize": 46,
+          "agreementCount": 1,
+          "agreementRatio": 0.022,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 2,
+              "contributors": 1,
               "familyBest": 80.4,
-              "popularityBonus": 9.51,
-              "familySupport": 89.91
+              "popularityBonus": 6,
+              "familySupport": 86.4
             }
           },
           "selectedTalents": {
@@ -17837,26 +17832,26 @@
         "aoe": {
           "title": "Frost — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:56:29.073747Z",
+          "updated": "2027-01-01T16:56:02.432257Z",
           "exportString": "CAEAche08tHz49KSVf7iKFnyuNzwMLzMzsMMzEzMGzMzMzmZmZmZmZmlZamZZWAAAQLAAwGAAAAAbLjZmZwsNjZmx2CAAAYmBzADYAMA",
           "notes": [
             "Player: gigasmacker",
-            "RankIndex: 5"
+            "RankIndex: 4"
           ],
           "confidence": "low",
-          "confidenceScore": 36,
-          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T00:56:29.073747Z",
+          "confidenceScore": 38,
+          "confidenceRationale": "support=63.5, families=1, sources=1, agreement=2/54 (3.7%), margin=3.5 (5.5%), updated=2027-01-01T16:56:02.432257Z",
           "sampleSize": 54,
-          "agreementCount": 1,
-          "agreementRatio": 0.019,
+          "agreementCount": 2,
+          "agreementRatio": 0.037,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 1,
+              "contributors": 2,
               "familyBest": 54,
-              "popularityBonus": 6,
-              "familySupport": 60
+              "popularityBonus": 9.51,
+              "familySupport": 63.51
             }
           },
           "selectedTalents": {
@@ -18264,15 +18259,15 @@
         "pvp": {
           "title": "Frost — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:31:14.078043Z",
+          "updated": "2027-01-01T16:35:35.623746Z",
           "exportString": "CAEAche08tHz49KSVf7iKFnyuNstMzyMzMbziZmYwMzMzMziZmZMjZmlZamZbWAAzMzssMz0GAAsAAAA2AYbZMzMDsMPgxMjFAAAmZZmBzwYGwgBA",
           "notes": [
             "Player: súzuya",
-            "RankIndex: 5"
+            "RankIndex: 4"
           ],
           "confidence": "low",
           "confidenceScore": 40,
-          "confidenceRationale": "support=95.9, families=1, sources=1, agreement=5/50 (10.0%), margin=1.6 (1.6%), updated=2027-01-01T00:31:14.078043Z",
+          "confidenceRationale": "support=95.9, families=1, sources=1, agreement=5/50 (10.0%), margin=1.6 (1.6%), updated=2027-01-01T16:35:35.623746Z",
           "sampleSize": 50,
           "agreementCount": 5,
           "agreementRatio": 0.1,
@@ -18684,26 +18679,26 @@
         "aoe": {
           "title": "Affliction — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:59:25.845455Z",
-          "exportString": "CkQAMrNP5kak+EBqLfUa3dMm+yMegZmpZzMz2MzYWGAAwMzsMLmZ2GDAM2WGYATwMsFYYbAAAYGAAAzMjZYsNGzYMzMzYYmZGAgBMA",
+          "updated": "2027-01-01T16:59:16.063541Z",
+          "exportString": "CkQAMrNP5kak+EBqLfUa3dMm+yMmZGNbMMzMzsMAAAzMLzyMzsMGAwCMwsY0YGQmFwyAAAwMAAwMDmZGzMMzwMjZmxgZmZAAmBG",
           "notes": [
-            "Player: spook",
+            "Player: snydez",
             "RankIndex: 5"
           ],
           "confidence": "low",
-          "confidenceScore": 38,
-          "confidenceRationale": "support=63.5, families=1, sources=1, agreement=2/54 (3.7%), margin=3.5 (5.5%), updated=2027-01-01T00:59:25.845455Z",
+          "confidenceScore": 36,
+          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T16:59:16.063541Z",
           "sampleSize": 54,
-          "agreementCount": 2,
-          "agreementRatio": 0.037,
+          "agreementCount": 1,
+          "agreementRatio": 0.019,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 2,
+              "contributors": 1,
               "familyBest": 54,
-              "popularityBonus": 9.51,
-              "familySupport": 63.51
+              "popularityBonus": 6,
+              "familySupport": 60
             }
           },
           "selectedTalents": {
@@ -18718,10 +18713,6 @@
               },
               {
                 "slug": "burning-rush",
-                "rank": 1
-              },
-              {
-                "slug": "fel-pact",
                 "rank": 1
               },
               {
@@ -18745,7 +18736,7 @@
                 "rank": 1
               },
               {
-                "slug": "banish",
+                "slug": "curse-of-exhaustion",
                 "rank": 1
               },
               {
@@ -18769,6 +18760,10 @@
                 "rank": 1
               },
               {
+                "slug": "improved-mortal-coil",
+                "rank": 1
+              },
+              {
                 "slug": "dark-pact",
                 "rank": 1
               },
@@ -18778,6 +18773,10 @@
               },
               {
                 "slug": "empowered-healthstone",
+                "rank": 1
+              },
+              {
+                "slug": "abyss-walker",
                 "rank": 1
               },
               {
@@ -18805,10 +18804,6 @@
                 "rank": 1
               },
               {
-                "slug": "shadowfury",
-                "rank": 1
-              },
-              {
                 "slug": "swift-artifice",
                 "rank": 1
               },
@@ -18817,12 +18812,12 @@
                 "rank": 2
               },
               {
-                "slug": "fel-synergy",
+                "slug": "frequent-traveler",
                 "rank": 1
               },
               {
-                "slug": "oppressive-darkness",
-                "rank": 1
+                "slug": "fel-synergy",
+                "rank": 2
               },
               {
                 "slug": "pact-of-gluttony",
@@ -18830,10 +18825,6 @@
               },
               {
                 "slug": "soulburn",
-                "rank": 1
-              },
-              {
-                "slug": "blight-of-tongues",
                 "rank": 1
               }
             ],
@@ -18871,7 +18862,7 @@
                 "rank": 1
               },
               {
-                "slug": "siphon-life",
+                "slug": "absolute-corruption",
                 "rank": 1
               },
               {
@@ -18899,15 +18890,19 @@
                 "rank": 1
               },
               {
-                "slug": "cull-the-weak",
+                "slug": "malediction",
                 "rank": 1
               },
               {
-                "slug": "sudden-onset",
+                "slug": "eye-contract",
                 "rank": 1
               },
               {
-                "slug": "nether-plating",
+                "slug": "malefic-grasp",
+                "rank": 1
+              },
+              {
+                "slug": "sacrolash's-dark-strike",
                 "rank": 1
               },
               {
@@ -18923,31 +18918,27 @@
                 "rank": 1
               },
               {
-                "slug": "potent-soul-shards",
+                "slug": "impetuous-wrath",
                 "rank": 1
               },
               {
-                "slug": "impetuous-wrath",
-                "rank": 1
+                "slug": "xavius'-gambit",
+                "rank": 2
               },
               {
                 "slug": "ravenous-afflictions",
                 "rank": 1
               },
               {
-                "slug": "seeds-of-destruction",
-                "rank": 2
+                "slug": "fatal-echoes",
+                "rank": 1
+              },
+              {
+                "slug": "cascading-calamity",
+                "rank": 1
               },
               {
                 "slug": "death's-embrace",
-                "rank": 1
-              },
-              {
-                "slug": "hedonic-gorging",
-                "rank": 1
-              },
-              {
-                "slug": "sow-the-seeds",
                 "rank": 1
               },
               {
@@ -18957,59 +18948,59 @@
             ],
             "hero": [
               {
-                "slug": "demonic-soul",
+                "slug": "wither",
                 "rank": 1
               },
               {
-                "slug": "necrolyte-teachings",
+                "slug": "xalan's-ferocity",
                 "rank": 1
               },
               {
-                "slug": "soul-anathema",
+                "slug": "blackened-soul",
                 "rank": 1
               },
               {
-                "slug": "demoniac's-fervor",
+                "slug": "xalan's-cruelty",
                 "rank": 1
               },
               {
-                "slug": "manifested-avarice",
+                "slug": "through-the-felvine",
                 "rank": 1
               },
               {
-                "slug": "friends-in-dark-places",
+                "slug": "curse-of-the-satyr",
                 "rank": 1
               },
               {
-                "slug": "feast-of-souls",
+                "slug": "hatefury-rituals",
                 "rank": 1
               },
               {
-                "slug": "eternal-servitude",
+                "slug": "zevrim's-resilience",
                 "rank": 1
               },
               {
-                "slug": "shared-vessel",
+                "slug": "devil-fruit",
                 "rank": 1
               },
               {
-                "slug": "wicked-reaping",
+                "slug": "mark-of-xavius",
                 "rank": 1
               },
               {
-                "slug": "quietus",
+                "slug": "seeds-of-their-demise",
                 "rank": 1
               },
               {
-                "slug": "sataiel's-volition",
+                "slug": "mark-of-peroth'arn",
                 "rank": 1
               },
               {
-                "slug": "eternal-hunger",
+                "slug": "alzzin's-iniquity",
                 "rank": 1
               },
               {
-                "slug": "shadow-of-death",
+                "slug": "malevolence",
                 "rank": 1
               }
             ]
@@ -19041,14 +19032,63 @@
               "differs": {
                 "takes": [
                   "Gorefiend's Avarice (class)",
-                  "Improved Mortal Coil (class)"
+                  "Oppressive Darkness (class)",
+                  "Banish (class)",
+                  "Shadowfury (class)",
+                  "Nether Plating (spec)",
+                  "Siphon Life (spec)",
+                  "Wicked Reaping (hero)",
+                  "Feast of Souls (hero)",
+                  "Eternal Servitude (hero)",
+                  "Necrolyte Teachings (hero)",
+                  "Demoniac's Fervor (hero)",
+                  "Sataiel's Volition (hero)",
+                  "Quietus (hero)",
+                  "Soul Anathema (hero)",
+                  "Friends In Dark Places (hero)",
+                  "Demonic Soul (hero)",
+                  "Shadow of Death (hero)",
+                  "Eternal Hunger (hero)",
+                  "Shared Vessel (hero)",
+                  "Manifested Avarice (hero)",
+                  "Blight of Tongues (class)",
+                  "Sudden Onset (spec)",
+                  "Hedonic Gorging (spec)",
+                  "Sow the Seeds (spec)",
+                  "Cull the Weak (spec)",
+                  "Potent Soul Shards (spec)",
+                  "Seeds of Destruction (spec)"
                 ],
                 "skips": [
                   "Fel Synergy (class)",
-                  "Fel Pact (class)"
+                  "Abyss Walker (class)",
+                  "Malediction (spec)",
+                  "Absolute Corruption (spec)",
+                  "Curse of the Satyr (hero)",
+                  "Seeds of Their Demise (hero)",
+                  "Mark of Xavius (hero)",
+                  "Zevrim's Resilience (hero)",
+                  "Blackened Soul (hero)",
+                  "Wither (hero)",
+                  "Malevolence (hero)",
+                  "Mark of Peroth'arn (hero)",
+                  "Xalan's Cruelty (hero)",
+                  "Xalan's Ferocity (hero)",
+                  "Hatefury Rituals (hero)",
+                  "Alzzin's Iniquity (hero)",
+                  "Devil Fruit (hero)",
+                  "Through the Felvine (hero)",
+                  "Frequent Traveler (class)",
+                  "Curse of Exhaustion (class)",
+                  "Sacrolash's Dark Strike (spec)",
+                  "Fatal Echoes (spec)",
+                  "Cascading Calamity (spec)",
+                  "Malefic Grasp (spec)",
+                  "Xavius' Gambit (spec)",
+                  "Eye Contract (spec)"
                 ],
-                "sameHero": true,
-                "consensusHero": "Soul Harvester"
+                "sameHero": false,
+                "consensusHero": "Hellcaller"
               }
             }
           }
@@ -19056,7 +19096,7 @@
         "pvp": {
           "title": "Affliction — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:26:22.458443Z",
+          "updated": "2027-01-01T16:31:23.132081Z",
           "exportString": "CkQAMrNP5kak+EBqLfUa3dMm+uMmxMjmNzYhZmZZAAAmZWsZmZxMAwsssMGGziZaMzMslZhhtBAAgZAAgZmZmZmZmZMzMMzMzMjBzYGAgBMA",
           "notes": [
             "Player: langneur",
@@ -19064,7 +19104,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 38,
-          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=2.7 (3.0%), updated=2027-01-01T00:26:22.458443Z",
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=3.5 (3.9%), updated=2027-01-01T16:31:23.132081Z",
           "sampleSize": 50,
           "agreementCount": 2,
           "agreementRatio": 0.04,
@@ -19462,15 +19502,15 @@
         "aoe": {
           "title": "Demonology — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T01:03:54.070749Z",
-          "exportString": "CoQAMrNP5kak+EBqLfUa3dMm+yMmZGNbMz2MzYWGAAAAAAgx2yMmZGWMMMz2s1CNjFjZGLzyMzMmBAmZMzMmZwMzYGzYDAAMmZmxwwyMGwA",
+          "updated": "2027-01-01T16:59:22.604293Z",
+          "exportString": "CoQAMrNP5kak+EBqLfUa3dMm+yMmZGNbMzmZmZ2GAAAAAAgxyyMmZGWghZ2mlWohFjZGLz2MzMmBAmZMzMmZgZGzYGbAAgxMzMGGWmxAGA",
           "notes": [
-            "Player: trayway",
-            "RankIndex: 3"
+            "Player: jisaierda",
+            "RankIndex: 5"
           ],
           "confidence": "low",
           "confidenceScore": 36,
-          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T01:03:54.070749Z",
+          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T16:59:22.604293Z",
           "sampleSize": 54,
           "agreementCount": 1,
           "agreementRatio": 0.019,
@@ -19505,10 +19545,6 @@
               {
                 "slug": "fel-armor",
                 "rank": 2
-              },
-              {
-                "slug": "fiendish-stride",
-                "rank": 1
               },
               {
                 "slug": "demonic-embrace",
@@ -19559,6 +19595,10 @@
                 "rank": 1
               },
               {
+                "slug": "abyss-walker",
+                "rank": 1
+              },
+              {
                 "slug": "fortified-soul",
                 "rank": 1
               },
@@ -19575,7 +19615,7 @@
                 "rank": 1
               },
               {
-                "slug": "strength-of-will",
+                "slug": "dark-accord",
                 "rank": 1
               },
               {
@@ -19717,7 +19757,7 @@
                 "rank": 1
               },
               {
-                "slug": "mark-of-shatug",
+                "slug": "mark-of-f'harg",
                 "rank": 1
               },
               {
@@ -19812,45 +19852,19 @@
               "differs": {
                 "takes": [
                   "Oppressive Darkness (class)",
-                  "Secrets of the Coven (hero)",
-                  "Ruination (hero)",
-                  "Abyssal Dominion (hero)",
-                  "Flames of Xoroth (hero)",
-                  "Soul-Etched Circles (hero)",
-                  "Gloom of Nathreza (hero)",
-                  "Infernal Machine (hero)",
-                  "Cloven Souls (hero)",
-                  "Infernal Vitality (hero)",
-                  "Diabolic Ritual (hero)",
-                  "Touch of Rancora (hero)",
-                  "Mark of F'harg (spec)",
+                  "Fiendish Stride (class)",
+                  "Strength of Will (class)",
                   "Summon Felguard (spec)",
-                  "Mind's Eyes (hero)",
-                  "Looks That Kill (hero)",
-                  "Diabolic Oculi (hero)",
                   "Curse of Exhaustion (class)"
                 ],
                 "skips": [
                   "Fel Synergy (class)",
-                  "Wicked Reaping (hero)",
-                  "Feast of Souls (hero)",
-                  "Eternal Servitude (hero)",
-                  "Necrolyte Teachings (hero)",
-                  "Demoniac's Fervor (hero)",
-                  "Sataiel's Volition (hero)",
-                  "Quietus (hero)",
-                  "Soul Anathema (hero)",
-                  "Friends In Dark Places (hero)",
-                  "Demonic Soul (hero)",
-                  "Shadow of Death (hero)",
-                  "Mark of Shatug (spec)",
-                  "Practiced Rituals (spec)",
-                  "Eternal Hunger (hero)",
-                  "Shared Vessel (hero)",
-                  "Manifested Avarice (hero)"
+                  "Abyss Walker (class)",
+                  "Dark Accord (class)",
+                  "Practiced Rituals (spec)"
                 ],
-                "sameHero": false,
-                "consensusHero": "Soul Harvester"
+                "sameHero": true,
+                "consensusHero": "Diabolist"
               }
             }
           }
@@ -19858,26 +19872,26 @@
         "pvp": {
           "title": "Demonology — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:50:16.772431Z",
+          "updated": "2027-01-01T16:49:38.642499Z",
           "exportString": "CoQAMrNP5kak+EBqLfUa3dMm+uMmxM0sMzYhZmZZAAAAAAAGLLzYmZYzwwMbzWL0MWMzMjtZZmZGzAAzMMjZmBYmZmxsAAAYGzYYmZZYAD",
           "notes": [
             "Player: rikmêyzter",
-            "RankIndex: 3"
+            "RankIndex: 4"
           ],
           "confidence": "low",
-          "confidenceScore": 36,
-          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/49 (2.0%), margin=0.0 (0.0%), updated=2027-01-01T00:50:16.772431Z",
+          "confidenceScore": 38,
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/49 (4.1%), margin=3.5 (3.9%), updated=2027-01-01T16:49:38.642499Z",
           "sampleSize": 49,
-          "agreementCount": 1,
-          "agreementRatio": 0.02,
+          "agreementCount": 2,
+          "agreementRatio": 0.041,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 1,
+              "contributors": 2,
               "familyBest": 80.4,
-              "popularityBonus": 6,
-              "familySupport": 86.4
+              "popularityBonus": 9.51,
+              "familySupport": 89.91
             }
           },
           "selectedTalents": {
@@ -20266,7 +20280,7 @@
         "aoe": {
           "title": "Destruction — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:59:37.458712Z",
+          "updated": "2027-01-01T16:59:28.465548Z",
           "exportString": "CsQAMrNP5kak+EBqLfUa3dMm+yMMzoZzMz2MzMz2sZmZmFzMLLjBAAzYMzMbWwMzYmllRzMDbDLzWjFGAAYMYYDAzMzMYMjZsBAAYmZGAAGDD",
           "notes": [
             "Player: кайфуния",
@@ -20274,7 +20288,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 36,
-          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T00:59:37.458712Z",
+          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T16:59:28.465548Z",
           "sampleSize": 54,
           "agreementCount": 1,
           "agreementRatio": 0.019,
@@ -20670,7 +20684,7 @@
         "pvp": {
           "title": "Destruction — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:38:35.565318Z",
+          "updated": "2027-01-01T16:42:10.393316Z",
           "exportString": "CsQAMrNP5kak+EBqLfUa3dMm+uMzMmZ0sNzYhZmZZMmxsMjZbxMAAYmZMzMLWgBmFjGzAY2iNGAAYMAbAAzMYmZmxAAAwMMAAYGG",
           "notes": [
             "Player: kwcx",
@@ -20678,7 +20692,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 37,
-          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=0.0 (0.0%), updated=2027-01-01T00:38:35.565318Z",
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=0.0 (0.0%), updated=2027-01-01T16:42:10.393316Z",
           "sampleSize": 50,
           "agreementCount": 2,
           "agreementRatio": 0.04,
@@ -21075,7 +21089,7 @@
         "aoe": {
           "title": "Brewmaster — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:56:40.517816Z",
+          "updated": "2027-01-01T16:56:12.350737Z",
           "exportString": "CwQAQnG51S19isUJoJoTeJ/IKDAAAgZbzYGGzyMzGzMjBAAAAAAYZBzEzMwMM2MwMzMDzmtZGjlhltHYbb2wsAAALzy0ysNzyAAABwwGYmBMNGAAwA",
           "notes": [
             "Player: iwonk",
@@ -21083,7 +21097,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 36,
-          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T00:56:40.517816Z",
+          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T16:56:12.350737Z",
           "sampleSize": 54,
           "agreementCount": 1,
           "agreementRatio": 0.019,
@@ -21455,26 +21469,26 @@
         "pvp": {
           "title": "Brewmaster — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:44:05.870839Z",
-          "exportString": "CwQAQnG51S19isUJoJoTeJ/IKDAAAwMLLGzYmx2MWwMDAAAAAAAWwImZmFmZYWgxMjZYWGMzMLDLb22mthZBAAWmlplZbmlBAYWmlmZmZhhFwMzMDTjBYAgB",
+          "updated": "2027-01-01T16:41:03.056854Z",
+          "exportString": "CwQAQnG51S19isUJoJoTeJ/IKDAAAwMLLGzYmx2MWwMDAAAAAAAWwImZmFmxYWgxMjZYWGMzMLDLb22mthZBAAWmlplZbmlBAY2mlmZmZjhFwMzMDTjBYAgB",
           "notes": [
-            "Player: лейнхарт",
-            "RankIndex: 5"
+            "Player: brewgød",
+            "RankIndex: 2"
           ],
           "confidence": "low",
-          "confidenceScore": 37,
-          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/19 (5.3%), margin=0.0 (0.0%), updated=2027-01-01T00:44:05.870839Z",
-          "sampleSize": 19,
-          "agreementCount": 1,
-          "agreementRatio": 0.053,
+          "confidenceScore": 40,
+          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/21 (9.5%), margin=3.5 (3.9%), updated=2027-01-01T16:41:03.056854Z",
+          "sampleSize": 21,
+          "agreementCount": 2,
+          "agreementRatio": 0.095,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 1,
+              "contributors": 2,
               "familyBest": 80.4,
-              "popularityBonus": 6,
-              "familySupport": 86.4
+              "popularityBonus": 9.51,
+              "familySupport": 89.91
             }
           },
           "selectedTalents": {
@@ -21584,6 +21598,10 @@
                 "rank": 1
               },
               {
+                "slug": "swift-art",
+                "rank": 1
+              },
+              {
                 "slug": "ironshell-brew",
                 "rank": 1
               },
@@ -21605,10 +21623,6 @@
               },
               {
                 "slug": "flow-of-chi",
-                "rank": 1
-              },
-              {
-                "slug": "rushing-reflexes",
                 "rank": 1
               }
             ],
@@ -21869,7 +21883,7 @@
         "aoe": {
           "title": "Windwalker — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:56:47.069147Z",
+          "updated": "2027-01-01T16:56:24.92559Z",
           "exportString": "C0QAQnG51S19isUJoJoTeJ/IKPzYMgxYbmx2MAAAAAAAAAAAALDz0MmhhBMMMzMzwsxMDWmJAgFmtxMmZmZgAYxMLz2YiZpZmZ2AmxAzYGgx2AYmZ2M",
           "notes": [
             "Player: эльпочита",
@@ -21877,7 +21891,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 38,
-          "confidenceRationale": "support=63.5, families=1, sources=1, agreement=2/54 (3.7%), margin=3.5 (5.5%), updated=2027-01-01T00:56:47.069147Z",
+          "confidenceRationale": "support=63.5, families=1, sources=1, agreement=2/54 (3.7%), margin=3.5 (5.5%), updated=2027-01-01T16:56:24.92559Z",
           "sampleSize": 54,
           "agreementCount": 2,
           "agreementRatio": 0.037,
@@ -22255,7 +22269,7 @@
         "pvp": {
           "title": "Windwalker — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:44:45.904895Z",
+          "updated": "2027-01-01T16:41:48.486523Z",
           "exportString": "C0QAQnG51S19isUJoJoTeJ/IKbmZMYMDbzMz2MAAAAAAAAAAAALDjwMz2wAwMmZMzYWmFGmlZCAYzMLzMMzMzABwmxysMmmtZpZmZWAGGYmxAwCjBzY28B",
           "notes": [
             "Player: djandreas",
@@ -22263,7 +22277,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 40,
-          "confidenceRationale": "support=94.3, families=1, sources=1, agreement=4/50 (8.0%), margin=4.4 (4.7%), updated=2027-01-01T00:44:45.904895Z",
+          "confidenceRationale": "support=94.3, families=1, sources=1, agreement=4/50 (8.0%), margin=4.4 (4.7%), updated=2027-01-01T16:41:48.486523Z",
           "sampleSize": 50,
           "agreementCount": 4,
           "agreementRatio": 0.08,
@@ -22680,7 +22694,7 @@
         "aoe": {
           "title": "Mistweaver — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:57:00.50924Z",
+          "updated": "2027-01-01T16:56:36.330898Z",
           "exportString": "C4QAQnG51S19isUJoJoTeJ/IKDAAAAAAAgBWmZZML2mxMz2mBmhZzMbLLzMWYMNjZADGwYmZmhZDzwsMTAAAAgZbab2mZZWsNz2sNzACAgxMzgZAjBWkxMA",
           "notes": [
             "Player: ortemist",
@@ -22688,7 +22702,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 37,
-          "confidenceRationale": "support=63.5, families=1, sources=1, agreement=2/53 (3.8%), margin=1.1 (1.7%), updated=2027-01-01T00:57:00.50924Z",
+          "confidenceRationale": "support=63.5, families=1, sources=1, agreement=2/53 (3.8%), margin=1.1 (1.7%), updated=2027-01-01T16:56:36.330898Z",
           "sampleSize": 53,
           "agreementCount": 2,
           "agreementRatio": 0.038,
@@ -23110,7 +23124,7 @@
         "pvp": {
           "title": "Mistweaver — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:45:04.390593Z",
+          "updated": "2027-01-01T16:42:10.031087Z",
           "exportString": "C4QAQnG51S19isUJoJoTeJ/IKDAAAAAAAAMzyMLjZzixMDGLbLzgtHYmNbzM2YGNjZADGwsMzYmxsNLgZbmAAAAAzy02sNzysZbmlZbmBEAMYMzMYGwYYQGzA",
           "notes": [
             "Player: fistabuser",
@@ -23118,7 +23132,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 36,
-          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/50 (2.0%), margin=0.0 (0.0%), updated=2027-01-01T00:45:04.390593Z",
+          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/50 (2.0%), margin=0.0 (0.0%), updated=2027-01-01T16:42:10.031087Z",
           "sampleSize": 50,
           "agreementCount": 1,
           "agreementRatio": 0.02,
@@ -23519,15 +23533,15 @@
         "aoe": {
           "title": "Balance — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:54:10.191303Z",
+          "updated": "2027-01-01T16:53:29.706442Z",
           "exportString": "CYGADBD3hSPCL9Y9gz68WcKvMAAAAAAAAAAAAAAAAAWoMbNjxMDwsYmZmZhBjZZmlZWYmxGLzsMmZM2wwAM22mZwY2GBmAAAAsYmZmZwmhxYAAYmBLDA",
           "notes": [
             "Player: сазза",
             "RankIndex: 5"
           ],
           "confidence": "low",
-          "confidenceScore": 43,
-          "confidenceRationale": "support=70.8, families=1, sources=1, agreement=6/54 (11.1%), margin=7.3 (10.4%), updated=2027-01-01T00:54:10.191303Z",
+          "confidenceScore": 42,
+          "confidenceRationale": "support=70.8, families=1, sources=1, agreement=6/54 (11.1%), margin=4.8 (6.8%), updated=2027-01-01T16:53:29.706442Z",
           "sampleSize": 54,
           "agreementCount": 6,
           "agreementRatio": 0.111,
@@ -23905,7 +23919,7 @@
         "pvp": {
           "title": "Balance — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:11:49.195533Z",
+          "updated": "2027-01-01T16:10:04.430627Z",
           "exportString": "CYGADBD3hSPCL9Y9gz68WcKvMAAAAAAAAAAAAAAAAAWoMLNjxMDwsZmZmZjxDMegZbsMjZMDmlZMzMDzGGAM22mZ22mZbWmpZmlZCAAAwmZmZmBbGGjZAMzgZGYA",
           "notes": [
             "Player: ae",
@@ -23913,7 +23927,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 42,
-          "confidenceRationale": "support=91.9, families=1, sources=1, agreement=6/50 (12.0%), margin=4.8 (5.3%), updated=2027-01-01T00:11:49.195533Z",
+          "confidenceRationale": "support=91.9, families=1, sources=1, agreement=6/50 (12.0%), margin=5.5 (6.0%), updated=2027-01-01T16:10:04.430627Z",
           "sampleSize": 50,
           "agreementCount": 6,
           "agreementRatio": 0.12,
@@ -24307,26 +24321,26 @@
         "aoe": {
           "title": "Feral — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:54:22.342428Z",
+          "updated": "2027-01-01T16:53:44.554388Z",
           "exportString": "CcGADBD3hSPCL9Y9gz68WcKvMAAAAAAgZmZ2YmZmxY2M2mZZGzMmZAAAAYJY2M8AmZUzYWMzMzsMmhBAAAAAwADAAAgmZZWmZmBEYBmZGgFGMAAAmZDD",
           "notes": [
             "Player: qnt",
             "RankIndex: 10"
           ],
           "confidence": "low",
-          "confidenceScore": 46,
-          "confidenceRationale": "support=71.9, families=1, sources=1, agreement=11/54 (20.4%), margin=6.0 (8.3%), updated=2027-01-01T00:54:22.342428Z",
+          "confidenceScore": 42,
+          "confidenceRationale": "support=69.4, families=1, sources=1, agreement=8/54 (14.8%), margin=2.2 (3.1%), updated=2027-01-01T16:53:44.554388Z",
           "sampleSize": 54,
-          "agreementCount": 11,
-          "agreementRatio": 0.204,
+          "agreementCount": 8,
+          "agreementRatio": 0.148,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 11,
+              "contributors": 8,
               "familyBest": 50.4,
-              "popularityBonus": 21.51,
-              "familySupport": 71.91
+              "popularityBonus": 19.02,
+              "familySupport": 69.42
             }
           },
           "selectedTalents": {
@@ -24698,15 +24712,15 @@
         "pvp": {
           "title": "Feral — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:33:43.392352Z",
+          "updated": "2027-01-01T16:33:38.649289Z",
           "exportString": "CcGADBD3hSPCL9Y9gz68WcKvMAAAAAAwYMzCjZmZG2WYZmlZmZMzMAAAAsEMbGYmZqZMbMzMzyYmxAAAAAAAMAAAAamlZbmZmZZmlmtZW2gZmBYhBDAgZGMzGGA",
           "notes": [
             "Player: máds",
-            "RankIndex: 6"
+            "RankIndex: 7"
           ],
           "confidence": "low",
           "confidenceScore": 38,
-          "confidenceRationale": "support=87.0, families=1, sources=1, agreement=3/50 (6.0%), margin=0.6 (0.7%), updated=2027-01-01T00:33:43.392352Z",
+          "confidenceRationale": "support=87.0, families=1, sources=1, agreement=3/50 (6.0%), margin=0.6 (0.7%), updated=2027-01-01T16:33:38.649289Z",
           "sampleSize": 50,
           "agreementCount": 3,
           "agreementRatio": 0.06,
@@ -25104,26 +25118,26 @@
         "aoe": {
           "title": "Guardian — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:54:35.437489Z",
+          "updated": "2027-01-01T16:53:55.734235Z",
           "exportString": "CgGADBD3hSPCL9Y9gz68WcKvMAAAAAAAAAAAAgZmxsYmZMziZxMmZZZgZzwoJamZWmZmZmlxMAAAAAAMjNDYZbmBjZbAMFAAAYDzMALGDDYxCAzMAG",
           "notes": [
             "Player: squishvegan",
             "RankIndex: 2"
           ],
           "confidence": "low",
-          "confidenceScore": 43,
-          "confidenceRationale": "support=73.0, families=1, sources=1, agreement=8/54 (14.8%), margin=5.1 (7.0%), updated=2027-01-01T00:54:35.437489Z",
+          "confidenceScore": 45,
+          "confidenceRationale": "support=74.8, families=1, sources=1, agreement=10/54 (18.5%), margin=4.4 (5.9%), updated=2027-01-01T16:53:55.734235Z",
           "sampleSize": 54,
-          "agreementCount": 8,
-          "agreementRatio": 0.148,
+          "agreementCount": 10,
+          "agreementRatio": 0.185,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 8,
+              "contributors": 10,
               "familyBest": 54,
-              "popularityBonus": 19.02,
-              "familySupport": 73.02
+              "popularityBonus": 20.76,
+              "familySupport": 74.76
             }
           },
           "selectedTalents": {
@@ -25470,18 +25484,18 @@
         "pvp": {
           "title": "Guardian — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:37:02.121006Z",
+          "updated": "2027-01-01T16:35:22.839676Z",
           "exportString": "CgGADBD3hSPCL9Y9gz68WcKvMAAAAAAAAAAAAgZmZsMPwYmZWMwMzyyA2MjZaam8AzsNzMzMLjZAAAAAAgZxAW2mZwYWGATNzysMGDAgNMzAwADmZZsBYmBwA",
           "notes": [
             "Player: cryptodruu",
             "RankIndex: 1"
           ],
           "confidence": "low",
-          "confidenceScore": 38,
-          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/17 (5.9%), margin=0.0 (0.0%), updated=2027-01-01T00:37:02.121006Z",
-          "sampleSize": 17,
+          "confidenceScore": 37,
+          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/20 (5.0%), margin=0.0 (0.0%), updated=2027-01-01T16:35:22.839676Z",
+          "sampleSize": 20,
           "agreementCount": 1,
-          "agreementRatio": 0.059,
+          "agreementRatio": 0.05,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
@@ -25872,15 +25886,15 @@
         "aoe": {
           "title": "Restoration — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:54:48.138453Z",
-          "exportString": "CkGADBD3hSPCL9Y9gz68WcKvMMMmZZMjZmxsNMDmNjNbzAAAAAAAAAAgNDNbzw0MDwswMzYxgZAAAAAMAAzA22GLYamZZAAMbzs1sNzmFmZmZYmZDjmBAzMzMAMA",
+          "updated": "2027-01-01T17:05:44.112358Z",
+          "exportString": "CkGADBD3hSPCL9Y9gz68WcKvMMMmZZMjZmxsNMwsZmNbzAAAAAAAAAAglBNbmx0MjZMmFzMzYZGGAAAAAAAwAAQAAAz2MbNbzsZjZmBmZWANDAwMDADA",
           "notes": [
-            "Player: treeislife",
-            "RankIndex: 5"
+            "Player: pêêrcin",
+            "RankIndex: 4"
           ],
           "confidence": "low",
           "confidenceScore": 36,
-          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/53 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T00:54:48.138453Z",
+          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/53 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T17:05:44.112358Z",
           "sampleSize": 53,
           "agreementCount": 1,
           "agreementRatio": 0.019,
@@ -25897,6 +25911,10 @@
           "selectedTalents": {
             "class": [
               {
+                "slug": "rake",
+                "rank": 1
+              },
+              {
                 "slug": "frenzied-regeneration",
                 "rank": 1
               },
@@ -25905,7 +25923,11 @@
                 "rank": 1
               },
               {
-                "slug": "starfire",
+                "slug": "grievous-wounds",
+                "rank": 1
+              },
+              {
+                "slug": "swipe",
                 "rank": 1
               },
               {
@@ -25917,7 +25939,7 @@
                 "rank": 1
               },
               {
-                "slug": "starsurge",
+                "slug": "rip",
                 "rank": 1
               },
               {
@@ -25933,8 +25955,8 @@
                 "rank": 1
               },
               {
-                "slug": "moonkin-form",
-                "rank": 1
+                "slug": "killer-instinct",
+                "rank": 2
               },
               {
                 "slug": "improved-barkskin",
@@ -25945,10 +25967,6 @@
                 "rank": 2
               },
               {
-                "slug": "sunfire",
-                "rank": 1
-              },
-              {
                 "slug": "thick-hide",
                 "rank": 1
               },
@@ -25957,7 +25975,11 @@
                 "rank": 1
               },
               {
-                "slug": "tiger-dash",
+                "slug": "astral-influence",
+                "rank": 1
+              },
+              {
+                "slug": "wild-charge",
                 "rank": 1
               },
               {
@@ -25969,16 +25991,8 @@
                 "rank": 1
               },
               {
-                "slug": "starlight-conduit",
-                "rank": 1
-              },
-              {
                 "slug": "well-honed-instincts",
                 "rank": 1
-              },
-              {
-                "slug": "matted-fur",
-                "rank": 2
               },
               {
                 "slug": "stampeding-roar",
@@ -26001,10 +26015,6 @@
                 "rank": 1
               },
               {
-                "slug": "perfectly-honed-instincts",
-                "rank": 1
-              },
-              {
                 "slug": "lycara's-teachings",
                 "rank": 2
               },
@@ -26021,7 +26031,7 @@
                 "rank": 1
               },
               {
-                "slug": "circle-of-the-heavens",
+                "slug": "circle-of-the-wild",
                 "rank": 1
               },
               {
@@ -26029,11 +26039,11 @@
                 "rank": 1
               },
               {
-                "slug": "fluid-form",
-                "rank": 1
+                "slug": "forestwalk",
+                "rank": 2
               },
               {
-                "slug": "innervate",
+                "slug": "heart-of-the-wild",
                 "rank": 1
               }
             ],
@@ -26151,7 +26161,7 @@
                 "rank": 1
               },
               {
-                "slug": "reforestation",
+                "slug": "harmonious-blooming",
                 "rank": 1
               },
               {
@@ -26161,59 +26171,59 @@
             ],
             "hero": [
               {
-                "slug": "dream-surge",
+                "slug": "thriving-growth",
                 "rank": 1
               },
               {
-                "slug": "treants-of-the-moon",
+                "slug": "hunt-beneath-the-open-skies",
                 "rank": 1
               },
               {
-                "slug": "expansiveness",
+                "slug": "strategic-infusion",
                 "rank": 1
               },
               {
-                "slug": "protective-growth",
+                "slug": "wildstalker's-power",
                 "rank": 1
               },
               {
-                "slug": "sylvan-beckoning",
+                "slug": "green-thumb",
                 "rank": 1
               },
               {
-                "slug": "power-of-nature",
+                "slug": "lethal-preservation",
                 "rank": 1
               },
               {
-                "slug": "cenarius'-might",
+                "slug": "flower-walk",
                 "rank": 1
               },
               {
-                "slug": "grove's-inspiration",
+                "slug": "harmonious-constitution",
                 "rank": 1
               },
               {
-                "slug": "dryad's-dance",
+                "slug": "bursting-growth",
                 "rank": 1
               },
               {
-                "slug": "early-spring",
+                "slug": "root-network",
                 "rank": 1
               },
               {
-                "slug": "control-of-the-dream",
+                "slug": "patient-custodian",
                 "rank": 1
               },
               {
-                "slug": "blooming-infusion",
+                "slug": "implant",
                 "rank": 1
               },
               {
-                "slug": "spirit-of-the-thicket",
+                "slug": "rampancy",
                 "rank": 1
               },
               {
-                "slug": "harmony-of-the-grove",
+                "slug": "vigorous-creepers",
                 "rank": 1
               }
             ]
@@ -26249,57 +26259,26 @@
               "sameAsConsensus": false,
               "differs": {
                 "takes": [
+                  "Reforestation (spec)",
                   "Nature's Bounty (spec)",
                   "Liveliness (spec)",
-                  "Wild Charge (class)",
-                  "Rake (class)",
-                  "Rip (class)",
-                  "Heart of the Wild (class)",
+                  "Moonkin Form (class)",
                   "Feline Swiftness (class)",
-                  "Grievous Wounds (class)",
-                  "Forestwalk (class)",
-                  "Wildstalker's Power (hero)",
-                  "Flower Walk (hero)",
-                  "Strategic Infusion (hero)",
-                  "Lethal Preservation (hero)",
-                  "Harmonious Constitution (hero)",
-                  "Thriving Growth (hero)",
-                  "Vigorous Creepers (hero)",
-                  "Implant (hero)",
-                  "Hunt Beneath the Open Skies (hero)",
-                  "Patient Custodian (hero)",
-                  "Resilient Flourishing (hero)",
-                  "Circle of the Wild (class)",
-                  "Rampancy (hero)",
-                  "Bursting Growth (hero)",
-                  "Green Thumb (hero)"
+                  "Innervate (class)",
+                  "Starfire (class)",
+                  "Sunfire (class)",
+                  "Resilient Flourishing (hero)"
                 ],
                 "skips": [
                   "Master Shapeshifter (spec)",
-                  "Tiger Dash (class)",
-                  "Starsurge (class)",
-                  "Fluid Form (class)",
-                  "Early Spring (hero)",
-                  "Control of the Dream (hero)",
-                  "Protective Growth (hero)",
-                  "Grove's Inspiration (hero)",
-                  "Treants of the Moon (hero)",
-                  "Dream Surge (hero)",
-                  "Blooming Infusion (hero)",
-                  "Expansiveness (hero)",
-                  "Cenarius' Might (hero)",
-                  "Power of Nature (hero)",
-                  "Harmony of the Grove (hero)",
-                  "Matted Fur (class)",
-                  "Starlight Conduit (class)",
-                  "Circle of the Heavens (class)",
-                  "Perfectly-Honed Instincts (class)",
-                  "Spirit of the Thicket (hero)",
-                  "Dryad's Dance (hero)",
-                  "Sylvan Beckoning (hero)"
+                  "Harmonious Blooming (spec)",
+                  "Astral Influence (class)",
+                  "Swipe (class)",
+                  "Killer Instinct (class)",
+                  "Root Network (hero)"
                 ],
-                "sameHero": false,
-                "consensusHero": "Keeper of the Grove"
+                "sameHero": true,
+                "consensusHero": "Wildstalker"
               }
             }
           }
@@ -26307,15 +26286,15 @@
         "pvp": {
           "title": "Restoration — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:07:39.5302Z",
+          "updated": "2027-01-01T16:05:16.370358Z",
           "exportString": "CkGADBD3hSPCL9Y9gz68WcKvMMMmZBjxMzsMmZMmNmNbzAAAAAAAAAAglZoZzMmmZmBmNzMzMLGmBAAAAgBAwA22GLYamZZAAMLzs0sNziNYGDzYD0MAYmZmBgB",
           "notes": [
             "Player: noworriesbro",
             "RankIndex: 3"
           ],
           "confidence": "low",
-          "confidenceScore": 41,
-          "confidenceRationale": "support=95.9, families=1, sources=1, agreement=5/50 (10.0%), margin=6.0 (6.3%), updated=2027-01-01T00:07:39.5302Z",
+          "confidenceScore": 40,
+          "confidenceRationale": "support=95.9, families=1, sources=1, agreement=5/50 (10.0%), margin=3.5 (3.7%), updated=2027-01-01T16:05:16.370358Z",
           "sampleSize": 50,
           "agreementCount": 5,
           "agreementRatio": 0.1,
@@ -26721,7 +26700,7 @@
         "aoe": {
           "title": "Havoc — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:53:35.384733Z",
+          "updated": "2027-01-01T16:52:52.40535Z",
           "exportString": "CEkAvaDi4uyGvRjRjFbhHwBCvYgZmZ2mxMzMzYmMmZAAAAAAAzmxsNDzMz2MzYZmxMWmZYmlZ2mBDjtNmkxMjhFAAAAAAEgZGgBgAAAD",
           "notes": [
             "Player: eternaldh",
@@ -26729,7 +26708,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 42,
-          "confidenceRationale": "support=72.0, families=1, sources=1, agreement=7/54 (13.0%), margin=4.1 (5.7%), updated=2027-01-01T00:53:35.384733Z",
+          "confidenceRationale": "support=72.0, families=1, sources=1, agreement=7/54 (13.0%), margin=4.1 (5.7%), updated=2027-01-01T16:52:52.40535Z",
           "sampleSize": 54,
           "agreementCount": 7,
           "agreementRatio": 0.13,
@@ -27090,26 +27069,26 @@
         "pvp": {
           "title": "Havoc — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:28:49.170207Z",
+          "updated": "2027-01-01T16:30:09.441764Z",
           "exportString": "CEkAvaDi4uyGvRjRjFbhHwBCvwgZmZYMmZMzMZYGAAAAAAwsYMbzMzMzsNzMWmZMjlZGmZbmlZWmlZmZW2mlppZMzYGLAAAAAAIAzMzMYAIAAwA",
           "notes": [
             "Player: faithordway",
             "RankIndex: 2"
           ],
           "confidence": "low",
-          "confidenceScore": 39,
-          "confidenceRationale": "support=94.3, families=1, sources=1, agreement=4/50 (8.0%), margin=1.9 (2.0%), updated=2027-01-01T00:28:49.170207Z",
-          "sampleSize": 50,
-          "agreementCount": 4,
-          "agreementRatio": 0.08,
+          "confidenceScore": 38,
+          "confidenceRationale": "support=92.4, families=1, sources=1, agreement=3/49 (6.1%), margin=2.5 (2.7%), updated=2027-01-01T16:30:09.441764Z",
+          "sampleSize": 49,
+          "agreementCount": 3,
+          "agreementRatio": 0.061,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 4,
+              "contributors": 3,
               "familyBest": 80.4,
-              "popularityBonus": 13.93,
-              "familySupport": 94.33
+              "popularityBonus": 12,
+              "familySupport": 92.4
             }
           },
           "selectedTalents": {
@@ -27482,15 +27461,15 @@
         "aoe": {
           "title": "Vengeance — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:53:48.488545Z",
-          "exportString": "CUkAvaDi4uyGvRjRjFbhHwBCvAAMjZmZMMjMzMYWMjZgZMzYmZmZGDmZmxmZmtxYGAAAAAAABMzM2AAAAwAzMzMzWbzMzAADAAAgB",
+          "updated": "2027-01-01T16:53:03.510854Z",
+          "exportString": "CUkAvaDi4uyGvRjRjFbhHwBCvAAMjZmZmhZkZmxYMzMzAzYmxMzMzMGMMjNzMbjhBAAAAAAQAzMjNAAAAMYmZmZmt2mZmBAAAAAYA",
           "notes": [
-            "Player: muyuuha",
-            "RankIndex: 5"
+            "Player: alfamyscars",
+            "RankIndex: 1"
           ],
           "confidence": "low",
           "confidenceScore": 38,
-          "confidenceRationale": "support=63.5, families=1, sources=1, agreement=2/54 (3.7%), margin=3.5 (5.5%), updated=2027-01-01T00:53:48.488545Z",
+          "confidenceRationale": "support=63.5, families=1, sources=1, agreement=2/54 (3.7%), margin=3.5 (5.5%), updated=2027-01-01T16:53:03.510854Z",
           "sampleSize": 54,
           "agreementCount": 2,
           "agreementRatio": 0.037,
@@ -27547,15 +27526,15 @@
                 "rank": 1
               },
               {
-                "slug": "consume-magic",
-                "rank": 1
-              },
-              {
                 "slug": "aldrachi-design",
                 "rank": 1
               },
               {
                 "slug": "champion-of-the-glaive",
+                "rank": 1
+              },
+              {
+                "slug": "disrupting-fury",
                 "rank": 1
               },
               {
@@ -27583,6 +27562,10 @@
                 "rank": 2
               },
               {
+                "slug": "felbound",
+                "rank": 1
+              },
+              {
                 "slug": "will-of-the-illidari",
                 "rank": 2
               },
@@ -27600,10 +27583,6 @@
               },
               {
                 "slug": "first-in,-last-out",
-                "rank": 1
-              },
-              {
-                "slug": "final-breath",
                 "rank": 1
               },
               {
@@ -27645,7 +27624,7 @@
                 "rank": 1
               },
               {
-                "slug": "quickened-sigils",
+                "slug": "ascending-flame",
                 "rank": 1
               },
               {
@@ -27657,7 +27636,7 @@
                 "rank": 1
               },
               {
-                "slug": "feed-the-demon",
+                "slug": "felfire-fist",
                 "rank": 1
               },
               {
@@ -27673,15 +27652,15 @@
                 "rank": 1
               },
               {
+                "slug": "revel-in-pain",
+                "rank": 1
+              },
+              {
                 "slug": "frailty",
                 "rank": 1
               },
               {
                 "slug": "fallout",
-                "rank": 1
-              },
-              {
-                "slug": "soul-barrier",
                 "rank": 1
               },
               {
@@ -27830,13 +27809,19 @@
                   "Improved Sigil of Misery (class)",
                   "Soul Sigils (spec)",
                   "Sigil of Silence (spec)",
-                  "Focused Ire (class)"
+                  "Feed the Demon (spec)",
+                  "Quickened Sigils (spec)",
+                  "Focused Ire (class)",
+                  "Final Breath (class)"
                 ],
                 "skips": [
+                  "Disrupting Fury (class)",
+                  "Felfire Fist (spec)",
                   "Fel Flame Fortification (spec)",
-                  "Soul Barrier (spec)",
+                  "Revel in Pain (spec)",
+                  "Ascending Flame (spec)",
                   "Demonic Resilience (class)",
-                  "Consume Magic (class)"
+                  "Felbound (class)"
                 ],
                 "sameHero": true,
                 "consensusHero": "Annihilator"
@@ -27847,18 +27832,18 @@
         "pvp": {
           "title": "Vengeance — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:09:58.486128Z",
+          "updated": "2027-01-01T16:08:07.819091Z",
           "exportString": "CUkAvaDi4uyGvRjRjFbhHwBCvAAMjZmZMzMzEjZY2MmZGMjZYmZGzMwMzMWegxYMmBAAAgZbGMMW2YCDzYmFAAAAMYmZmZml2mZmxMDAAAAAD",
           "notes": [
             "Player: slinth",
-            "RankIndex: 9"
+            "RankIndex: 10"
           ],
           "confidence": "low",
           "confidenceScore": 44,
-          "confidenceRationale": "support=87.0, families=1, sources=1, agreement=3/15 (20.0%), margin=0.6 (0.7%), updated=2027-01-01T00:09:58.486128Z",
-          "sampleSize": 15,
+          "confidenceRationale": "support=87.0, families=1, sources=1, agreement=3/16 (18.8%), margin=0.6 (0.7%), updated=2027-01-01T16:08:07.819091Z",
+          "sampleSize": 16,
           "agreementCount": 3,
-          "agreementRatio": 0.2,
+          "agreementRatio": 0.188,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
@@ -28167,26 +28152,26 @@
         "aoe": {
           "title": "Devourer — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2026-12-31T16:55:32.117364Z",
+          "updated": "2027-01-01T16:53:21.455594Z",
           "exportString": "CgcBvaDi4uyGvRjRjFbhHwBCvAA2mxMzMzMzMGmBAAAAAAgxsNYGAAAAAAAAmxMMzMzMzMzMDzsYGjFZhZmZmt2mZmBwwAQgHYMDjZA",
           "notes": [
             "Player: deathful",
             "RankIndex: 14"
           ],
           "confidence": "low",
-          "confidenceScore": 43,
-          "confidenceRationale": "support=67.2, families=1, sources=1, agreement=9/53 (17.0%), margin=1.2 (1.8%), updated=2026-12-31T16:55:32.117364Z",
+          "confidenceScore": 44,
+          "confidenceRationale": "support=68.0, families=1, sources=1, agreement=10/53 (18.9%), margin=0.1 (0.1%), updated=2027-01-01T16:53:21.455594Z",
           "sampleSize": 53,
-          "agreementCount": 9,
-          "agreementRatio": 0.17,
+          "agreementCount": 10,
+          "agreementRatio": 0.189,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 9,
+              "contributors": 10,
               "familyBest": 47.25,
-              "popularityBonus": 19.93,
-              "familySupport": 67.18
+              "popularityBonus": 20.76,
+              "familySupport": 68.01
             }
           },
           "selectedTalents": {
@@ -28529,26 +28514,26 @@
         "pvp": {
           "title": "Devourer — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:31:30.238487Z",
-          "exportString": "CgcBvaDi4uyGvRjRjFbhHwBCvAAYmZmZmxMjhBAAAAAAAjZZMzMAAAAAAAAMjZYMzMzYmZGmZZmBbabhZmZmt2mZmZAmxMzsMzMNLzsMzwYGD",
+          "updated": "2027-01-01T16:32:10.097483Z",
+          "exportString": "CgcBvaDi4uyGvRjRjFbhHwBCvAAYmZmZmxMjhBAAAAAAAjZZMzMAAAAAAAAMjZYMzMzYmZGmZZmxYTbLMzMzs12MzMDwDMmZmtZmpZZmlZwMDD",
           "notes": [
-            "Player: fistyaa",
+            "Player: kazakhstanxx",
             "RankIndex: 5"
           ],
           "confidence": "low",
-          "confidenceScore": 38,
-          "confidenceRationale": "support=89.9, families=1, sources=1, agreement=2/50 (4.0%), margin=3.5 (3.9%), updated=2027-01-01T00:31:30.238487Z",
+          "confidenceScore": 36,
+          "confidenceRationale": "support=86.4, families=1, sources=1, agreement=1/50 (2.0%), margin=0.0 (0.0%), updated=2027-01-01T16:32:10.097483Z",
           "sampleSize": 50,
-          "agreementCount": 2,
-          "agreementRatio": 0.04,
+          "agreementCount": 1,
+          "agreementRatio": 0.02,
           "distinctSourceCount": 1,
           "distinctFamilyCount": 1,
           "consensusBreakdown": {
             "murlok": {
-              "contributors": 2,
+              "contributors": 1,
               "familyBest": 80.4,
-              "popularityBonus": 9.51,
-              "familySupport": 89.91
+              "popularityBonus": 6,
+              "familySupport": 86.4
             }
           },
           "selectedTalents": {
@@ -28736,6 +28721,10 @@
                 "rank": 1
               },
               {
+                "slug": "sweet-release",
+                "rank": 2
+              },
+              {
                 "slug": "waste-not",
                 "rank": 1
               },
@@ -28745,7 +28734,7 @@
               },
               {
                 "slug": "voidrage",
-                "rank": 2
+                "rank": 1
               },
               {
                 "slug": "focused-ray",
@@ -28764,7 +28753,7 @@
                 "rank": 2
               },
               {
-                "slug": "voidrush",
+                "slug": "soulforged-blades",
                 "rank": 1
               },
               {
@@ -28773,10 +28762,6 @@
               },
               {
                 "slug": "calamitous",
-                "rank": 1
-              },
-              {
-                "slug": "devourer's-bite",
                 "rank": 1
               },
               {
@@ -28830,7 +28815,7 @@
                 "rank": 1
               },
               {
-                "slug": "student-of-suffering",
+                "slug": "flamebound",
                 "rank": 1
               },
               {
@@ -28986,15 +28971,15 @@
         "aoe": {
           "title": "Devastation — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:55:10.08054Z",
+          "updated": "2027-01-01T16:54:36.051632Z",
           "exportString": "CsbBPJc41CfcseY0baneJ1IHrBAAAAAAAAAAAjZwgZGmBGYMTjZmpZmZ2mZmZmZmZmZGwMzMzYmZbmZgBGD2glxox2AyMBYDzgZGM8AA",
           "notes": [
             "Player: cathidragon",
-            "RankIndex: 46"
+            "RankIndex: 48"
           ],
           "confidence": "low",
           "confidenceScore": 45,
-          "confidenceRationale": "support=66.6, families=2, sources=2, agreement=2/54 (3.7%), margin=3.1 (4.6%), updated=2027-01-01T00:55:10.08054Z",
+          "confidenceRationale": "support=66.6, families=2, sources=2, agreement=2/54 (3.7%), margin=3.1 (4.6%), updated=2027-01-01T16:54:36.051632Z",
           "sampleSize": 54,
           "agreementCount": 2,
           "agreementRatio": 0.037,
@@ -29385,7 +29370,7 @@
         "pvp": {
           "title": "Devastation — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:37:35.917142Z",
+          "updated": "2027-01-01T16:35:16.845006Z",
           "exportString": "CsbBPJc41CfcseY0baneJ1IHrBAAAAAAAAAAgZMzgZYGzMMzAjZaMzMZmxyYmZGzMzMzAMjZYmZZMDMwYwGsMGN2GQmJAbYgZGYMA",
           "notes": [
             "Player: yagai",
@@ -29393,7 +29378,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 40,
-          "confidenceRationale": "support=94.3, families=1, sources=1, agreement=4/50 (8.0%), margin=4.4 (4.7%), updated=2027-01-01T00:37:35.917142Z",
+          "confidenceRationale": "support=94.3, families=1, sources=1, agreement=4/50 (8.0%), margin=4.4 (4.7%), updated=2027-01-01T16:35:16.845006Z",
           "sampleSize": 50,
           "agreementCount": 4,
           "agreementRatio": 0.08,
@@ -29779,7 +29764,7 @@
         "aoe": {
           "title": "Preservation — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:55:15.136318Z",
+          "updated": "2027-01-01T16:54:39.83611Z",
           "exportString": "CwbBPJc41CfcseY0baneJ1IHrBAAAAAmZmZ22GzYYMmNzA2GGAAYGzYGMMTjZmBAAA2mZmpZYm5BmlxMAwYmxMbbsYhhZmZaoZzM2MMzMDmZYA",
           "notes": [
             "Player: dracharyz",
@@ -29787,7 +29772,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 36,
-          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/53 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T00:55:15.136318Z",
+          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/53 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T16:54:39.83611Z",
           "sampleSize": 53,
           "agreementCount": 1,
           "agreementRatio": 0.019,
@@ -30161,7 +30146,7 @@
         "pvp": {
           "title": "Preservation — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:38:20.219599Z",
+          "updated": "2027-01-01T16:36:41.855201Z",
           "exportString": "CwbBPJc41CfcseY0baneJ1IHrBAAAAAmZmZ22GYYmZYmxDgthBAAzMMzMGDzEmZAAAgtZmZaGjZmZZMDAMmZMzyGLWYYmZmGa2MsZYMzgZGGA",
           "notes": [
             "Player: sn",
@@ -30169,7 +30154,7 @@
           ],
           "confidence": "low",
           "confidenceScore": 43,
-          "confidenceRationale": "support=98.4, families=1, sources=1, agreement=7/50 (14.0%), margin=8.5 (8.6%), updated=2027-01-01T00:38:20.219599Z",
+          "confidenceRationale": "support=98.4, families=1, sources=1, agreement=7/50 (14.0%), margin=8.5 (8.6%), updated=2027-01-01T16:36:41.855201Z",
           "sampleSize": 50,
           "agreementCount": 7,
           "agreementRatio": 0.14,
@@ -30546,15 +30531,15 @@
         "aoe": {
           "title": "Augmentation — AoE (Mythic+)",
           "source": "Murlok.io (m+) top-player",
-          "updated": "2027-01-01T00:55:22.308407Z",
-          "exportString": "CEcBPJc41CfcseY0baneJ1IHrhZGbzMzMzyAzsMjxMmZDAAAAAAAAzwYGMmaMzMDAAAAmxMGzMLjZGYmtZMYDWGDjlBwMRshxMYmBwA",
+          "updated": "2027-01-01T16:54:51.454811Z",
+          "exportString": "CEcBPJc41CfcseY0baneJ1IHrNMzYbmZmZWGYmlZMmxMbAAAAAAAAYGGDmxUzMzMDAAAAMzMzYmZZMzAzsZMMLzYZZWGmZZYGmZaELYMmZmZAM",
           "notes": [
-            "Player: nymazuris",
+            "Player: бустардбонда",
             "RankIndex: 5"
           ],
           "confidence": "low",
           "confidenceScore": 36,
-          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T00:55:22.308407Z",
+          "confidenceRationale": "support=60.0, families=1, sources=1, agreement=1/54 (1.9%), margin=0.0 (0.0%), updated=2027-01-01T16:54:51.454811Z",
           "sampleSize": 54,
           "agreementCount": 1,
           "agreementRatio": 0.019,
@@ -30603,19 +30588,7 @@
                 "rank": 1
               },
               {
-                "slug": "enkindled",
-                "rank": 2
-              },
-              {
-                "slug": "scarlet-adaptation",
-                "rank": 1
-              },
-              {
                 "slug": "inner-radiance",
-                "rank": 1
-              },
-              {
-                "slug": "clobbering-sweep",
                 "rank": 1
               },
               {
@@ -30651,6 +30624,10 @@
                 "rank": 1
               },
               {
+                "slug": "exuberance",
+                "rank": 1
+              },
+              {
                 "slug": "renewing-blaze",
                 "rank": 1
               },
@@ -30660,6 +30637,14 @@
               },
               {
                 "slug": "stretch-time",
+                "rank": 1
+              },
+              {
+                "slug": "unravel",
+                "rank": 1
+              },
+              {
+                "slug": "foci-of-life",
                 "rank": 1
               },
               {
@@ -30680,6 +30665,10 @@
               },
               {
                 "slug": "potent-mana",
+                "rank": 1
+              },
+              {
+                "slug": "terror-of-the-skies",
                 "rank": 1
               },
               {
@@ -30745,7 +30734,7 @@
                 "rank": 1
               },
               {
-                "slug": "bestow-weyrnstone",
+                "slug": "improved-defy-fate",
                 "rank": 1
               },
               {
@@ -30819,59 +30808,59 @@
             ],
             "hero": [
               {
-                "slug": "mass-eruption",
+                "slug": "chrono-flame",
                 "rank": 1
               },
               {
-                "slug": "might-of-the-black-dragonflight",
+                "slug": "warp",
                 "rank": 1
               },
               {
-                "slug": "bombardments",
+                "slug": "temporal-burst",
                 "rank": 1
               },
               {
-                "slug": "onslaught",
+                "slug": "chronoboon",
                 "rank": 1
               },
               {
-                "slug": "command-squadron",
+                "slug": "reverberations",
                 "rank": 1
               },
               {
-                "slug": "melt-armor",
+                "slug": "temporality",
                 "rank": 1
               },
               {
-                "slug": "wingleader",
+                "slug": "nozdormu-adept",
                 "rank": 1
               },
               {
-                "slug": "unrelenting-siege",
+                "slug": "chronal-dynamo",
                 "rank": 1
               },
               {
-                "slug": "concentrated-power",
+                "slug": "primacy",
                 "rank": 1
               },
               {
-                "slug": "hardened-scales",
+                "slug": "double-time",
                 "rank": 1
               },
               {
-                "slug": "diverted-power",
+                "slug": "instability-matrix",
                 "rank": 1
               },
               {
-                "slug": "nimble-flyer",
+                "slug": "overclock",
                 "rank": 1
               },
               {
-                "slug": "refined-essence",
+                "slug": "golden-opportunity",
                 "rank": 1
               },
               {
-                "slug": "maneuverability",
+                "slug": "afterimage",
                 "rank": 1
               }
             ]
@@ -30907,13 +30896,13 @@
               "sameAsConsensus": false,
               "differs": {
                 "takes": [
-                  "Improved Defy Fate (spec)",
                   "Power Nexus (spec)",
                   "Overlord (spec)",
                   "Draconic Attunements (spec)",
                   "Clairvoyant (spec)",
                   "Twin Guardian (class)",
                   "Sleep Walk (class)",
+                  "Scarlet Adaptation (class)",
                   "Reverberations (hero)",
                   "Afterimage (hero)",
                   "Instability Matrix (hero)",
@@ -30925,6 +30914,7 @@
                   "Primacy (hero)",
                   "Chrono Flame (hero)",
                   "Temporal Burst (hero)",
+                  "Clobbering Sweep (class)",
                   "Overclock (hero)",
                   "Chronal Dynamo (hero)",
                   "Chronoboon (hero)"
@@ -30933,11 +30923,13 @@
                   "Blistering Scales (spec)",
                   "Reactive Hide (spec)",
                   "Regenerative Chitin (spec)",
-                  "Enkindled (class)",
+                  "Exuberance (class)",
+                  "Unravel (class)",
+                  "Terror of the Skies (class)",
+                  "Foci of Life (class)",
                   "Interwoven Threads (spec)",
-                  "Bestow Weyrnstone (spec)",
                   "Melt Armor (hero)",
-                  "Diverted Power (hero)",
+                  "Extended Battle (hero)",
                   "Hardened Scales (hero)",
                   "Unrelenting Siege (hero)",
                   "Bombardments (hero)",
@@ -30960,15 +30952,15 @@
         "pvp": {
           "title": "Augmentation — PvP (Solo Shuffle)",
           "source": "Murlok.io top-player",
-          "updated": "2027-01-01T00:39:53.217602Z",
+          "updated": "2027-01-01T16:36:27.294135Z",
           "exportString": "CEcBPJc41CfcseY0baneJ1IHrNmZmZbMzMWmBzsNjZMmBAAAAAGAAwMMzwYoGzMzAAAAgZmZGmZWGzMwMMGsBLjhx2AYmI2wMDMzADD",
           "notes": [
-            "Player: ataru",
+            "Player: dreadnor",
             "RankIndex: 5"
           ],
           "confidence": "low",
-          "confidenceScore": 42,
-          "confidenceRationale": "support=95.9, families=1, sources=1, agreement=5/50 (10.0%), margin=8.9 (9.2%), updated=2027-01-01T00:39:53.217602Z",
+          "confidenceScore": 41,
+          "confidenceRationale": "support=95.9, families=1, sources=1, agreement=5/50 (10.0%), margin=6.0 (6.3%), updated=2027-01-01T16:36:27.294135Z",
           "sampleSize": 50,
           "agreementCount": 5,
           "agreementRatio": 0.1,
